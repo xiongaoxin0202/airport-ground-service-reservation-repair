@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.key
+*.pem
+*.dll
+*.pyd
+vendor_py/
+data/Raw_Exports_Full.zip
+*.tmp

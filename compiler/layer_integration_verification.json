@@ -1,0 +1,268 @@
+{
+  "passed": true,
+  "scope": "Runtime substitution integration verification, not whole-simulation speedup inference",
+  "config": {
+    "capacity_mode": "capacity_lab",
+    "n_stands": 4,
+    "n_flights": 4,
+    "initial_parked": 2,
+    "horizon_seconds": 18000,
+    "aircraft_types": [
+      "A319",
+      "A320",
+      "A321",
+      "E195"
+    ],
+    "seed": 2026103002,
+    "arrival_mode": "taxi_in",
+    "service_duration_scale": 1.0,
+    "vehicle_outage_probability": 0.0,
+    "crew_per_category": 1
+  },
+  "unique_layer_keys": [
+    [
+      "A319",
+      2.3977999999999997,
+      "0x1.32eb1c432ca57p+1"
+    ],
+    [
+      "A319",
+      2.565,
+      "0x1.4851eb851eb85p+1"
+    ],
+    [
+      "A319",
+      3.15,
+      "0x1.9333333333333p+1"
+    ],
+    [
+      "A319",
+      3.1602099999999997,
+      "0x1.9481c2e33eff1p+1"
+    ],
+    [
+      "A319",
+      3.25,
+      "0x1.a000000000000p+1"
+    ],
+    [
+      "A319",
+      3.9618700000000002,
+      "0x1.fb1e8e6080736p+1"
+    ],
+    [
+      "A319",
+      4.463711000000001,
+      "0x1.1dad70e6f2e8dp+2"
+    ],
+    [
+      "A319",
+      6.196554,
+      "0x1.8c94573a79789p+2"
+    ],
+    [
+      "A320",
+      2.3977999999999997,
+      "0x1.32eb1c432ca57p+1"
+    ],
+    [
+      "A320",
+      2.565,
+      "0x1.4851eb851eb85p+1"
+    ],
+    [
+      "A320",
+      3.15,
+      "0x1.9333333333333p+1"
+    ],
+    [
+      "A320",
+      3.1602099999999997,
+      "0x1.9481c2e33eff1p+1"
+    ],
+    [
+      "A320",
+      3.25,
+      "0x1.a000000000000p+1"
+    ],
+    [
+      "A320",
+      3.9618700000000002,
+      "0x1.fb1e8e6080736p+1"
+    ],
+    [
+      "A320",
+      4.463711000000001,
+      "0x1.1dad70e6f2e8dp+2"
+    ],
+    [
+      "A320",
+      6.196554,
+      "0x1.8c94573a79789p+2"
+    ],
+    [
+      "A321",
+      2.3977999999999997,
+      "0x1.32eb1c432ca57p+1"
+    ],
+    [
+      "A321",
+      2.565,
+      "0x1.4851eb851eb85p+1"
+    ],
+    [
+      "A321",
+      3.15,
+      "0x1.9333333333333p+1"
+    ],
+    [
+      "A321",
+      3.1602099999999997,
+      "0x1.9481c2e33eff1p+1"
+    ],
+    [
+      "A321",
+      3.25,
+      "0x1.a000000000000p+1"
+    ],
+    [
+      "A321",
+      3.9618700000000002,
+      "0x1.fb1e8e6080736p+1"
+    ],
+    [
+      "A321",
+      4.463711000000001,
+      "0x1.1dad70e6f2e8dp+2"
+    ],
+    [
+      "A321",
+      6.196554,
+      "0x1.8c94573a79789p+2"
+    ],
+    [
+      "E195",
+      2.3977999999999997,
+      "0x1.32eb1c432ca57p+1"
+    ],
+    [
+      "E195",
+      2.565,
+      "0x1.4851eb851eb85p+1"
+    ],
+    [
+      "E195",
+      3.15,
+      "0x1.9333333333333p+1"
+    ],
+    [
+      "E195",
+      3.1602099999999997,
+      "0x1.9481c2e33eff1p+1"
+    ],
+    [
+      "E195",
+      3.25,
+      "0x1.a000000000000p+1"
+    ],
+    [
+      "E195",
+      3.9618700000000002,
+      "0x1.fb1e8e6080736p+1"
+    ],
+    [
+      "E195",
+      4.463711000000001,
+      "0x1.1dad70e6f2e8dp+2"
+    ],
+    [
+      "E195",
+      6.196554,
+      "0x1.8c94573a79789p+2"
+    ]
+  ],
+  "n_compiled_layers": 32,
+  "compilation_workers": 8,
+  "compilation_seconds": 0.28641180018894374,
+  "baseline_run_seconds": 4.233954799827188,
+  "optimized_run_seconds": 0.9457348000723869,
+  "compiled_total_seconds": 1.2321466002613306,
+  "compile_share_of_cold_rebuild": 0.2324494505184672,
+  "unexpected_keys": [],
+  "baseline_semantic_sha256": "5fc26618056f217db2e9226616a7e3498216628b0b1613265aee97ae9bd2e5ac",
+  "optimized_semantic_sha256": "5fc26618056f217db2e9226616a7e3498216628b0b1613265aee97ae9bd2e5ac",
+  "hash_scope": "Complete exported object excluding measured runtime_seconds only",
+  "baseline_audit": {
+    "passed": true,
+    "collision_count": 0,
+    "issues": [],
+    "continuity_issues": [],
+    "coupling_issues": [],
+    "stationary_connection_issues": [],
+    "source_surface_issues": [],
+    "sop_issues": [],
+    "building_issues": [],
+    "drivable_surface_issues": [],
+    "static_tests": 0,
+    "trajectory_intervals": 10583,
+    "narrow_tests": 574,
+    "coupling_samples": 244,
+    "max_towbar_length_error_m": 2.6645352591003757e-14,
+    "max_service_connector_chord_m": 18.728473144885676,
+    "scope": "Independent export interpolation, height-aware source aircraft layers, continuous linear-sweep bounds and curved coupling samples; inferred ports and engineering procedures are not OEM or airport certification"
+  },
+  "optimized_audit": {
+    "passed": true,
+    "collision_count": 0,
+    "issues": [],
+    "continuity_issues": [],
+    "coupling_issues": [],
+    "stationary_connection_issues": [],
+    "source_surface_issues": [],
+    "sop_issues": [],
+    "building_issues": [],
+    "drivable_surface_issues": [],
+    "static_tests": 0,
+    "trajectory_intervals": 10583,
+    "narrow_tests": 574,
+    "coupling_samples": 244,
+    "max_towbar_length_error_m": 2.6645352591003757e-14,
+    "max_service_connector_chord_m": 18.728473144885676,
+    "scope": "Independent export interpolation, height-aware source aircraft layers, continuous linear-sweep bounds and curved coupling samples; inferred ports and engineering procedures are not OEM or airport certification"
+  },
+  "baseline_diagnostics": {
+    "completed_flights": 4,
+    "censored_flights": 0,
+    "completed_tasks": 48,
+    "fleet_size": 36,
+    "committed_events": 248,
+    "body_reservation_intervals": 2429,
+    "body_narrow_tests": 250,
+    "temporal_admission_shifts": 0,
+    "source_aircraft_types": [
+      "A319",
+      "A320",
+      "A321",
+      "E195"
+    ],
+    "objective_delay_min": 50.620443815606265
+  },
+  "optimized_diagnostics": {
+    "completed_flights": 4,
+    "censored_flights": 0,
+    "completed_tasks": 48,
+    "fleet_size": 36,
+    "committed_events": 248,
+    "body_reservation_intervals": 2429,
+    "body_narrow_tests": 250,
+    "temporal_admission_shifts": 0,
+    "source_aircraft_types": [
+      "A319",
+      "A320",
+      "A321",
+      "E195"
+    ],
+    "objective_delay_min": 50.620443815606265
+  },
+  "source_modified": false
+}

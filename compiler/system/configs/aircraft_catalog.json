@@ -1,0 +1,4011 @@
+{
+  "aircraft": [
+    {
+      "id": "B712",
+      "name": "Boeing 717-200",
+      "length_m": 37.82775115966797,
+      "span_m": 28.284822463989258,
+      "height_m": 8.867751121520996,
+      "passengers": 110,
+      "footprint_local": [
+        [
+          -14.142411231994629,
+          -4.856169700622559
+        ],
+        [
+          -5.581662178039551,
+          -18.913875579833984
+        ],
+        [
+          5.581662178039551,
+          -18.913875579833984
+        ],
+        [
+          14.142411231994629,
+          -4.856169700622559
+        ],
+        [
+          14.142411231994629,
+          -3.8636374473571777
+        ],
+        [
+          14.041558265686035,
+          -3.690633535385132
+        ],
+        [
+          0.6636360287666321,
+          18.384380340576172
+        ],
+        [
+          0.4723590016365051,
+          18.65074920654297
+        ],
+        [
+          0.2997890114784241,
+          18.799291610717773
+        ],
+        [
+          0.16749000549316406,
+          18.886173248291016
+        ],
+        [
+          0.0,
+          18.913875579833984
+        ],
+        [
+          -0.16749000549316406,
+          18.886173248291016
+        ],
+        [
+          -0.2997890114784241,
+          18.799291610717773
+        ],
+        [
+          -0.4723590016365051,
+          18.65074920654297
+        ],
+        [
+          -0.6636360287666321,
+          18.384380340576172
+        ],
+        [
+          -14.041558265686035,
+          -3.690633535385132
+        ],
+        [
+          -14.142411231994629,
+          -3.8636374473571777
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B712.glb",
+      "source_family": "717",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "a68361b0640c0b99441607a4668cc7806e68d15b02796fda5e4edadf99b099fe",
+      "planning_dimensions_m": {
+        "length": 37.81,
+        "span": 28.47,
+        "height": 8.92
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.00046948319671955767,
+      "span_relative_error": 0.006504304039716932
+    },
+    {
+      "id": "B733",
+      "name": "Boeing 737-300",
+      "length_m": 33.341949462890625,
+      "span_m": 28.848600387573242,
+      "height_m": 11.183667182922363,
+      "passengers": 140,
+      "footprint_local": [
+        [
+          -14.424300193786621,
+          -4.011885166168213
+        ],
+        [
+          -6.3850297927856445,
+          -16.670974731445312
+        ],
+        [
+          6.3850297927856445,
+          -16.670974731445312
+        ],
+        [
+          14.424300193786621,
+          -4.011885166168213
+        ],
+        [
+          14.424300193786621,
+          -2.3609049320220947
+        ],
+        [
+          0.35379499197006226,
+          16.412275314331055
+        ],
+        [
+          0.25441399216651917,
+          16.526874542236328
+        ],
+        [
+          0.18186500668525696,
+          16.610074996948242
+        ],
+        [
+          0.017614999786019325,
+          16.670974731445312
+        ],
+        [
+          -0.0178810004144907,
+          16.670974731445312
+        ],
+        [
+          -0.18186700344085693,
+          16.610074996948242
+        ],
+        [
+          -0.2544170022010803,
+          16.526874542236328
+        ],
+        [
+          -0.35379698872566223,
+          16.412275314331055
+        ],
+        [
+          -14.424300193786621,
+          -2.3609049320220947
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B733.glb",
+      "source_family": "733",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "efc2ff2b265c1f36e029ceb3463d234396156bb9f5ccd94d0638e5829bb948d8",
+      "planning_dimensions_m": {
+        "length": 33.4,
+        "span": 31.0,
+        "height": 11.13
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0017380400332147779,
+      "span_relative_error": 0.06939998749763734
+    },
+    {
+      "id": "B738",
+      "name": "Boeing 737-800",
+      "length_m": 33.47452163696289,
+      "span_m": 29.774520874023438,
+      "height_m": 11.149394989013672,
+      "passengers": 180,
+      "footprint_local": [
+        [
+          -14.887260437011719,
+          -4.671557903289795
+        ],
+        [
+          -14.8866605758667,
+          -4.766229152679443
+        ],
+        [
+          -5.516457557678223,
+          -16.737260818481445
+        ],
+        [
+          5.520162582397461,
+          -16.73442268371582
+        ],
+        [
+          14.8866605758667,
+          -4.765317916870117
+        ],
+        [
+          14.887260437011719,
+          -4.672287940979004
+        ],
+        [
+          14.88663387298584,
+          -4.5656609535217285
+        ],
+        [
+          14.885497093200684,
+          -4.479170799255371
+        ],
+        [
+          14.864482879638672,
+          -4.402703762054443
+        ],
+        [
+          14.379467964172363,
+          -3.0837290287017822
+        ],
+        [
+          0.39887648820877075,
+          16.42285919189453
+        ],
+        [
+          0.1859855055809021,
+          16.67285919189453
+        ],
+        [
+          -0.003470499999821186,
+          16.737260818481445
+        ],
+        [
+          -0.19292449951171875,
+          16.67285919189453
+        ],
+        [
+          -0.4058164954185486,
+          16.42285919189453
+        ],
+        [
+          -14.379465103149414,
+          -3.084639072418213
+        ],
+        [
+          -14.864481925964355,
+          -4.396493911743164
+        ],
+        [
+          -14.885496139526367,
+          -4.475677013397217
+        ],
+        [
+          -14.88663387298584,
+          -4.565948963165283
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B738.glb",
+      "source_family": "737",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "4a50f83c631d5612234a40012680053613bc13fec8615e6b0dfc3b13d40ef87f",
+      "planning_dimensions_m": {
+        "length": 39.47,
+        "span": 35.79,
+        "height": 12.55
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Source mesh length differs from approximate planning reference by more than10percent",
+        "Source mesh span differs from approximate planning reference by more than10percent"
+      ],
+      "type_variant_verified": true,
+      "length_relative_error": 0.15189962916232858,
+      "span_relative_error": 0.16807709209210847
+    },
+    {
+      "id": "B744",
+      "name": "Boeing 747-400",
+      "length_m": 69.08989715576172,
+      "span_m": 64.06893157958984,
+      "height_m": 18.48179054260254,
+      "passengers": 416,
+      "footprint_local": [
+        [
+          -32.03446578979492,
+          13.211949348449707
+        ],
+        [
+          -30.717849731445312,
+          9.201748847961426
+        ],
+        [
+          -21.98184585571289,
+          -3.794891595840454
+        ],
+        [
+          -1.0532095432281494,
+          -33.5859489440918
+        ],
+        [
+          -0.42235949635505676,
+          -34.3359489440918
+        ],
+        [
+          -0.0024395000655204058,
+          -34.54494857788086
+        ],
+        [
+          0.4174804985523224,
+          -34.3359489440918
+        ],
+        [
+          1.0483454465866089,
+          -33.5859489440918
+        ],
+        [
+          21.958452224731445,
+          -3.794891595840454
+        ],
+        [
+          30.71885108947754,
+          9.18134880065918
+        ],
+        [
+          32.03446578979492,
+          13.20954704284668
+        ],
+        [
+          32.03089904785156,
+          14.533089637756348
+        ],
+        [
+          10.647950172424316,
+          33.01369857788086
+        ],
+        [
+          -0.002413500100374222,
+          34.54494857788086
+        ],
+        [
+          -0.002423499943688512,
+          34.54494857788086
+        ],
+        [
+          -10.652849197387695,
+          33.01369857788086
+        ],
+        [
+          -32.03089141845703,
+          14.53548812866211
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B744.glb",
+      "source_family": "747-400",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "e658a4bd01f5049b7ffafaecdfec08c1cee7f087a0de78a370c16693a5fc6711",
+      "planning_dimensions_m": {
+        "length": 70.66,
+        "span": 64.44,
+        "height": 19.41
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.022220532751744664,
+      "span_relative_error": 0.005758355375700713
+    },
+    {
+      "id": "B752",
+      "name": "Boeing 757-200",
+      "length_m": 47.234649658203125,
+      "span_m": 39.955848693847656,
+      "height_m": 13.072393417358398,
+      "passengers": 200,
+      "footprint_local": [
+        [
+          -7.821715831756592,
+          -22.6759033203125
+        ],
+        [
+          0.00024399999529123306,
+          -23.617324829101562
+        ],
+        [
+          7.822134017944336,
+          -22.6759033203125
+        ],
+        [
+          19.96865463256836,
+          -6.445950508117676
+        ],
+        [
+          19.97140121459961,
+          -6.328922271728516
+        ],
+        [
+          19.977924346923828,
+          -6.050905704498291
+        ],
+        [
+          19.35404396057129,
+          -4.028900623321533
+        ],
+        [
+          19.214168548583984,
+          -3.7480275630950928
+        ],
+        [
+          0.5804380178451538,
+          23.294864654541016
+        ],
+        [
+          0.30367401242256165,
+          23.510013580322266
+        ],
+        [
+          0.1303669959306717,
+          23.588481903076172
+        ],
+        [
+          0.06300900131464005,
+          23.610916137695312
+        ],
+        [
+          0.003091000020503998,
+          23.617324829101562
+        ],
+        [
+          -0.0031030001118779182,
+          23.617324829101562
+        ],
+        [
+          -0.06302099674940109,
+          23.610916137695312
+        ],
+        [
+          -0.13037900626659393,
+          23.588481903076172
+        ],
+        [
+          -0.3036850094795227,
+          23.510009765625
+        ],
+        [
+          -0.5804460048675537,
+          23.29486083984375
+        ],
+        [
+          -19.214168548583984,
+          -3.7480275630950928
+        ],
+        [
+          -19.35404396057129,
+          -4.028900623321533
+        ],
+        [
+          -19.977924346923828,
+          -6.050905704498291
+        ],
+        [
+          -19.97140121459961,
+          -6.328922271728516
+        ],
+        [
+          -19.96865463256836,
+          -6.445950508117676
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B752.glb",
+      "source_family": "757",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "8d93a3656bf2a0b543ffa0ade90465589e2aa9a3e811e18726de607ada57f3a5",
+      "planning_dimensions_m": {
+        "length": 47.32,
+        "span": 38.05,
+        "height": 13.56
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0018036843152340507,
+      "span_relative_error": 0.050088007722671725
+    },
+    {
+      "id": "B763",
+      "name": "Boeing 767-300",
+      "length_m": 61.27008819580078,
+      "span_m": 50.43949890136719,
+      "height_m": 15.903209686279297,
+      "passengers": 250,
+      "footprint_local": [
+        [
+          -25.219749450683594,
+          8.849305152893066
+        ],
+        [
+          -0.6982194185256958,
+          -29.986644744873047
+        ],
+        [
+          -0.5068123936653137,
+          -30.25224494934082
+        ],
+        [
+          -0.29001641273498535,
+          -30.480844497680664
+        ],
+        [
+          0.03029859997332096,
+          -30.63504409790039
+        ],
+        [
+          0.25880861282348633,
+          -30.480844497680664
+        ],
+        [
+          0.48341959714889526,
+          -30.25224494934082
+        ],
+        [
+          0.7080286145210266,
+          -29.986644744873047
+        ],
+        [
+          1.0517746210098267,
+          -29.45154571533203
+        ],
+        [
+          23.022499084472656,
+          5.341475009918213
+        ],
+        [
+          25.219749450683594,
+          8.878604888916016
+        ],
+        [
+          25.157249450683594,
+          9.093504905700684
+        ],
+        [
+          8.913108825683594,
+          30.347354888916016
+        ],
+        [
+          0.14077059924602509,
+          30.63504409790039
+        ],
+        [
+          -8.852511405944824,
+          30.345304489135742
+        ],
+        [
+          -25.096750259399414,
+          9.122804641723633
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B763.glb",
+      "source_family": "767",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "c3c52218d7049511bc0dd91ea5e3c2403450fa8edf54af0efb42b99b83c67715",
+      "planning_dimensions_m": {
+        "length": 54.94,
+        "span": 47.57,
+        "height": 15.85
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Source mesh length differs from approximate planning reference by more than10percent",
+        "Upstream generic A300/767 source does not independently confirm the catalogue subvariant"
+      ],
+      "type_variant_verified": false,
+      "length_relative_error": 0.1152182052384562,
+      "span_relative_error": 0.06032160818514163
+    },
+    {
+      "id": "B772",
+      "name": "Boeing 777-200",
+      "length_m": 65.83779907226562,
+      "span_m": 60.744102478027344,
+      "height_m": 18.310535430908203,
+      "passengers": 300,
+      "footprint_local": [
+        [
+          0.03034850023686886,
+          32.91889953613281
+        ],
+        [
+          -0.42082148790359497,
+          32.663002014160156
+        ],
+        [
+          -30.15915298461914,
+          -9.010749816894531
+        ],
+        [
+          -30.372051239013672,
+          -9.651349067687988
+        ],
+        [
+          -30.31155014038086,
+          -11.266698837280273
+        ],
+        [
+          -10.65520191192627,
+          -32.3973503112793
+        ],
+        [
+          -0.09074550122022629,
+          -32.91889953613281
+        ],
+        [
+          0.14558349549770355,
+          -32.91889953613281
+        ],
+        [
+          10.73730754852295,
+          -32.41504669189453
+        ],
+        [
+          30.3116512298584,
+          -11.266698837280273
+        ],
+        [
+          30.372051239013672,
+          -9.499049186706543
+        ],
+        [
+          30.2198486328125,
+          -9.010749816894531
+        ],
+        [
+          0.48152849078178406,
+          32.663002014160156
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B772.glb",
+      "source_family": "777",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "9df58448ec483f14334fd05f69402fb5e2a2df765d3c03eb301b9a0760397e35",
+      "planning_dimensions_m": {
+        "length": 63.73,
+        "span": 60.93,
+        "height": 18.5
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.033073890981729616,
+      "span_relative_error": 0.0030510015094806493
+    },
+    {
+      "id": "A306",
+      "name": "Airbus A300",
+      "length_m": 54.12470245361328,
+      "span_m": 44.93949890136719,
+      "height_m": 16.47285270690918,
+      "passengers": 260,
+      "footprint_local": [
+        [
+          -22.469749450683594,
+          -5.423834800720215
+        ],
+        [
+          -8.420574188232422,
+          -27.06235122680664
+        ],
+        [
+          8.420574188232422,
+          -27.06235122680664
+        ],
+        [
+          22.469749450683594,
+          -5.423834800720215
+        ],
+        [
+          22.44605255126953,
+          -3.284158945083618
+        ],
+        [
+          22.120542526245117,
+          -2.6288559436798096
+        ],
+        [
+          0.27421700954437256,
+          26.9110164642334
+        ],
+        [
+          0.11667300015687943,
+          27.020896911621094
+        ],
+        [
+          -9.999999974752427e-07,
+          27.06235122680664
+        ],
+        [
+          -0.11667300015687943,
+          27.020896911621094
+        ],
+        [
+          -0.27421700954437256,
+          26.9110164642334
+        ],
+        [
+          -22.120542526245117,
+          -2.6288559436798096
+        ],
+        [
+          -22.44605255126953,
+          -3.284158945083618
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A306.glb",
+      "source_family": "A300",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "a99ff40dc50acaa55f9a868b8de025ed9088337d665bfb3eccd2bbf3a3293ab7",
+      "planning_dimensions_m": {
+        "length": 54.08,
+        "span": 44.84,
+        "height": 16.53
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Upstream generic A300/767 source does not independently confirm the catalogue subvariant"
+      ],
+      "type_variant_verified": false,
+      "length_relative_error": 0.0008265986245059718,
+      "span_relative_error": 0.002218976390882785
+    },
+    {
+      "id": "A310",
+      "name": "Airbus A310",
+      "length_m": 47.78999710083008,
+      "span_m": 41.89999771118164,
+      "height_m": 14.000000953674316,
+      "passengers": 220,
+      "footprint_local": [
+        [
+          -20.779998779296875,
+          -7.005002498626709
+        ],
+        [
+          -7.550000190734863,
+          -23.89499855041504
+        ],
+        [
+          7.550002098083496,
+          -23.89499855041504
+        ],
+        [
+          20.779998779296875,
+          -7.005002498626709
+        ],
+        [
+          20.940000534057617,
+          -6.705001354217529
+        ],
+        [
+          20.94999885559082,
+          -6.565001487731934
+        ],
+        [
+          20.869998931884766,
+          -5.375001430511475
+        ],
+        [
+          20.779998779296875,
+          -4.565001487731934
+        ],
+        [
+          0.7900000214576721,
+          23.294998168945312
+        ],
+        [
+          0.3199999928474426,
+          23.77499771118164
+        ],
+        [
+          1.6167622796103842e-15,
+          23.89499855041504
+        ],
+        [
+          -0.3199999928474426,
+          23.77499771118164
+        ],
+        [
+          -0.7900000214576721,
+          23.294998168945312
+        ],
+        [
+          -20.779998779296875,
+          -4.565001487731934
+        ],
+        [
+          -20.869998931884766,
+          -5.375001430511475
+        ],
+        [
+          -20.94999885559082,
+          -6.565001487731934
+        ],
+        [
+          -20.940000534057617,
+          -6.705001354217529
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A310.glb",
+      "source_family": "A310",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "aacda8b99dad4f603b04c63cf3cb307ad0bef790890383d53ccafe9abf7f5a0a",
+      "planning_dimensions_m": {
+        "length": 46.66,
+        "span": 43.9,
+        "height": 15.8
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.024217683258252926,
+      "span_relative_error": 0.0455581386974569
+    },
+    {
+      "id": "A319",
+      "name": "Airbus A319",
+      "length_m": 33.81545639038086,
+      "span_m": 33.847694396972656,
+      "height_m": 11.781271934509277,
+      "passengers": 124,
+      "footprint_local": [
+        [
+          -16.923847198486328,
+          -4.016860008239746
+        ],
+        [
+          -6.152249336242676,
+          -16.056217193603516
+        ],
+        [
+          -0.10547640174627304,
+          -16.907726287841797
+        ],
+        [
+          -0.07458219677209854,
+          -16.90772819519043
+        ],
+        [
+          0.07458599656820297,
+          -16.90772819519043
+        ],
+        [
+          0.10548020154237747,
+          -16.907726287841797
+        ],
+        [
+          6.152253150939941,
+          -16.056217193603516
+        ],
+        [
+          16.923847198486328,
+          -4.016860008239746
+        ],
+        [
+          16.923847198486328,
+          -2.8560426235198975
+        ],
+        [
+          16.904937744140625,
+          -2.772881507873535
+        ],
+        [
+          16.70516586303711,
+          -2.190434217453003
+        ],
+        [
+          16.522075653076172,
+          -1.9378174543380737
+        ],
+        [
+          0.46505048871040344,
+          16.589330673217773
+        ],
+        [
+          0.2783266007900238,
+          16.79364013671875
+        ],
+        [
+          0.02720320038497448,
+          16.90772819519043
+        ],
+        [
+          -0.02719940058887005,
+          16.90772819519043
+        ],
+        [
+          -0.2783227860927582,
+          16.79364013671875
+        ],
+        [
+          -0.4650467038154602,
+          16.589330673217773
+        ],
+        [
+          -16.522071838378906,
+          -1.9378174543380737
+        ],
+        [
+          -16.705162048339844,
+          -2.190434217453003
+        ],
+        [
+          -16.90493392944336,
+          -2.772881507873535
+        ],
+        [
+          -16.923847198486328,
+          -2.8560426235198975
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A319.glb",
+      "source_family": "A319",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "bfb65a0b4c6e5b540363375f62fbd66a06b9aa7c801d65cab402e4cb1caeee09",
+      "planning_dimensions_m": {
+        "length": 33.84,
+        "span": 34.1,
+        "height": 11.76
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0007252839721969277,
+      "span_relative_error": 0.007398991291124491
+    },
+    {
+      "id": "A320",
+      "name": "Airbus A320-200",
+      "length_m": 37.618900299072266,
+      "span_m": 33.847694396972656,
+      "height_m": 11.781270980834961,
+      "passengers": 150,
+      "footprint_local": [
+        [
+          -16.923847198486328,
+          -3.7585980892181396
+        ],
+        [
+          -6.152249336242676,
+          -17.95793914794922
+        ],
+        [
+          -0.10547640174627304,
+          -18.809450149536133
+        ],
+        [
+          0.10548020154237747,
+          -18.809450149536133
+        ],
+        [
+          6.152253150939941,
+          -17.95793914794922
+        ],
+        [
+          16.923847198486328,
+          -3.7585980892181396
+        ],
+        [
+          16.923847198486328,
+          -2.597780704498291
+        ],
+        [
+          16.904937744140625,
+          -2.514619827270508
+        ],
+        [
+          16.70516586303711,
+          -1.9321722984313965
+        ],
+        [
+          16.522075653076172,
+          -1.6795556545257568
+        ],
+        [
+          0.46505048871040344,
+          18.491052627563477
+        ],
+        [
+          0.2783266007900238,
+          18.695362091064453
+        ],
+        [
+          0.02720320038497448,
+          18.809450149536133
+        ],
+        [
+          -0.02719940058887005,
+          18.809450149536133
+        ],
+        [
+          -0.2783227860927582,
+          18.695362091064453
+        ],
+        [
+          -0.4650467038154602,
+          18.491052627563477
+        ],
+        [
+          -16.522071838378906,
+          -1.6795556545257568
+        ],
+        [
+          -16.705162048339844,
+          -1.9321722984313965
+        ],
+        [
+          -16.90493392944336,
+          -2.514619827270508
+        ],
+        [
+          -16.923847198486328,
+          -2.597780704498291
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A320.glb",
+      "source_family": "A320",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "f9d70e6903ffb612efb311ac538265f07546796526d1061dced4e80ce4629246",
+      "planning_dimensions_m": {
+        "length": 37.57,
+        "span": 34.1,
+        "height": 11.76
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0013015783623174166,
+      "span_relative_error": 0.007398991291124491
+    },
+    {
+      "id": "A321",
+      "name": "Airbus A321-200",
+      "length_m": 44.52335739135742,
+      "span_m": 33.847694396972656,
+      "height_m": 11.781270980834961,
+      "passengers": 185,
+      "footprint_local": [
+        [
+          -16.923847198486328,
+          -4.637983798980713
+        ],
+        [
+          -6.152249336242676,
+          -21.410167694091797
+        ],
+        [
+          -0.10547640174627304,
+          -22.261674880981445
+        ],
+        [
+          -0.07458219677209854,
+          -22.26167869567871
+        ],
+        [
+          0.07458599656820297,
+          -22.26167869567871
+        ],
+        [
+          0.10548020154237747,
+          -22.261674880981445
+        ],
+        [
+          6.152253150939941,
+          -21.410167694091797
+        ],
+        [
+          16.923847198486328,
+          -4.637983798980713
+        ],
+        [
+          16.923847198486328,
+          -3.4771668910980225
+        ],
+        [
+          16.904937744140625,
+          -3.39400577545166
+        ],
+        [
+          16.70516586303711,
+          -2.811558246612549
+        ],
+        [
+          0.7753729820251465,
+          21.501968383789062
+        ],
+        [
+          0.46505048871040344,
+          21.943281173706055
+        ],
+        [
+          0.2783266007900238,
+          22.14759063720703
+        ],
+        [
+          0.02720320038497448,
+          22.26167869567871
+        ],
+        [
+          -0.02719940058887005,
+          22.26167869567871
+        ],
+        [
+          -0.2783227860927582,
+          22.14759063720703
+        ],
+        [
+          -0.4650467038154602,
+          21.943281173706055
+        ],
+        [
+          -0.7753692269325256,
+          21.501968383789062
+        ],
+        [
+          -16.705162048339844,
+          -2.811558246612549
+        ],
+        [
+          -16.90493392944336,
+          -3.39400577545166
+        ],
+        [
+          -16.923847198486328,
+          -3.4771668910980225
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A321.glb",
+      "source_family": "A321",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "ddec65935c247f6347fbc22c5f5556ae6787d61fdb1f2753144345e0a50e9e59",
+      "planning_dimensions_m": {
+        "length": 44.51,
+        "span": 34.1,
+        "height": 11.76
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0003000986600185097,
+      "span_relative_error": 0.007398991291124491
+    },
+    {
+      "id": "A332",
+      "name": "Airbus A330-200",
+      "length_m": 59.07294845581055,
+      "span_m": 59.32310104370117,
+      "height_m": 17.712108612060547,
+      "passengers": 250,
+      "footprint_local": [
+        [
+          -9.641798973083496,
+          -28.385515213012695
+        ],
+        [
+          0.0004839999892283231,
+          -29.536474227905273
+        ],
+        [
+          9.630492210388184,
+          -28.385515213012695
+        ],
+        [
+          29.643911361694336,
+          -9.868725776672363
+        ],
+        [
+          29.655866622924805,
+          -9.338841438293457
+        ],
+        [
+          29.661550521850586,
+          -9.066969871520996
+        ],
+        [
+          29.653547286987305,
+          -8.97368335723877
+        ],
+        [
+          29.636289596557617,
+          -8.90752124786377
+        ],
+        [
+          28.845914840698242,
+          -6.879298210144043
+        ],
+        [
+          28.744279861450195,
+          -6.747675895690918
+        ],
+        [
+          0.6602776050567627,
+          28.956298828125
+        ],
+        [
+          0.2451595962047577,
+          29.473312377929688
+        ],
+        [
+          0.04533759877085686,
+          29.5273380279541
+        ],
+        [
+          4.600000011123484e-06,
+          29.536474227905273
+        ],
+        [
+          -0.045328401029109955,
+          29.5273380279541
+        ],
+        [
+          -0.24515140056610107,
+          29.473312377929688
+        ],
+        [
+          -0.6602724194526672,
+          28.956298828125
+        ],
+        [
+          -28.74407386779785,
+          -6.747918128967285
+        ],
+        [
+          -28.845094680786133,
+          -6.879298210144043
+        ],
+        [
+          -29.636289596557617,
+          -8.90752124786377
+        ],
+        [
+          -29.653547286987305,
+          -8.97368335723877
+        ],
+        [
+          -29.661550521850586,
+          -9.066969871520996
+        ],
+        [
+          -29.655866622924805,
+          -9.338841438293457
+        ],
+        [
+          -29.643911361694336,
+          -9.868725776672363
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A332.glb",
+      "source_family": "A332",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "b010489a52274f9154503b7068dab78a26f5602fe992345721e9178f19537497",
+      "planning_dimensions_m": {
+        "length": 58.82,
+        "span": 60.3,
+        "height": 17.39
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.004300381771685593,
+      "span_relative_error": 0.01620064604143989
+    },
+    {
+      "id": "A333",
+      "name": "Airbus A330-300",
+      "length_m": 64.26981353759766,
+      "span_m": 59.32309341430664,
+      "height_m": 17.712108612060547,
+      "passengers": 300,
+      "footprint_local": [
+        [
+          -9.767681121826172,
+          -31.36342430114746
+        ],
+        [
+          -0.00025419998564757407,
+          -32.13490676879883
+        ],
+        [
+          -0.00025320000713691115,
+          -32.13490676879883
+        ],
+        [
+          9.630489349365234,
+          -31.36342430114746
+        ],
+        [
+          29.64390754699707,
+          -9.087690353393555
+        ],
+        [
+          29.65586280822754,
+          -8.557806015014648
+        ],
+        [
+          29.66154670715332,
+          -8.285934448242188
+        ],
+        [
+          29.65354347229004,
+          -8.192647933959961
+        ],
+        [
+          29.63628578186035,
+          -8.126485824584961
+        ],
+        [
+          28.84397315979004,
+          -6.098262786865234
+        ],
+        [
+          0.6602743268013,
+          31.554733276367188
+        ],
+        [
+          0.24515630304813385,
+          32.07175064086914
+        ],
+        [
+          0.04533429816365242,
+          32.125770568847656
+        ],
+        [
+          2.300000005561742e-06,
+          32.13490676879883
+        ],
+        [
+          -0.045330699533224106,
+          32.125770568847656
+        ],
+        [
+          -0.24515469372272491,
+          32.07175064086914
+        ],
+        [
+          -0.6602746248245239,
+          31.554733276367188
+        ],
+        [
+          -28.84397315979004,
+          -6.098262786865234
+        ],
+        [
+          -29.63628578186035,
+          -8.126485824584961
+        ],
+        [
+          -29.65354347229004,
+          -8.192647933959961
+        ],
+        [
+          -29.66154670715332,
+          -8.285934448242188
+        ],
+        [
+          -29.65586280822754,
+          -8.557806015014648
+        ],
+        [
+          -29.64390754699707,
+          -9.087690353393555
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A333.glb",
+      "source_family": "A333",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "fff4e430ca8b6760ec2a2467104df9a37591b43e6a9c61fdd57d4c6429c1429f",
+      "planning_dimensions_m": {
+        "length": 63.66,
+        "span": 60.3,
+        "height": 16.79
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.009579226163959467,
+      "span_relative_error": 0.016200772565395632
+    },
+    {
+      "id": "A342",
+      "name": "Airbus A340-200",
+      "length_m": 60.35570526123047,
+      "span_m": 59.323089599609375,
+      "height_m": 17.712108612060547,
+      "passengers": 260,
+      "footprint_local": [
+        [
+          -9.630491256713867,
+          -29.174564361572266
+        ],
+        [
+          -0.0005196999991312623,
+          -30.177852630615234
+        ],
+        [
+          -0.0005186999915167689,
+          -30.177852630615234
+        ],
+        [
+          9.630489349365234,
+          -29.174564361572266
+        ],
+        [
+          29.643905639648438,
+          -9.10616397857666
+        ],
+        [
+          29.655860900878906,
+          -8.576279640197754
+        ],
+        [
+          29.661544799804688,
+          -8.304408073425293
+        ],
+        [
+          29.653541564941406,
+          -8.211121559143066
+        ],
+        [
+          29.63628387451172,
+          -8.144959449768066
+        ],
+        [
+          28.844039916992188,
+          -6.11673641204834
+        ],
+        [
+          19.95443344116211,
+          5.823797225952148
+        ],
+        [
+          0.24515649676322937,
+          30.11469078063965
+        ],
+        [
+          0.04533449932932854,
+          30.168716430664062
+        ],
+        [
+          1.500000053056283e-06,
+          30.177852630615234
+        ],
+        [
+          -0.045331500470638275,
+          30.168716430664062
+        ],
+        [
+          -0.24515549838542938,
+          30.11469078063965
+        ],
+        [
+          -19.95443344116211,
+          5.823797225952148
+        ],
+        [
+          -28.84640884399414,
+          -6.11673641204834
+        ],
+        [
+          -29.63628387451172,
+          -8.144959449768066
+        ],
+        [
+          -29.653541564941406,
+          -8.211121559143066
+        ],
+        [
+          -29.661544799804688,
+          -8.304408073425293
+        ],
+        [
+          -29.655860900878906,
+          -8.576279640197754
+        ],
+        [
+          -29.643905639648438,
+          -9.10616397857666
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A342.glb",
+      "source_family": "A342",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "44b63eb38b6b1aaa10a057090b8d6d1363671aeb9c4711db2499f37503808131",
+      "planning_dimensions_m": {
+        "length": 59.39,
+        "span": 60.3,
+        "height": 17.03
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.016260401771854994,
+      "span_relative_error": 0.016200835827373503
+    },
+    {
+      "id": "A343",
+      "name": "Airbus A340-300",
+      "length_m": 64.22122955322266,
+      "span_m": 59.32310485839844,
+      "height_m": 17.712108612060547,
+      "passengers": 295,
+      "footprint_local": [
+        [
+          -9.632364273071289,
+          -31.48391342163086
+        ],
+        [
+          -0.0005141000146977603,
+          -32.11061477661133
+        ],
+        [
+          9.630495071411133,
+          -31.48391342163086
+        ],
+        [
+          29.64391326904297,
+          -9.161176681518555
+        ],
+        [
+          29.655868530273438,
+          -8.631292343139648
+        ],
+        [
+          29.66155242919922,
+          -8.359420776367188
+        ],
+        [
+          29.653549194335938,
+          -8.266134262084961
+        ],
+        [
+          29.63629150390625,
+          -8.199972152709961
+        ],
+        [
+          28.84569549560547,
+          -6.171750068664551
+        ],
+        [
+          20.103853225708008,
+          5.7687835693359375
+        ],
+        [
+          0.660279393196106,
+          31.530437469482422
+        ],
+        [
+          0.24516239762306213,
+          32.047454833984375
+        ],
+        [
+          0.0453404001891613,
+          32.101478576660156
+        ],
+        [
+          7.3999999585794285e-06,
+          32.11061477661133
+        ],
+        [
+          -0.04532559961080551,
+          32.101478576660156
+        ],
+        [
+          -0.24514959752559662,
+          32.047454833984375
+        ],
+        [
+          -0.6602696180343628,
+          31.530437469482422
+        ],
+        [
+          -20.103853225708008,
+          5.7687835693359375
+        ],
+        [
+          -28.84569549560547,
+          -6.171750068664551
+        ],
+        [
+          -29.63629150390625,
+          -8.199972152709961
+        ],
+        [
+          -29.653549194335938,
+          -8.266134262084961
+        ],
+        [
+          -29.66155242919922,
+          -8.359420776367188
+        ],
+        [
+          -29.655868530273438,
+          -8.631292343139648
+        ],
+        [
+          -29.64391326904297,
+          -9.161176681518555
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A343.glb",
+      "source_family": "A343",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "9b3ea1ad64878fe22768546b54bbc0fbc96356ebca3a3d75da7b3e55547f318d",
+      "planning_dimensions_m": {
+        "length": 63.69,
+        "span": 60.3,
+        "height": 16.91
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.008340862823404908,
+      "span_relative_error": 0.016200582779462017
+    },
+    {
+      "id": "A345",
+      "name": "Airbus A340-500",
+      "length_m": 68.26911926269531,
+      "span_m": 59.32309341430664,
+      "height_m": 17.712108612060547,
+      "passengers": 313,
+      "footprint_local": [
+        [
+          -9.630487442016602,
+          -33.33906555175781
+        ],
+        [
+          -0.0005161999724805355,
+          -34.134559631347656
+        ],
+        [
+          9.630489349365234,
+          -33.33906555175781
+        ],
+        [
+          29.64390754699707,
+          -9.102880477905273
+        ],
+        [
+          29.65586280822754,
+          -8.57299518585205
+        ],
+        [
+          29.66154670715332,
+          -8.301124572753906
+        ],
+        [
+          29.65354347229004,
+          -8.20783805847168
+        ],
+        [
+          29.63628578186035,
+          -8.14167594909668
+        ],
+        [
+          28.845951080322266,
+          -6.115026473999023
+        ],
+        [
+          20.26139259338379,
+          6.9229841232299805
+        ],
+        [
+          0.6602737903594971,
+          33.554386138916016
+        ],
+        [
+          0.24515679478645325,
+          34.0713996887207
+        ],
+        [
+          0.04533480107784271,
+          34.125423431396484
+        ],
+        [
+          1.7999999499807018e-06,
+          34.134559631347656
+        ],
+        [
+          -0.0453311987221241,
+          34.125423431396484
+        ],
+        [
+          -0.2451552003622055,
+          34.0713996887207
+        ],
+        [
+          -0.6602752208709717,
+          33.554386138916016
+        ],
+        [
+          -20.26139259338379,
+          6.9229841232299805
+        ],
+        [
+          -28.845951080322266,
+          -6.115026473999023
+        ],
+        [
+          -29.63628578186035,
+          -8.14167594909668
+        ],
+        [
+          -29.65354347229004,
+          -8.20783805847168
+        ],
+        [
+          -29.66154670715332,
+          -8.301124572753906
+        ],
+        [
+          -29.65586280822754,
+          -8.57299518585205
+        ],
+        [
+          -29.64390754699707,
+          -9.102880477905273
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A345.glb",
+      "source_family": "A345",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "c0a7508cedb103c028c3dbc4e65c2c3419c364ba2dddcbd67ff53ab92e593ed4",
+      "planning_dimensions_m": {
+        "length": 67.9,
+        "span": 63.45,
+        "height": 17.53
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0054362188909470805,
+      "span_relative_error": 0.06504186896285835
+    },
+    {
+      "id": "A346",
+      "name": "Airbus A340-600",
+      "length_m": 75.62854766845703,
+      "span_m": 59.323081970214844,
+      "height_m": 17.712108612060547,
+      "passengers": 380,
+      "footprint_local": [
+        [
+          -9.630487442016602,
+          -37.073116302490234
+        ],
+        [
+          -0.0004960499936714768,
+          -37.814273834228516
+        ],
+        [
+          9.630483627319336,
+          -37.073116302490234
+        ],
+        [
+          29.643901824951172,
+          -9.192493438720703
+        ],
+        [
+          29.65585708618164,
+          -8.662609100341797
+        ],
+        [
+          29.661540985107422,
+          -8.390737533569336
+        ],
+        [
+          29.65353775024414,
+          -8.29745101928711
+        ],
+        [
+          29.636280059814453,
+          -8.23128890991211
+        ],
+        [
+          28.845909118652344,
+          -6.203066825866699
+        ],
+        [
+          0.6602676510810852,
+          37.234100341796875
+        ],
+        [
+          0.24515065550804138,
+          37.7511100769043
+        ],
+        [
+          0.04532865062355995,
+          37.805137634277344
+        ],
+        [
+          -4.349999926489545e-06,
+          37.814273834228516
+        ],
+        [
+          -0.04533734917640686,
+          37.805137634277344
+        ],
+        [
+          -0.24516035616397858,
+          37.7511100769043
+        ],
+        [
+          -0.6602813601493835,
+          37.234100341796875
+        ],
+        [
+          -28.84591293334961,
+          -6.203066825866699
+        ],
+        [
+          -29.636280059814453,
+          -8.23128890991211
+        ],
+        [
+          -29.65353775024414,
+          -8.29745101928711
+        ],
+        [
+          -29.661540985107422,
+          -8.390737533569336
+        ],
+        [
+          -29.65585708618164,
+          -8.662609100341797
+        ],
+        [
+          -29.643901824951172,
+          -9.192493438720703
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A346.glb",
+      "source_family": "A346",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "319da8d65912aaa923eded6013d278bc8b72af83f11f450720433ce88cb21a26",
+      "planning_dimensions_m": {
+        "length": 75.36,
+        "span": 63.45,
+        "height": 17.93
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0035635306323916114,
+      "span_relative_error": 0.06504204932679525
+    },
+    {
+      "id": "A388",
+      "name": "Airbus A380-800",
+      "length_m": 74.5605697631836,
+      "span_m": 80.31901550292969,
+      "height_m": 24.16035270690918,
+      "passengers": 525,
+      "footprint_local": [
+        [
+          -40.159507751464844,
+          -9.76470947265625
+        ],
+        [
+          -39.884700775146484,
+          -11.85146713256836
+        ],
+        [
+          -14.990242958068848,
+          -37.27145004272461
+        ],
+        [
+          14.7007474899292,
+          -37.2802848815918
+        ],
+        [
+          39.68624496459961,
+          -11.890018463134766
+        ],
+        [
+          40.159507751464844,
+          -9.803260803222656
+        ],
+        [
+          39.73616027832031,
+          -8.92169189453125
+        ],
+        [
+          29.15021514892578,
+          6.667751312255859
+        ],
+        [
+          0.7073414921760559,
+          36.84268569946289
+        ],
+        [
+          0.42090949416160583,
+          37.09158706665039
+        ],
+        [
+          0.12244950234889984,
+          37.27998733520508
+        ],
+        [
+          -0.12558050453662872,
+          37.28018569946289
+        ],
+        [
+          -0.3743104934692383,
+          37.2802848815918
+        ],
+        [
+          -0.6727705001831055,
+          37.09188461303711
+        ],
+        [
+          -0.9592065215110779,
+          36.8428840637207
+        ],
+        [
+          -29.68597412109375,
+          6.659088611602783
+        ],
+        [
+          -39.928321838378906,
+          -8.880638122558594
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/A388.glb",
+      "source_family": "A380",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "1bee34a249c0a0442901114e7bc450637e33650e6968238fd41303ed424e7e96",
+      "planning_dimensions_m": {
+        "length": 72.72,
+        "span": 79.75,
+        "height": 24.09
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.02531036528030246,
+      "span_relative_error": 0.007134990632347179
+    },
+    {
+      "id": "AT43",
+      "name": "ATR 42",
+      "length_m": 22.396854400634766,
+      "span_m": 24.13338851928711,
+      "height_m": 7.502223968505859,
+      "passengers": 48,
+      "footprint_local": [
+        [
+          0.005659000016748905,
+          -11.198427200317383
+        ],
+        [
+          3.634584903717041,
+          -10.573564529418945
+        ],
+        [
+          12.062416076660156,
+          0.482030987739563
+        ],
+        [
+          12.066694259643555,
+          1.3573689460754395
+        ],
+        [
+          12.063236236572266,
+          1.7873820066452026
+        ],
+        [
+          12.051709175109863,
+          1.8135889768600464
+        ],
+        [
+          0.07600399851799011,
+          11.148587226867676
+        ],
+        [
+          -0.040980998426675797,
+          11.198427200317383
+        ],
+        [
+          -0.20401200652122498,
+          11.169171333312988
+        ],
+        [
+          -12.05558967590332,
+          1.6197459697723389
+        ],
+        [
+          -12.066694259643555,
+          1.593356966972351
+        ],
+        [
+          -12.065056800842285,
+          1.389665961265564
+        ],
+        [
+          -12.063237190246582,
+          1.1633440256118774
+        ],
+        [
+          -12.044882774353027,
+          0.28818801045417786
+        ],
+        [
+          -3.7409911155700684,
+          -10.631315231323242
+        ],
+        [
+          -0.13210700452327728,
+          -11.19835090637207
+        ],
+        [
+          -0.0533830001950264,
+          -11.198394775390625
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/AT43.glb",
+      "source_family": "ATR42",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "623e4c8fe9f83bc63473c62d30db0d452e72194b998de05dbc1202a099b695cd",
+      "planning_dimensions_m": {
+        "length": 22.67,
+        "span": 24.57,
+        "height": 7.59
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.01204876927063238,
+      "span_relative_error": 0.017770105035119693
+    },
+    {
+      "id": "B463",
+      "name": "BAe 146-300",
+      "length_m": 30.992000579833984,
+      "span_m": 26.360000610351562,
+      "height_m": 8.690091133117676,
+      "passengers": 110,
+      "footprint_local": [
+        [
+          -13.180000305175781,
+          -1.643839955329895
+        ],
+        [
+          -5.606800079345703,
+          -15.496000289916992
+        ],
+        [
+          5.606760025024414,
+          -15.496000289916992
+        ],
+        [
+          13.180000305175781,
+          -1.643839955329895
+        ],
+        [
+          13.180000305175781,
+          0.14045999944210052
+        ],
+        [
+          0.10803800076246262,
+          15.42650032043457
+        ],
+        [
+          0.05790790170431137,
+          15.471400260925293
+        ],
+        [
+          -2.6881700250669383e-05,
+          15.496000289916992
+        ],
+        [
+          -0.05793190002441406,
+          15.471500396728516
+        ],
+        [
+          -0.10811199992895126,
+          15.426600456237793
+        ],
+        [
+          -13.180000305175781,
+          0.14045900106430054
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B463.glb",
+      "source_family": "BAE146-300",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "6b65e6078f4817942a530fdea5fb9ae384feea06e6a8d71f8e983cfdc8ac5e34",
+      "planning_dimensions_m": {
+        "length": 30.99,
+        "span": 26.34,
+        "height": 8.61
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 6.455565776011418e-05,
+      "span_relative_error": 0.0007593246147138437
+    },
+    {
+      "id": "B462",
+      "name": "BAe 146-200",
+      "length_m": 28.618694305419922,
+      "span_m": 26.48915672302246,
+      "height_m": 8.612471580505371,
+      "passengers": 95,
+      "footprint_local": [
+        [
+          -13.24457836151123,
+          -1.1118055582046509
+        ],
+        [
+          -5.496659278869629,
+          -14.309347152709961
+        ],
+        [
+          5.708596706390381,
+          -14.309347152709961
+        ],
+        [
+          13.24457836151123,
+          -1.5011285543441772
+        ],
+        [
+          13.24457836151123,
+          0.10202249884605408
+        ],
+        [
+          0.3560565114021301,
+          14.120134353637695
+        ],
+        [
+          0.043107498437166214,
+          14.309347152709961
+        ],
+        [
+          -0.2683565020561218,
+          14.099359512329102
+        ],
+        [
+          -13.24457836151123,
+          0.47858351469039917
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B462.glb",
+      "source_family": "Bae146-200",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "1ea156779fa1bb1b0750278a3873fa5e6eecbcdbb38735e7648a7b1d55f254c5",
+      "planning_dimensions_m": {
+        "length": 28.55,
+        "span": 26.34,
+        "height": 8.61
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0024061052686487274,
+      "span_relative_error": 0.005662745748764657
+    },
+    {
+      "id": "CRJ2",
+      "name": "Bombardier CRJ-200",
+      "length_m": 28.994476318359375,
+      "span_m": 22.44353675842285,
+      "height_m": 6.617189884185791,
+      "passengers": 50,
+      "footprint_local": [
+        [
+          -11.221768379211426,
+          -3.1654469966888428
+        ],
+        [
+          -3.4003798961639404,
+          -14.497238159179688
+        ],
+        [
+          3.398439884185791,
+          -14.497238159179688
+        ],
+        [
+          11.221768379211426,
+          -3.1654469966888428
+        ],
+        [
+          11.221768379211426,
+          -2.919337034225464
+        ],
+        [
+          11.063568115234375,
+          -1.9213069677352905
+        ],
+        [
+          11.051848411560059,
+          -1.8627170324325562
+        ],
+        [
+          0.48632800579071045,
+          14.116437911987305
+        ],
+        [
+          0.3476560115814209,
+          14.245338439941406
+        ],
+        [
+          0.20507800579071045,
+          14.370338439941406
+        ],
+        [
+          0.0,
+          14.497238159179688
+        ],
+        [
+          -0.2070309966802597,
+          14.370338439941406
+        ],
+        [
+          -0.34960898756980896,
+          14.245338439941406
+        ],
+        [
+          -0.4882810115814209,
+          14.116437911987305
+        ],
+        [
+          -11.051848411560059,
+          -1.8627170324325562
+        ],
+        [
+          -11.063568115234375,
+          -1.9213069677352905
+        ],
+        [
+          -11.221768379211426,
+          -2.919337034225464
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/CRJ2.glb",
+      "source_family": "CRJ-200",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "277e5aa60b412e6278a1d86fe1710c049e7e839bab9b4d8b4473ec7a19767294",
+      "planning_dimensions_m": {
+        "length": 26.77,
+        "span": 21.21,
+        "height": 6.22
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.08309586545981978,
+      "span_relative_error": 0.058158263009092444
+    },
+    {
+      "id": "DH7",
+      "name": "de Havilland Dash 7",
+      "length_m": 21.287099838256836,
+      "span_m": 24.402299880981445,
+      "height_m": 7.523439884185791,
+      "passengers": 50,
+      "footprint_local": [
+        [
+          -12.201149940490723,
+          2.1806399822235107
+        ],
+        [
+          -12.18945026397705,
+          0.762669026851654
+        ],
+        [
+          -4.265629768371582,
+          -10.643549919128418
+        ],
+        [
+          4.267580032348633,
+          -10.643549919128418
+        ],
+        [
+          12.191450119018555,
+          0.762669026851654
+        ],
+        [
+          12.201149940490723,
+          2.1806399822235107
+        ],
+        [
+          12.201149940490723,
+          2.360330104827881
+        ],
+        [
+          0.30468401312828064,
+          10.534150123596191
+        ],
+        [
+          0.0019499999471008778,
+          10.643549919128418
+        ],
+        [
+          -0.3027380108833313,
+          10.534150123596191
+        ],
+        [
+          -12.201149940490723,
+          2.360330104827881
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/DH7.glb",
+      "source_family": "DH7",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "6396633445a0375f6ca3342bfbb6ca82bf64bc14169e53905a273548f52f2d76",
+      "planning_dimensions_m": {
+        "length": 24.58,
+        "span": 28.35,
+        "height": 7.98
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Source mesh length differs from approximate planning reference by more than10percent",
+        "Source mesh span differs from approximate planning reference by more than10percent"
+      ],
+      "type_variant_verified": true,
+      "length_relative_error": 0.13396664612462011,
+      "span_relative_error": 0.13924868144686264
+    },
+    {
+      "id": "DH8C",
+      "name": "de Havilland Dash 8-300",
+      "length_m": 30.922882080078125,
+      "span_m": 27.312898635864258,
+      "height_m": 8.696887969970703,
+      "passengers": 50,
+      "footprint_local": [
+        [
+          -4.160370826721191,
+          -15.407934188842773
+        ],
+        [
+          4.1702470779418945,
+          -15.461441040039062
+        ],
+        [
+          13.652149200439453,
+          0.1148654967546463
+        ],
+        [
+          13.656449317932129,
+          0.6351054906845093
+        ],
+        [
+          13.651549339294434,
+          1.2897964715957642
+        ],
+        [
+          13.581648826599121,
+          1.3689155578613281
+        ],
+        [
+          0.19150300323963165,
+          15.392341613769531
+        ],
+        [
+          -0.015886999666690826,
+          15.461441040039062
+        ],
+        [
+          -0.22327600419521332,
+          15.392341613769531
+        ],
+        [
+          -13.581648826599121,
+          1.369281530380249
+        ],
+        [
+          -13.651549339294434,
+          1.290162444114685
+        ],
+        [
+          -13.656449317932129,
+          0.635471522808075
+        ],
+        [
+          -13.652149200439453,
+          0.11523249745368958
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/DH8C.glb",
+      "source_family": "Dash8",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "68c8de8f0733fb51c21179672e9f1781e6c5a02b7835d7d196a57dfa4d32bab1",
+      "planning_dimensions_m": {
+        "length": 25.68,
+        "span": 27.43,
+        "height": 7.49
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Source mesh length differs from approximate planning reference by more than10percent"
+      ],
+      "type_variant_verified": true,
+      "length_relative_error": 0.2041620747693974,
+      "span_relative_error": 0.004269098218583373
+    },
+    {
+      "id": "E145",
+      "name": "Embraer ERJ145",
+      "length_m": 29.859466552734375,
+      "span_m": 20.043943405151367,
+      "height_m": 6.735857963562012,
+      "passengers": 50,
+      "footprint_local": [
+        [
+          -10.021971702575684,
+          -4.065723419189453
+        ],
+        [
+          -3.83408260345459,
+          -14.890167236328125
+        ],
+        [
+          -4.999999987376214e-07,
+          -14.929733276367188
+        ],
+        [
+          3.8340814113616943,
+          -14.890167236328125
+        ],
+        [
+          10.021971702575684,
+          -4.065722465515137
+        ],
+        [
+          10.021971702575684,
+          -3.5884294509887695
+        ],
+        [
+          10.021970748901367,
+          -3.2320404052734375
+        ],
+        [
+          9.910575866699219,
+          -2.90259051322937
+        ],
+        [
+          0.4246455132961273,
+          14.442998886108398
+        ],
+        [
+          0.2816844880580902,
+          14.691471099853516
+        ],
+        [
+          0.17916549742221832,
+          14.827619552612305
+        ],
+        [
+          0.024208499118685722,
+          14.929731369018555
+        ],
+        [
+          0.01711850054562092,
+          14.929733276367188
+        ],
+        [
+          -0.017119500786066055,
+          14.929733276367188
+        ],
+        [
+          -0.02420949935913086,
+          14.929731369018555
+        ],
+        [
+          -0.1791664958000183,
+          14.827619552612305
+        ],
+        [
+          -0.2816855013370514,
+          14.691471099853516
+        ],
+        [
+          -0.4246464967727661,
+          14.442998886108398
+        ],
+        [
+          -9.910576820373535,
+          -2.90259051322937
+        ],
+        [
+          -10.021971702575684,
+          -3.2320404052734375
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/E145.glb",
+      "source_family": "ERJ145",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "8b9072dc8b8b24401fd8abcc63224d775095030df0933f0a77007f5a961bdcbf",
+      "planning_dimensions_m": {
+        "length": 29.87,
+        "span": 20.04,
+        "height": 6.76
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0003526430286449948,
+      "span_relative_error": 0.00019677670416008185
+    },
+    {
+      "id": "F100",
+      "name": "Fokker 100",
+      "length_m": 35.44466018676758,
+      "span_m": 28.086509704589844,
+      "height_m": 8.562053680419922,
+      "passengers": 100,
+      "footprint_local": [
+        [
+          -14.043254852294922,
+          -2.189039945602417
+        ],
+        [
+          -14.041914939880371,
+          -2.5699501037597656
+        ],
+        [
+          -4.698577880859375,
+          -17.72233009338379
+        ],
+        [
+          4.7060418128967285,
+          -17.719419479370117
+        ],
+        [
+          14.041914939880371,
+          -2.5709099769592285
+        ],
+        [
+          14.043254852294922,
+          -2.190000057220459
+        ],
+        [
+          13.988104820251465,
+          -1.7374000549316406
+        ],
+        [
+          13.828845024108887,
+          -1.294600009918213
+        ],
+        [
+          0.5602555274963379,
+          17.420429229736328
+        ],
+        [
+          0.28247353434562683,
+          17.63612937927246
+        ],
+        [
+          0.011767389252781868,
+          17.72233009338379
+        ],
+        [
+          -0.2603594660758972,
+          17.63612937927246
+        ],
+        [
+          -0.5381414890289307,
+          17.420429229736328
+        ],
+        [
+          -13.828845024108887,
+          -1.2936300039291382
+        ],
+        [
+          -13.988104820251465,
+          -1.7364399433135986
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/F100.glb",
+      "source_family": "Fokker-100",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "b498b13e5358042610255182b97ffe48f8612cce543a3e1d5071e2a9345ad9b2",
+      "planning_dimensions_m": {
+        "length": 35.53,
+        "span": 28.08,
+        "height": 8.5
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.00240190861898179,
+      "span_relative_error": 0.00023182708653295782
+    },
+    {
+      "id": "F50",
+      "name": "Fokker 50",
+      "length_m": 25.0,
+      "span_m": 29.00000762939453,
+      "height_m": 8.30014419555664,
+      "passengers": 50,
+      "footprint_local": [
+        [
+          -4.652234077453613,
+          -10.669079780578613
+        ],
+        [
+          -0.0018087249482050538,
+          -12.5
+        ],
+        [
+          4.679386138916016,
+          -10.669480323791504
+        ],
+        [
+          14.390706062316895,
+          0.45805099606513977
+        ],
+        [
+          14.477605819702148,
+          0.9863510131835938
+        ],
+        [
+          14.49980640411377,
+          1.2971110343933105
+        ],
+        [
+          14.500003814697266,
+          1.6658380031585693
+        ],
+        [
+          14.472204208374023,
+          1.7792819738388062
+        ],
+        [
+          14.390503883361816,
+          1.861922025680542
+        ],
+        [
+          0.1502998173236847,
+          12.44629955291748
+        ],
+        [
+          -0.000995525042526424,
+          12.5
+        ],
+        [
+          -0.15625318884849548,
+          12.44629955291748
+        ],
+        [
+          -14.393296241760254,
+          1.8619320392608643
+        ],
+        [
+          -14.474495887756348,
+          1.7792819738388062
+        ],
+        [
+          -14.500003814697266,
+          1.6658400297164917
+        ],
+        [
+          -14.500003814697266,
+          1.297510027885437
+        ],
+        [
+          -14.477804183959961,
+          0.9867500066757202
+        ],
+        [
+          -14.390904426574707,
+          0.45844998955726624
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/F50.glb",
+      "source_family": "Fokker-50",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "1ecff2f2f32d7dea27a2375ec57f5cdb8a09777a7478d77b864c421fed18bb71",
+      "planning_dimensions_m": {
+        "length": 25.25,
+        "span": 29.0,
+        "height": 8.32
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.009900990099009901,
+      "span_relative_error": 2.6308257004310344e-07
+    },
+    {
+      "id": "F70",
+      "name": "Fokker 70",
+      "length_m": 30.587129592895508,
+      "span_m": 28.07999038696289,
+      "height_m": 8.599987983703613,
+      "passengers": 80,
+      "footprint_local": [
+        [
+          -14.039995193481445,
+          -1.7692214250564575
+        ],
+        [
+          -14.038655281066895,
+          -2.1337313652038574
+        ],
+        [
+          -4.697488307952881,
+          -15.293564796447754
+        ],
+        [
+          4.704951763153076,
+          -15.29077434539795
+        ],
+        [
+          14.038655281066895,
+          -2.1346614360809326
+        ],
+        [
+          14.039995193481445,
+          -1.7701514959335327
+        ],
+        [
+          13.984854698181152,
+          -1.3370414972305298
+        ],
+        [
+          13.825634956359863,
+          -0.9133014678955078
+        ],
+        [
+          0.5798388123512268,
+          15.004664421081543
+        ],
+        [
+          0.3021217882633209,
+          15.211064338684082
+        ],
+        [
+          0.031478401273489,
+          15.293564796447754
+        ],
+        [
+          -0.24058620631694794,
+          15.211064338684082
+        ],
+        [
+          -0.5183032155036926,
+          15.004664421081543
+        ],
+        [
+          -13.825634956359863,
+          -0.9123614430427551
+        ],
+        [
+          -13.984865188598633,
+          -1.3361114263534546
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/F70.glb",
+      "source_family": "Fokker-70",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "3ade2555f12824e7172c89e51e98b68073d53fb309047ee91b01e8aea3735d59",
+      "planning_dimensions_m": {
+        "length": 30.91,
+        "span": 28.08,
+        "height": 8.5
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.010445500068084514,
+      "span_relative_error": 3.4234462634151345e-07
+    },
+    {
+      "id": "MD82",
+      "name": "McDonnell Douglas MD-80",
+      "length_m": 46.760101318359375,
+      "span_m": 32.106300354003906,
+      "height_m": 8.854972839355469,
+      "passengers": 155,
+      "footprint_local": [
+        [
+          5.797850131988525,
+          -23.380050659179688
+        ],
+        [
+          16.053150177001953,
+          -6.808990001678467
+        ],
+        [
+          16.049650192260742,
+          -5.920149803161621
+        ],
+        [
+          16.046049118041992,
+          -5.437769889831543
+        ],
+        [
+          15.966150283813477,
+          -5.253349781036377
+        ],
+        [
+          0.6978819966316223,
+          22.771949768066406
+        ],
+        [
+          0.526174008846283,
+          22.9919490814209
+        ],
+        [
+          0.296983003616333,
+          23.256250381469727
+        ],
+        [
+          -0.051210999488830566,
+          23.380050659179688
+        ],
+        [
+          -0.3581730127334595,
+          23.253450393676758
+        ],
+        [
+          -0.56843501329422,
+          22.995149612426758
+        ],
+        [
+          -0.7416179776191711,
+          22.768949508666992
+        ],
+        [
+          -1.0009080171585083,
+          22.329349517822266
+        ],
+        [
+          -15.966150283813477,
+          -5.253749847412109
+        ],
+        [
+          -16.046049118041992,
+          -5.438169956207275
+        ],
+        [
+          -16.049650192260742,
+          -5.9205498695373535
+        ],
+        [
+          -16.053150177001953,
+          -6.809390068054199
+        ],
+        [
+          -5.859499931335449,
+          -23.37955093383789
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/MD82.glb",
+      "source_family": "MD80",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "f8952724570e56c9351058c92af454ed0d98ed525caccc24081c9bf24fcd7413",
+      "planning_dimensions_m": {
+        "length": 45.06,
+        "span": 32.87,
+        "height": 9.05
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.03772972299954223,
+      "span_relative_error": 0.023233941162035025
+    },
+    {
+      "id": "MD90",
+      "name": "McDonnell Douglas MD-90",
+      "length_m": 46.760101318359375,
+      "span_m": 32.106300354003906,
+      "height_m": 8.741612434387207,
+      "passengers": 153,
+      "footprint_local": [
+        [
+          5.797850131988525,
+          -23.380050659179688
+        ],
+        [
+          16.053150177001953,
+          -6.808990001678467
+        ],
+        [
+          16.049650192260742,
+          -5.920149803161621
+        ],
+        [
+          16.046049118041992,
+          -5.437769889831543
+        ],
+        [
+          15.966150283813477,
+          -5.253349781036377
+        ],
+        [
+          0.6978819966316223,
+          22.771949768066406
+        ],
+        [
+          0.526174008846283,
+          22.9919490814209
+        ],
+        [
+          0.296983003616333,
+          23.256250381469727
+        ],
+        [
+          -0.051210999488830566,
+          23.380050659179688
+        ],
+        [
+          -0.3581730127334595,
+          23.253450393676758
+        ],
+        [
+          -0.56843501329422,
+          22.995149612426758
+        ],
+        [
+          -0.7416179776191711,
+          22.768949508666992
+        ],
+        [
+          -1.0009080171585083,
+          22.329349517822266
+        ],
+        [
+          -15.966150283813477,
+          -5.253749847412109
+        ],
+        [
+          -16.046049118041992,
+          -5.438169956207275
+        ],
+        [
+          -16.049650192260742,
+          -5.9205498695373535
+        ],
+        [
+          -16.053150177001953,
+          -6.809390068054199
+        ],
+        [
+          -5.859499931335449,
+          -23.37955093383789
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/MD90.glb",
+      "source_family": "MD90",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "5f3758819de2053830b25d3a0413173d8f89c34e81cc425df5b800b212fcdfae",
+      "planning_dimensions_m": {
+        "length": 46.5,
+        "span": 32.87,
+        "height": 9.35
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.00559357673891129,
+      "span_relative_error": 0.023233941162035025
+    },
+    {
+      "id": "B190",
+      "name": "Beechcraft 1900D",
+      "length_m": 17.78520393371582,
+      "span_m": 17.346080780029297,
+      "height_m": 4.904520034790039,
+      "passengers": 19,
+      "footprint_local": [
+        [
+          -8.673040390014648,
+          0.7862600088119507
+        ],
+        [
+          -2.771169900894165,
+          -8.84940242767334
+        ],
+        [
+          0.0,
+          -8.89260196685791
+        ],
+        [
+          2.771169900894165,
+          -8.84940242767334
+        ],
+        [
+          8.673040390014648,
+          0.7862600088119507
+        ],
+        [
+          8.673040390014648,
+          0.8822759985923767
+        ],
+        [
+          8.646039962768555,
+          1.3275120258331299
+        ],
+        [
+          8.568039894104004,
+          1.6776679754257202
+        ],
+        [
+          8.50747013092041,
+          1.7436989545822144
+        ],
+        [
+          0.10052700340747833,
+          8.844358444213867
+        ],
+        [
+          0.045441001653671265,
+          8.878767967224121
+        ],
+        [
+          0.0,
+          8.89260196685791
+        ],
+        [
+          -0.045441001653671265,
+          8.878767967224121
+        ],
+        [
+          -0.10052800178527832,
+          8.844356536865234
+        ],
+        [
+          -8.48136043548584,
+          1.7614179849624634
+        ],
+        [
+          -8.49882984161377,
+          1.7444239854812622
+        ],
+        [
+          -8.5593900680542,
+          1.6783939599990845
+        ],
+        [
+          -8.646039962768555,
+          1.3275120258331299
+        ],
+        [
+          -8.673040390014648,
+          0.8822759985923767
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B190.glb",
+      "source_family": "b1900d",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "570ad7da99b8018e71fc533755c7804471e9381d2d9dbccc3c16a4331d2a308b",
+      "planning_dimensions_m": {
+        "length": 17.62,
+        "span": 17.64,
+        "height": 4.72
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.009375932673996555,
+      "span_relative_error": 0.016662087299926513
+    },
+    {
+      "id": "BE99",
+      "name": "Beechcraft Model 99",
+      "length_m": 13.514556884765625,
+      "span_m": 13.825887680053711,
+      "height_m": 4.581543922424316,
+      "passengers": 15,
+      "footprint_local": [
+        [
+          -3.321763038635254,
+          -6.479830265045166
+        ],
+        [
+          -0.016450000926852226,
+          -6.7572784423828125
+        ],
+        [
+          0.024563999846577644,
+          -6.7572784423828125
+        ],
+        [
+          3.3250679969787598,
+          -6.48163366317749
+        ],
+        [
+          6.696267127990723,
+          0.3617664873600006
+        ],
+        [
+          6.710506916046143,
+          0.42378950119018555
+        ],
+        [
+          6.9129438400268555,
+          1.3660894632339478
+        ],
+        [
+          6.822052001953125,
+          1.507441520690918
+        ],
+        [
+          0.025397999212145805,
+          6.746637344360352
+        ],
+        [
+          0.0046629998832941055,
+          6.7572784423828125
+        ],
+        [
+          -0.016071999445557594,
+          6.746637344360352
+        ],
+        [
+          -6.822051048278809,
+          1.507441520690918
+        ],
+        [
+          -6.9129438400268555,
+          1.3660894632339478
+        ],
+        [
+          -6.710506916046143,
+          0.42378950119018555
+        ],
+        [
+          -6.696266174316406,
+          0.3617664873600006
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/BE99.glb",
+      "source_family": "beech99",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "ac11dce58f142cea7a0d570344e750608110054ec5304d69448f5637dfb2c5c0",
+      "planning_dimensions_m": {
+        "length": 13.58,
+        "span": 13.98,
+        "height": 4.38
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.004819080650543083,
+      "span_relative_error": 0.011023771097731722
+    },
+    {
+      "id": "E195",
+      "name": "Embraer E195",
+      "length_m": 38.69589614868164,
+      "span_m": 28.399974822998047,
+      "height_m": 10.03727912902832,
+      "passengers": 116,
+      "footprint_local": [
+        [
+          -14.199987411499023,
+          -4.103148937225342
+        ],
+        [
+          -5.017375469207764,
+          -19.029987335205078
+        ],
+        [
+          -0.233428493142128,
+          -19.34761619567871
+        ],
+        [
+          -0.22779150307178497,
+          -19.34768295288086
+        ],
+        [
+          -0.2110995054244995,
+          -19.347747802734375
+        ],
+        [
+          -0.18399250507354736,
+          -19.347803115844727
+        ],
+        [
+          -0.14751149713993073,
+          -19.347854614257812
+        ],
+        [
+          -0.10306049883365631,
+          -19.347896575927734
+        ],
+        [
+          -0.052346501499414444,
+          -19.347925186157227
+        ],
+        [
+          0.002681500045582652,
+          -19.347942352294922
+        ],
+        [
+          0.05990950018167496,
+          -19.34794807434082
+        ],
+        [
+          0.11713650077581406,
+          -19.347942352294922
+        ],
+        [
+          0.17216449975967407,
+          -19.347925186157227
+        ],
+        [
+          0.22287850081920624,
+          -19.347896575927734
+        ],
+        [
+          0.26733049750328064,
+          -19.347854614257812
+        ],
+        [
+          0.3038105070590973,
+          -19.347803115844727
+        ],
+        [
+          0.33091750741004944,
+          -19.347747802734375
+        ],
+        [
+          0.3476105034351349,
+          -19.34768295288086
+        ],
+        [
+          0.3532465100288391,
+          -19.34761619567871
+        ],
+        [
+          5.1296186447143555,
+          -19.013099670410156
+        ],
+        [
+          14.199987411499023,
+          -4.103147029876709
+        ],
+        [
+          14.195965766906738,
+          -3.819719076156616
+        ],
+        [
+          14.192499160766602,
+          -3.653517961502075
+        ],
+        [
+          14.184794425964355,
+          -3.535875082015991
+        ],
+        [
+          14.166247367858887,
+          -3.3423969745635986
+        ],
+        [
+          14.159687042236328,
+          -3.303494930267334
+        ],
+        [
+          14.142422676086426,
+          -3.244175910949707
+        ],
+        [
+          13.703573226928711,
+          -1.9760090112686157
+        ],
+        [
+          13.63209342956543,
+          -1.7721420526504517
+        ],
+        [
+          13.495508193969727,
+          -1.464961051940918
+        ],
+        [
+          0.4793885052204132,
+          19.09784507751465
+        ],
+        [
+          0.05991249904036522,
+          19.34794807434082
+        ],
+        [
+          -0.35956549644470215,
+          19.09784507751465
+        ],
+        [
+          -13.497052192687988,
+          -1.4649629592895508
+        ],
+        [
+          -13.633550643920898,
+          -1.7721439599990845
+        ],
+        [
+          -13.704906463623047,
+          -1.976011037826538
+        ],
+        [
+          -14.142592430114746,
+          -3.244178056716919
+        ],
+        [
+          -14.159862518310547,
+          -3.303497076034546
+        ],
+        [
+          -14.166359901428223,
+          -3.3423988819122314
+        ],
+        [
+          -14.184853553771973,
+          -3.535876989364624
+        ],
+        [
+          -14.192529678344727,
+          -3.653520107269287
+        ],
+        [
+          -14.195979118347168,
+          -3.819720983505249
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/E195.glb",
+      "source_family": "erj195",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "7859b7936657807eef96a12ed5fad31e0dbd1231d6c20e899a54a6ff894cdcf9",
+      "planning_dimensions_m": {
+        "length": 38.65,
+        "span": 28.72,
+        "height": 10.55
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0011874812078044514,
+      "span_relative_error": 0.011142937917895265
+    },
+    {
+      "id": "SF34",
+      "name": "Saab 340",
+      "length_m": 19.76702880859375,
+      "span_m": 21.243059158325195,
+      "height_m": 6.519244194030762,
+      "passengers": 34,
+      "footprint_local": [
+        [
+          -10.621529579162598,
+          0.10131549835205078
+        ],
+        [
+          -4.265989303588867,
+          -8.06468677520752
+        ],
+        [
+          0.0117595000192523,
+          -9.883514404296875
+        ],
+        [
+          4.327971458435059,
+          -8.047443389892578
+        ],
+        [
+          10.621521949768066,
+          0.10206150263547897
+        ],
+        [
+          10.621529579162598,
+          0.4665684998035431
+        ],
+        [
+          10.614729881286621,
+          0.5750734806060791
+        ],
+        [
+          10.601113319396973,
+          0.7521684765815735
+        ],
+        [
+          10.580665588378906,
+          0.9185094833374023
+        ],
+        [
+          10.532891273498535,
+          1.008191466331482
+        ],
+        [
+          10.444122314453125,
+          1.1281404495239258
+        ],
+        [
+          0.17655250430107117,
+          9.816028594970703
+        ],
+        [
+          0.005490500014275312,
+          9.883514404296875
+        ],
+        [
+          -0.16557249426841736,
+          9.816028594970703
+        ],
+        [
+          -10.44379711151123,
+          1.1273244619369507
+        ],
+        [
+          -10.53258228302002,
+          1.0074114799499512
+        ],
+        [
+          -10.580371856689453,
+          0.9177474975585938
+        ],
+        [
+          -10.600876808166504,
+          0.7514144778251648
+        ],
+        [
+          -10.614557266235352,
+          0.5743255019187927
+        ],
+        [
+          -10.621397972106934,
+          0.4658224880695343
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/SF34.glb",
+      "source_family": "saab-340",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "0050ca529daffcf0e261b7744c8c3e3b1bc0ddfc6475f25bcfc75fa2b5cfaed5",
+      "planning_dimensions_m": {
+        "length": 19.73,
+        "span": 21.44,
+        "height": 6.97
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0018767769180815799,
+      "span_relative_error": 0.009185673585578636
+    },
+    {
+      "id": "T154",
+      "name": "Tupolev Tu-154B",
+      "length_m": 50.45119857788086,
+      "span_m": 39.462100982666016,
+      "height_m": 12.263826370239258,
+      "passengers": 160,
+      "footprint_local": [
+        [
+          19.731050491333008,
+          -8.758600234985352
+        ],
+        [
+          19.731050491333008,
+          -8.182000160217285
+        ],
+        [
+          0.4496994912624359,
+          24.825498580932617
+        ],
+        [
+          0.30270451307296753,
+          25.073701858520508
+        ],
+        [
+          0.17306050658226013,
+          25.178199768066406
+        ],
+        [
+          5.0499998906161636e-05,
+          25.22559928894043
+        ],
+        [
+          -0.17296050488948822,
+          25.178199768066406
+        ],
+        [
+          -0.30260351300239563,
+          25.073701858520508
+        ],
+        [
+          -0.449598491191864,
+          24.825498580932617
+        ],
+        [
+          -19.73094940185547,
+          -8.182000160217285
+        ],
+        [
+          -19.731050491333008,
+          -8.748900413513184
+        ],
+        [
+          -19.731050491333008,
+          -10.43179988861084
+        ],
+        [
+          -6.763179302215576,
+          -25.22559928894043
+        ],
+        [
+          6.763279438018799,
+          -25.22559928894043
+        ],
+        [
+          19.731029510498047,
+          -10.43181037902832
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/T154.glb",
+      "source_family": "tu154b",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "6d30970b149ab8977c25241156a8120e041e0ebbe21a8c02912a54203c26d195",
+      "planning_dimensions_m": {
+        "length": 47.9,
+        "span": 37.55,
+        "height": 11.4
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.05326093064469438,
+      "span_relative_error": 0.05092146425209104
+    },
+    {
+      "id": "B753",
+      "name": "Boeing 757-300",
+      "length_m": 54.6762809753418,
+      "span_m": 39.955848693847656,
+      "height_m": 13.07239055633545,
+      "passengers": 240,
+      "footprint_local": [
+        [
+          -7.821715831756592,
+          -26.39672088623047
+        ],
+        [
+          0.00024399999529123306,
+          -27.3381404876709
+        ],
+        [
+          7.822134017944336,
+          -26.39672088623047
+        ],
+        [
+          19.96865463256836,
+          -6.786899566650391
+        ],
+        [
+          19.97140121459961,
+          -6.6698713302612305
+        ],
+        [
+          19.977924346923828,
+          -6.391854286193848
+        ],
+        [
+          19.35404396057129,
+          -4.369849681854248
+        ],
+        [
+          19.214168548583984,
+          -4.0889763832092285
+        ],
+        [
+          1.0983699560165405,
+          26.154659271240234
+        ],
+        [
+          0.5804380178451538,
+          27.01567840576172
+        ],
+        [
+          0.30367401242256165,
+          27.23082733154297
+        ],
+        [
+          0.1303669959306717,
+          27.309295654296875
+        ],
+        [
+          0.06300900131464005,
+          27.331729888916016
+        ],
+        [
+          -6.000000212225132e-06,
+          27.3381404876709
+        ],
+        [
+          -0.06302099674940109,
+          27.331729888916016
+        ],
+        [
+          -0.13037900626659393,
+          27.309295654296875
+        ],
+        [
+          -0.3036850094795227,
+          27.230823516845703
+        ],
+        [
+          -0.5804460048675537,
+          27.015674591064453
+        ],
+        [
+          -1.0983690023422241,
+          26.154647827148438
+        ],
+        [
+          -19.214168548583984,
+          -4.0889763832092285
+        ],
+        [
+          -19.35404396057129,
+          -4.369849681854248
+        ],
+        [
+          -19.977924346923828,
+          -6.391854286193848
+        ],
+        [
+          -19.97140121459961,
+          -6.6698713302612305
+        ],
+        [
+          -19.96865463256836,
+          -6.786899566650391
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B753.glb",
+      "source_family": "757",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "24838d63c1e1e3eaa2a2c0833b7dee9604905c6e5b1ba6846431f10eea89a9be",
+      "planning_dimensions_m": {
+        "length": 54.47,
+        "span": 38.05,
+        "height": 13.56
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.003787056642955719,
+      "span_relative_error": 0.050088007722671725
+    },
+    {
+      "id": "B773",
+      "name": "Boeing 777-300",
+      "length_m": 73.95238494873047,
+      "span_m": 60.37900161743164,
+      "height_m": 18.310535430908203,
+      "passengers": 368,
+      "footprint_local": [
+        [
+          -10.68554973602295,
+          -36.95323181152344
+        ],
+        [
+          -0.009759999811649323,
+          -36.976192474365234
+        ],
+        [
+          0.009770000353455544,
+          -36.976192474365234
+        ],
+        [
+          10.706958770751953,
+          -36.97093200683594
+        ],
+        [
+          30.160202026367188,
+          -11.068817138671875
+        ],
+        [
+          30.18950080871582,
+          -9.178167343139648
+        ],
+        [
+          30.18950080871582,
+          -8.842168807983398
+        ],
+        [
+          0.9589890241622925,
+          35.964393615722656
+        ],
+        [
+          0.45118001103401184,
+          36.72029113769531
+        ],
+        [
+          0.0,
+          36.976192474365234
+        ],
+        [
+          -0.4511699974536896,
+          36.72029113769531
+        ],
+        [
+          -0.9589790105819702,
+          35.964393615722656
+        ],
+        [
+          -30.18950080871582,
+          -8.842168807983398
+        ],
+        [
+          -30.18950080871582,
+          -9.178167343139648
+        ],
+        [
+          -30.160202026367188,
+          -11.068817138671875
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/B773.glb",
+      "source_family": "777",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "3b240e1aa9e7e39bc35fff158de5a5f3b8e5074ae2841f0706824f8050da1000",
+      "planning_dimensions_m": {
+        "length": 73.86,
+        "span": 60.93,
+        "height": 18.5
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": true,
+      "operation_issues": [],
+      "type_variant_verified": true,
+      "length_relative_error": 0.0012508116535400666,
+      "span_relative_error": 0.00904313774115147
+    },
+    {
+      "id": "DH8D",
+      "name": "de Havilland Dash 8 Q400",
+      "length_m": 38.77364730834961,
+      "span_m": 27.312898635864258,
+      "height_m": 8.692944526672363,
+      "passengers": 78,
+      "footprint_local": [
+        [
+          -4.4175496101379395,
+          -19.383106231689453
+        ],
+        [
+          4.35387659072876,
+          -19.386823654174805
+        ],
+        [
+          13.652149200439453,
+          0.659716010093689
+        ],
+        [
+          13.656449317932129,
+          1.1792609691619873
+        ],
+        [
+          13.651549339294434,
+          1.833469033241272
+        ],
+        [
+          0.30463549494743347,
+          19.183523178100586
+        ],
+        [
+          0.19150249660015106,
+          19.31772232055664
+        ],
+        [
+          -0.01588750071823597,
+          19.386823654174805
+        ],
+        [
+          -0.22327649593353271,
+          19.31772232055664
+        ],
+        [
+          -0.33661049604415894,
+          19.183523178100586
+        ],
+        [
+          -13.651549339294434,
+          1.8338350057601929
+        ],
+        [
+          -13.656449317932129,
+          1.1796269416809082
+        ],
+        [
+          -13.652148246765137,
+          0.660082995891571
+        ]
+      ],
+      "footprint_source": "Convex hull of all normalized GLB mesh vertices projected on XZ",
+      "model_file": "assets/aircraft/DH8D.glb",
+      "source_family": "Dash8",
+      "provenance_status": "distinct_original_FlightGear_AI_mesh",
+      "license": "GPL-2.0 per retained source COPYING",
+      "source": "https://github.com/FGDATA/fgdata",
+      "source_commit": "e41d83b90f80b88b28a2027aa9caa6e02ae0d64a",
+      "model_sha256": "0dba2f963f50ea9128a864c21551e6cddaf10c2fb6bd56384dbcc008f10f9c62",
+      "planning_dimensions_m": {
+        "length": 32.84,
+        "span": 28.42,
+        "height": 8.36
+      },
+      "passenger_count_source": "Configured reference research workload, not observed fleet inventory",
+      "operation_recommended": false,
+      "operation_issues": [
+        "Source mesh length differs from approximate planning reference by more than10percent"
+      ],
+      "type_variant_verified": true,
+      "length_relative_error": 0.18068353557702818,
+      "span_relative_error": 0.03895500929400928
+    }
+  ],
+  "scope": "Distinct community-authored civilian aircraft source meshes; historical types included; not a measured Tianjin fleet."
+}

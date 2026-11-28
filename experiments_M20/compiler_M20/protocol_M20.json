@@ -1,0 +1,41 @@
+{
+  "version": "M20-1",
+  "date": "2026-11-24",
+  "order_seed": 20261124,
+  "blocks": 5,
+  "modes": [
+    "SCALAR",
+    "BATCH_1",
+    "BATCH_2",
+    "BATCH_4",
+    "BATCH_8"
+  ],
+  "warmup": "one complete untimed pass per mode",
+  "timing": "complete layer construction and thread-pool lifecycle; source loading and hashing excluded",
+  "cache": "no persistent height-layer cache; source meshes loaded once before timing",
+  "semantics": "normalized little-endian WKB with 8-byte length prefix and SHA256",
+  "categories": [
+    "safety",
+    "bus",
+    "belt",
+    "fuel",
+    "catering",
+    "cleaning",
+    "water",
+    "tug",
+    "stairs"
+  ],
+  "unique_heights_m": [
+    2.398,
+    2.565,
+    3.15,
+    3.16,
+    3.25,
+    3.962,
+    4.464,
+    6.197
+  ],
+  "n_types": 39,
+  "n_layers": 312,
+  "total_triangle_inputs": 1259032
+}

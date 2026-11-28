@@ -1,0 +1,91 @@
+{
+  "resource_holds": {
+    "crew_hold": {
+      "hold_mean": 184.3340625,
+      "static_mean": 192.09776041666663,
+      "full_mean": 166.66653645833335,
+      "full_minus_hold_JH": {
+        "mean": -17.66752604166666,
+        "lo": -19.528152994791665,
+        "hi": -15.86306380208333,
+        "n": 20
+      },
+      "full_minus_hold_completed": {
+        "mean": 1.05,
+        "lo": 0.925,
+        "hi": 1.1875,
+        "n": 20
+      }
+    },
+    "zone_hold": {
+      "hold_mean": 174.79299479166667,
+      "static_mean": 192.09776041666663,
+      "full_mean": 166.66653645833335,
+      "full_minus_hold_JH": {
+        "mean": -8.126458333333332,
+        "lo": -9.386250651041662,
+        "hi": -6.854731770833337,
+        "n": 20
+      },
+      "full_minus_hold_completed": {
+        "mean": 0.3375,
+        "lo": 0.1875,
+        "hi": 0.5,
+        "n": 20
+      }
+    }
+  },
+  "scaling": {
+    "8": {
+      "pairs": 40,
+      "time_ratio_median": 1.0456336186860113,
+      "time_ratio_IQR": [
+        1.0094962554700408,
+        1.079587141866618
+      ],
+      "events_mean_static": 272.075,
+      "events_mean_repair": 369.075,
+      "completed_mean_pooled": 6.9125,
+      "censored_mean_pooled": 1.0875
+    },
+    "16": {
+      "pairs": 40,
+      "time_ratio_median": 1.0991802622681723,
+      "time_ratio_IQR": [
+        1.0488934361781646,
+        1.1281468731260722
+      ],
+      "events_mean_static": 305.9,
+      "events_mean_repair": 452.075,
+      "completed_mean_pooled": 6.7125,
+      "censored_mean_pooled": 9.2875
+    },
+    "32": {
+      "pairs": 40,
+      "time_ratio_median": 1.0519779860562672,
+      "time_ratio_IQR": [
+        0.9994134756539683,
+        1.1178446116063556
+      ],
+      "events_mean_static": 324.6,
+      "events_mean_repair": 464.3,
+      "completed_mean_pooled": 6.7875,
+      "censored_mean_pooled": 25.2125
+    },
+    "64": {
+      "pairs": 40,
+      "time_ratio_median": 1.0806191239983272,
+      "time_ratio_IQR": [
+        1.0328192989896485,
+        1.1273896141200888
+      ],
+      "events_mean_static": 355.325,
+      "events_mean_repair": 493.975,
+      "completed_mean_pooled": 6.7125,
+      "censored_mean_pooled": 57.2875
+    }
+  },
+  "scaling_audited_runs": 320,
+  "scaling_attempts": 16061,
+  "scaling_accepted": 15170
+}

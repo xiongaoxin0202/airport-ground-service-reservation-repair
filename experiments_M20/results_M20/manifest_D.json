@@ -1,0 +1,11 @@
+{
+  "study": "D",
+  "jobs": 160,
+  "completed": 160,
+  "failures": [],
+  "elapsed_seconds": 124.89082970004529,
+  "csv": "results_M20\\rows_D.csv",
+  "all_audits_pass": true,
+  "reservation_policy": "nominal_bound",
+  "work_cap_equals_bound": true
+}

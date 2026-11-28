@@ -1,0 +1,6340 @@
+{
+  "design": {
+    "sizes": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "n_stands": 4,
+    "seeds": [
+      1900001,
+      1900002,
+      1900003,
+      1900004,
+      1900005,
+      1900006,
+      1900007,
+      1900008,
+      1900009,
+      1900010
+    ],
+    "seed_policy": "same ten M21-only seeds reused at each N; disjoint from M20",
+    "cells": [
+      {
+        "fleet": 1,
+        "condition": "nominal"
+      },
+      {
+        "fleet": 1,
+        "condition": "stress"
+      },
+      {
+        "fleet": 2,
+        "condition": "nominal"
+      },
+      {
+        "fleet": 2,
+        "condition": "stress"
+      }
+    ],
+    "methods": [
+      "FIFO",
+      "REPAIR_FIFO"
+    ],
+    "runs_per_scale": 80,
+    "total_runs": 320,
+    "lambda_bound": 1.7,
+    "lambda_definition": "service-bound multiplier; work cap equals this bound, not an arrival rate",
+    "arrival_window_seconds": {
+      "nominal": 900,
+      "stress": 450
+    },
+    "visibility_speed_factor": {
+      "nominal": 1.0,
+      "stress": 0.65
+    },
+    "work_cap": "bound=1.7",
+    "reservation_policy": "policy-known nominal_bound",
+    "worker_isolation": "one fresh spawned process per run; 12 concurrent workers",
+    "runtime_definition": "runtime_s is engine loop time; wall_total_s includes construction and audits",
+    "rss_definition": "OS process high-water RSS/working set read at simulation end (POSIX ru_maxrss; Windows PeakWorkingSetSize); excludes subsequent audit allocations; fresh process per run",
+    "quantile_definition": "linear interpolation at position (n-1)*q",
+    "slope_definition": "OLS of per-size p50 against log2(N), N=8/16/32/64; exponent-like scaling coefficient",
+    "JH_definition": "M20 outcomes JH_h6: mean total delay at the 6-hour evaluation horizon",
+    "fallback_definition": "repair_attempts - repair_accepted; rejected repair retains original accepted suffix"
+  },
+  "overall": {
+    "expected_runs": 320,
+    "successful_runs": 320,
+    "failed_runs": 0,
+    "all_audits_pass": true,
+    "runtime_s": {
+      "n": 320,
+      "p50": 28.492110350052826,
+      "p95": 44.960950344929,
+      "mean": 30.887799320313935,
+      "min": 17.38659069989808,
+      "max": 48.75715610012412
+    },
+    "wall_total_s": {
+      "n": 320,
+      "p50": 43.4368730999995,
+      "p95": 61.83454056488117,
+      "mean": 42.037257455004145,
+      "min": 23.569433400174603,
+      "max": 72.34547640010715
+    },
+    "build_s": {
+      "n": 320,
+      "p50": 4.590777950012125,
+      "p95": 6.902281465160195,
+      "mean": 4.691971514065517,
+      "min": 2.541485100053251,
+      "max": 7.267704300116748
+    },
+    "audit_s": {
+      "n": 320,
+      "p50": 5.244156950036995,
+      "p95": 13.593449295009489,
+      "mean": 6.456668648430787,
+      "min": 2.4655379001051188,
+      "max": 23.657988300081342
+    },
+    "peak_queue_length": {
+      "n": 320,
+      "p50": 32.5,
+      "p95": 68.05000000000001,
+      "mean": 36.559375,
+      "min": 14.0,
+      "max": 71.0
+    },
+    "peak_dynamic_intervals": {
+      "n": 320,
+      "p50": 2574.0,
+      "p95": 3480.0,
+      "mean": 2673.18125,
+      "min": 2030.0,
+      "max": 3714.0
+    },
+    "final_dynamic_intervals": {
+      "n": 320,
+      "p50": 2574.0,
+      "p95": 3480.0,
+      "mean": 2673.18125,
+      "min": 2030.0,
+      "max": 3714.0
+    },
+    "candidate_proposals": {
+      "n": 320,
+      "p50": 166.0,
+      "p95": 240.05,
+      "mean": 173.875,
+      "min": 125.0,
+      "max": 274.0
+    },
+    "process_peak_rss_mb": {
+      "n": 320,
+      "p50": 81.822265625,
+      "p95": 86.41015625,
+      "mean": 81.9445068359375,
+      "min": 77.2890625,
+      "max": 88.0078125
+    },
+    "completed": {
+      "n": 320,
+      "p50": 7.0,
+      "p95": 9.0,
+      "mean": 6.78125,
+      "min": 4.0,
+      "max": 10.0
+    },
+    "censored": {
+      "n": 320,
+      "p50": 17.0,
+      "p95": 59.0,
+      "mean": 23.21875,
+      "min": 0.0,
+      "max": 59.0
+    },
+    "JH_h6": {
+      "n": 320,
+      "p50": 253.53307291666667,
+      "p95": 283.94151041666663,
+      "mean": 240.49814371744793,
+      "min": 136.16041666666666,
+      "max": 287.6458333333333
+    },
+    "repair_attempts": 16061,
+    "repair_accepted": 15170,
+    "repair_fallback": 891,
+    "repair_acceptance_rate": 0.9445240022414545,
+    "repair_fallback_rate": 0.055475997758545545,
+    "repair_rejection_reasons": {
+      "no_earlier_start": 807,
+      "no_suffix": 0,
+      "no_unused_hold": 84
+    },
+    "completed_total": 2170,
+    "censored_total": 7430,
+    "all_flights_completed": false
+  },
+  "by_method": {
+    "FIFO": {
+      "expected_runs": 160,
+      "successful_runs": 160,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 160,
+        "p50": 27.76347394986078,
+        "p95": 43.004818820033684,
+        "mean": 29.941411907505245,
+        "min": 17.38659069989808,
+        "max": 45.074632399948314
+      },
+      "wall_total_s": {
+        "n": 160,
+        "p50": 38.21787305001635,
+        "p95": 57.26035920493304,
+        "mean": 40.71196315562556,
+        "min": 23.569433400174603,
+        "max": 71.31029839999974
+      },
+      "build_s": {
+        "n": 160,
+        "p50": 4.590777950012125,
+        "p95": 6.903917189908679,
+        "mean": 4.714234615633904,
+        "min": 2.557625599903986,
+        "max": 7.099945800146088
+      },
+      "audit_s": {
+        "n": 160,
+        "p50": 5.055887899943627,
+        "p95": 12.316007094993255,
+        "mean": 6.055603511244408,
+        "min": 2.4655379001051188,
+        "max": 23.511033500079066
+      },
+      "peak_queue_length": {
+        "n": 160,
+        "p50": 32.5,
+        "p95": 68.04999999999998,
+        "mean": 36.5125,
+        "min": 14.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 160,
+        "p50": 2436.0,
+        "p95": 3202.2999999999997,
+        "mean": 2523.38125,
+        "min": 2030.0,
+        "max": 3278.0
+      },
+      "final_dynamic_intervals": {
+        "n": 160,
+        "p50": 2436.0,
+        "p95": 3202.2999999999997,
+        "mean": 2523.38125,
+        "min": 2030.0,
+        "max": 3278.0
+      },
+      "candidate_proposals": {
+        "n": 160,
+        "p50": 154.5,
+        "p95": 220.14999999999995,
+        "mean": 165.55,
+        "min": 125.0,
+        "max": 237.0
+      },
+      "process_peak_rss_mb": {
+        "n": 160,
+        "p50": 80.56640625,
+        "p95": 84.2251953125,
+        "mean": 80.83251953125,
+        "min": 77.2890625,
+        "max": 85.00390625
+      },
+      "completed": {
+        "n": 160,
+        "p50": 6.0,
+        "p95": 8.0,
+        "mean": 6.1,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 160,
+        "p50": 17.0,
+        "p95": 59.0,
+        "mean": 23.9,
+        "min": 0.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 160,
+        "p50": 258.78151041666666,
+        "p95": 284.7796484375,
+        "mean": 246.1660921223958,
+        "min": 153.3375,
+        "max": 287.6458333333333
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 976,
+      "censored_total": 3824,
+      "all_flights_completed": false
+    },
+    "REPAIR_FIFO": {
+      "expected_runs": 160,
+      "successful_runs": 160,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 160,
+        "p50": 30.610368300112896,
+        "p95": 46.57406994507182,
+        "mean": 31.834186733122625,
+        "min": 18.032753400038928,
+        "max": 48.75715610012412
+      },
+      "wall_total_s": {
+        "n": 160,
+        "p50": 45.82157465000637,
+        "p95": 63.81305158507311,
+        "mean": 43.36255175438273,
+        "min": 24.13416159991175,
+        "max": 72.34547640010715
+      },
+      "build_s": {
+        "n": 160,
+        "p50": 4.6152128499234095,
+        "p95": 6.766771669930311,
+        "mean": 4.66970841249713,
+        "min": 2.541485100053251,
+        "max": 7.267704300116748
+      },
+      "audit_s": {
+        "n": 160,
+        "p50": 5.520019949995913,
+        "p95": 14.60118725993668,
+        "mean": 6.857733785617166,
+        "min": 2.6438891999423504,
+        "max": 23.657988300081342
+      },
+      "peak_queue_length": {
+        "n": 160,
+        "p50": 32.5,
+        "p95": 68.04999999999998,
+        "mean": 36.60625,
+        "min": 15.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 160,
+        "p50": 2748.5,
+        "p95": 3548.1,
+        "mean": 2822.98125,
+        "min": 2234.0,
+        "max": 3714.0
+      },
+      "final_dynamic_intervals": {
+        "n": 160,
+        "p50": 2748.5,
+        "p95": 3548.1,
+        "mean": 2822.98125,
+        "min": 2234.0,
+        "max": 3714.0
+      },
+      "candidate_proposals": {
+        "n": 160,
+        "p50": 170.0,
+        "p95": 248.09999999999997,
+        "mean": 182.2,
+        "min": 130.0,
+        "max": 274.0
+      },
+      "process_peak_rss_mb": {
+        "n": 160,
+        "p50": 82.6171875,
+        "p95": 86.7859375,
+        "mean": 83.056494140625,
+        "min": 79.35546875,
+        "max": 88.0078125
+      },
+      "completed": {
+        "n": 160,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 7.4625,
+        "min": 6.0,
+        "max": 10.0
+      },
+      "censored": {
+        "n": 160,
+        "p50": 16.5,
+        "p95": 57.04999999999998,
+        "mean": 22.5375,
+        "min": 0.0,
+        "max": 58.0
+      },
+      "JH_h6": {
+        "n": 160,
+        "p50": 251.46197916666668,
+        "p95": 282.7052473958333,
+        "mean": 234.83019531250002,
+        "min": 136.16041666666666,
+        "max": 284.51979166666666
+      },
+      "repair_attempts": 16061,
+      "repair_accepted": 15170,
+      "repair_fallback": 891,
+      "repair_acceptance_rate": 0.9445240022414545,
+      "repair_fallback_rate": 0.055475997758545545,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 807,
+        "no_suffix": 0,
+        "no_unused_hold": 84
+      },
+      "completed_total": 1194,
+      "censored_total": 3606,
+      "all_flights_completed": false
+    }
+  },
+  "by_size": {
+    "8": {
+      "expected_runs": 80,
+      "successful_runs": 80,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 80,
+        "p50": 27.695508050033823,
+        "p95": 40.930040224979166,
+        "mean": 29.498421002496617,
+        "min": 17.99510610010475,
+        "max": 42.08089100010693
+      },
+      "wall_total_s": {
+        "n": 80,
+        "p50": 39.17126490001101,
+        "p95": 58.752266830008004,
+        "mean": 40.364382167498114,
+        "min": 23.569433400174603,
+        "max": 68.1187404000666
+      },
+      "build_s": {
+        "n": 80,
+        "p50": 4.648129100096412,
+        "p95": 6.761682374938391,
+        "mean": 4.667089095001574,
+        "min": 2.541485100053251,
+        "max": 7.099945800146088
+      },
+      "audit_s": {
+        "n": 80,
+        "p50": 4.606548200012185,
+        "p95": 13.828288294933735,
+        "mean": 6.198117011249996,
+        "min": 2.612987200031057,
+        "max": 19.878758399980143
+      },
+      "peak_queue_length": {
+        "n": 80,
+        "p50": 20.5,
+        "p95": 27.0,
+        "mean": 20.5375,
+        "min": 14.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 80,
+        "p50": 2391.0,
+        "p95": 2574.0,
+        "mean": 2383.6625,
+        "min": 2030.0,
+        "max": 2582.0
+      },
+      "final_dynamic_intervals": {
+        "n": 80,
+        "p50": 2391.0,
+        "p95": 2574.0,
+        "mean": 2383.6625,
+        "min": 2030.0,
+        "max": 2582.0
+      },
+      "candidate_proposals": {
+        "n": 80,
+        "p50": 149.5,
+        "p95": 184.0,
+        "mean": 152.925,
+        "min": 125.0,
+        "max": 193.0
+      },
+      "process_peak_rss_mb": {
+        "n": 80,
+        "p50": 80.51953125,
+        "p95": 83.169921875,
+        "mean": 80.545654296875,
+        "min": 77.2890625,
+        "max": 83.48046875
+      },
+      "completed": {
+        "n": 80,
+        "p50": 7.0,
+        "p95": 8.0,
+        "mean": 6.9125,
+        "min": 4.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 80,
+        "p50": 1.0,
+        "p95": 3.0,
+        "mean": 1.0875,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "JH_h6": {
+        "n": 80,
+        "p50": 185.16875,
+        "p95": 209.86822916666665,
+        "mean": 179.00020833333332,
+        "min": 136.16041666666666,
+        "max": 228.4354166666667
+      },
+      "repair_attempts": 3491,
+      "repair_accepted": 3325,
+      "repair_fallback": 166,
+      "repair_acceptance_rate": 0.9524491549699227,
+      "repair_fallback_rate": 0.047550845030077345,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 154,
+        "no_suffix": 0,
+        "no_unused_hold": 12
+      },
+      "completed_total": 553,
+      "censored_total": 87,
+      "all_flights_completed": false
+    },
+    "16": {
+      "expected_runs": 80,
+      "successful_runs": 80,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 80,
+        "p50": 29.54393409995828,
+        "p95": 46.13371141008101,
+        "mean": 31.085891386252477,
+        "min": 17.429095800034702,
+        "max": 47.93893889989704
+      },
+      "wall_total_s": {
+        "n": 80,
+        "p50": 41.326591650024056,
+        "p95": 61.20914849512046,
+        "mean": 41.96820620500948,
+        "min": 24.89358859998174,
+        "max": 72.34547640010715
+      },
+      "build_s": {
+        "n": 80,
+        "p50": 4.413802900002338,
+        "p95": 6.743654494918882,
+        "mean": 4.6544396675104505,
+        "min": 2.621575500117615,
+        "max": 7.267704300116748
+      },
+      "audit_s": {
+        "n": 80,
+        "p50": 5.237351200077683,
+        "p95": 12.14007821001578,
+        "mean": 6.2271044237510065,
+        "min": 2.770276599796489,
+        "max": 23.657988300081342
+      },
+      "peak_queue_length": {
+        "n": 80,
+        "p50": 23.5,
+        "p95": 27.0,
+        "mean": 22.45,
+        "min": 18.0,
+        "max": 31.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 80,
+        "p50": 2778.0,
+        "p95": 3529.0,
+        "mean": 2778.3875,
+        "min": 2050.0,
+        "max": 3654.0
+      },
+      "final_dynamic_intervals": {
+        "n": 80,
+        "p50": 2778.0,
+        "p95": 3529.0,
+        "mean": 2778.3875,
+        "min": 2050.0,
+        "max": 3654.0
+      },
+      "candidate_proposals": {
+        "n": 80,
+        "p50": 173.5,
+        "p95": 245.25,
+        "mean": 180.9,
+        "min": 129.0,
+        "max": 268.0
+      },
+      "process_peak_rss_mb": {
+        "n": 80,
+        "p50": 81.6171875,
+        "p95": 86.41015625,
+        "mean": 81.93603515625,
+        "min": 78.03125,
+        "max": 86.78515625
+      },
+      "completed": {
+        "n": 80,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 6.7125,
+        "min": 5.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 80,
+        "p50": 9.0,
+        "p95": 11.0,
+        "mean": 9.2875,
+        "min": 7.0,
+        "max": 11.0
+      },
+      "JH_h6": {
+        "n": 80,
+        "p50": 237.7859375,
+        "p95": 252.9423958333333,
+        "mean": 237.41234375,
+        "min": 210.021875,
+        "max": 261.59791666666666
+      },
+      "repair_attempts": 4220,
+      "repair_accepted": 3985,
+      "repair_fallback": 235,
+      "repair_acceptance_rate": 0.9443127962085308,
+      "repair_fallback_rate": 0.05568720379146919,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 214,
+        "no_suffix": 0,
+        "no_unused_hold": 21
+      },
+      "completed_total": 537,
+      "censored_total": 743,
+      "all_flights_completed": false
+    },
+    "32": {
+      "expected_runs": 80,
+      "successful_runs": 80,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 80,
+        "p50": 30.454067149898037,
+        "p95": 44.98656400004402,
+        "mean": 31.54643408876145,
+        "min": 17.870939400047064,
+        "max": 48.75715610012412
+      },
+      "wall_total_s": {
+        "n": 80,
+        "p50": 46.39341374998912,
+        "p95": 62.83058608015999,
+        "mean": 43.12856286125607,
+        "min": 24.026820400031283,
+        "max": 71.86470640008338
+      },
+      "build_s": {
+        "n": 80,
+        "p50": 4.693394300062209,
+        "p95": 6.900130474928301,
+        "mean": 4.7231071074988,
+        "min": 2.6304760000202805,
+        "max": 7.197355200070888
+      },
+      "audit_s": {
+        "n": 80,
+        "p50": 5.648321600048803,
+        "p95": 14.312685559864605,
+        "mean": 6.858024939987809,
+        "min": 2.4655379001051188,
+        "max": 23.511033500079066
+      },
+      "peak_queue_length": {
+        "n": 80,
+        "p50": 35.5,
+        "p95": 40.14999999999999,
+        "mean": 36.075,
+        "min": 34.0,
+        "max": 44.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 80,
+        "p50": 2779.5,
+        "p95": 3495.0,
+        "mean": 2770.35,
+        "min": 2050.0,
+        "max": 3678.0
+      },
+      "final_dynamic_intervals": {
+        "n": 80,
+        "p50": 2779.5,
+        "p95": 3495.0,
+        "mean": 2770.35,
+        "min": 2050.0,
+        "max": 3678.0
+      },
+      "candidate_proposals": {
+        "n": 80,
+        "p50": 173.5,
+        "p95": 241.0,
+        "mean": 181.2625,
+        "min": 127.0,
+        "max": 255.0
+      },
+      "process_peak_rss_mb": {
+        "n": 80,
+        "p50": 82.291015625,
+        "p95": 86.249609375,
+        "mean": 82.31884765625,
+        "min": 78.22265625,
+        "max": 87.09375
+      },
+      "completed": {
+        "n": 80,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 6.7875,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 80,
+        "p50": 25.0,
+        "p95": 27.0,
+        "mean": 25.2125,
+        "min": 23.0,
+        "max": 28.0
+      },
+      "JH_h6": {
+        "n": 80,
+        "p50": 266.0208333333333,
+        "p95": 274.8515885416667,
+        "mean": 265.4829427083333,
+        "min": 252.70937500000002,
+        "max": 279.20416666666665
+      },
+      "repair_attempts": 4186,
+      "repair_accepted": 3936,
+      "repair_fallback": 250,
+      "repair_acceptance_rate": 0.9402771141901577,
+      "repair_fallback_rate": 0.05972288580984233,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 228,
+        "no_suffix": 0,
+        "no_unused_hold": 22
+      },
+      "completed_total": 543,
+      "censored_total": 2017,
+      "all_flights_completed": false
+    },
+    "64": {
+      "expected_runs": 80,
+      "successful_runs": 80,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 80,
+        "p50": 30.510791250038892,
+        "p95": 45.07613412495702,
+        "mean": 31.42045080374519,
+        "min": 17.38659069989808,
+        "max": 48.74119480000809
+      },
+      "wall_total_s": {
+        "n": 80,
+        "p50": 42.97263750003185,
+        "p95": 59.72207618979736,
+        "mean": 42.68787858625292,
+        "min": 24.017731299856678,
+        "max": 69.58585879998282
+      },
+      "build_s": {
+        "n": 80,
+        "p50": 4.660814950009808,
+        "p95": 6.998304185015149,
+        "mean": 4.723250186251244,
+        "min": 2.557625599903986,
+        "max": 7.058105599833652
+      },
+      "audit_s": {
+        "n": 80,
+        "p50": 5.628637199988589,
+        "p95": 12.799266015016471,
+        "mean": 6.543428218734334,
+        "min": 2.982237899908796,
+        "max": 21.71123699983582
+      },
+      "peak_queue_length": {
+        "n": 80,
+        "p50": 67.0,
+        "p95": 69.05,
+        "mean": 67.175,
+        "min": 66.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 80,
+        "p50": 2731.0,
+        "p95": 3494.3,
+        "mean": 2760.325,
+        "min": 2050.0,
+        "max": 3714.0
+      },
+      "final_dynamic_intervals": {
+        "n": 80,
+        "p50": 2731.0,
+        "p95": 3494.3,
+        "mean": 2760.325,
+        "min": 2050.0,
+        "max": 3714.0
+      },
+      "candidate_proposals": {
+        "n": 80,
+        "p50": 168.0,
+        "p95": 242.2,
+        "mean": 180.4125,
+        "min": 129.0,
+        "max": 274.0
+      },
+      "process_peak_rss_mb": {
+        "n": 80,
+        "p50": 82.978515625,
+        "p95": 86.8275390625,
+        "mean": 82.977490234375,
+        "min": 78.9921875,
+        "max": 88.0078125
+      },
+      "completed": {
+        "n": 80,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 6.7125,
+        "min": 5.0,
+        "max": 10.0
+      },
+      "censored": {
+        "n": 80,
+        "p50": 57.0,
+        "p95": 59.0,
+        "mean": 57.2875,
+        "min": 54.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 80,
+        "p50": 281.24114583333335,
+        "p95": 285.4766536458334,
+        "mean": 280.09708007812503,
+        "min": 270.76041666666663,
+        "max": 287.6458333333333
+      },
+      "repair_attempts": 4164,
+      "repair_accepted": 3924,
+      "repair_fallback": 240,
+      "repair_acceptance_rate": 0.9423631123919308,
+      "repair_fallback_rate": 0.05763688760806916,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 211,
+        "no_suffix": 0,
+        "no_unused_hold": 29
+      },
+      "completed_total": 537,
+      "censored_total": 4583,
+      "all_flights_completed": false
+    }
+  },
+  "by_size_method": {
+    "8:FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 27.291969000012614,
+        "p95": 40.803199169971045,
+        "mean": 28.935925827501343,
+        "min": 17.99510610010475,
+        "max": 42.08089100010693
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 38.21787305001635,
+        "p95": 56.0536127549014,
+        "mean": 39.345541489997416,
+        "min": 23.569433400174603,
+        "max": 68.1187404000666
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.573523950064555,
+        "p95": 6.80601474508876,
+        "mean": 4.7000691475172065,
+        "min": 2.7118718000128865,
+        "max": 7.099945800146088
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 4.238547549932264,
+        "p95": 12.370016994990872,
+        "mean": 5.70883644252317,
+        "min": 2.612987200031057,
+        "max": 19.878758399980143
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 20.5,
+        "p95": 27.0,
+        "mean": 20.4,
+        "min": 14.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2351.0,
+        "p95": 2574.0,
+        "mean": 2332.175,
+        "min": 2030.0,
+        "max": 2582.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2351.0,
+        "p95": 2574.0,
+        "mean": 2332.175,
+        "min": 2030.0,
+        "max": 2582.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 148.0,
+        "p95": 184.05,
+        "mean": 151.775,
+        "min": 125.0,
+        "max": 188.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 79.642578125,
+        "p95": 81.8126953125,
+        "mean": 79.83603515625,
+        "min": 77.2890625,
+        "max": 82.32421875
+      },
+      "completed": {
+        "n": 40,
+        "p50": 6.0,
+        "p95": 8.0,
+        "mean": 6.25,
+        "min": 4.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 2.0,
+        "p95": 3.0,
+        "mean": 1.75,
+        "min": 0.0,
+        "max": 4.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 193.01145833333334,
+        "p95": 214.06677083333335,
+        "mean": 191.25145833333335,
+        "min": 153.3375,
+        "max": 228.4354166666667
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 250,
+      "censored_total": 70,
+      "all_flights_completed": false
+    },
+    "8:REPAIR_FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 29.813766000093892,
+        "p95": 40.94847601498477,
+        "mean": 30.06091617749189,
+        "min": 18.032753400038928,
+        "max": 41.529403399908915
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 41.55596645001788,
+        "p95": 60.27989708490203,
+        "mean": 41.38322284499882,
+        "min": 24.13416159991175,
+        "max": 65.15158089995384
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.720626650028862,
+        "p95": 6.73538320499938,
+        "mean": 4.634109042485943,
+        "min": 2.541485100053251,
+        "max": 7.0502556001301855
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 4.883221649914049,
+        "p95": 14.749881334940424,
+        "mean": 6.687397579976823,
+        "min": 2.6438891999423504,
+        "max": 19.599994600052014
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 20.5,
+        "p95": 27.049999999999997,
+        "mean": 20.675,
+        "min": 15.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2438.0,
+        "p95": 2572.1,
+        "mean": 2435.15,
+        "min": 2234.0,
+        "max": 2576.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2438.0,
+        "p95": 2572.1,
+        "mean": 2435.15,
+        "min": 2234.0,
+        "max": 2576.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 149.5,
+        "p95": 180.2,
+        "mean": 154.075,
+        "min": 130.0,
+        "max": 193.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 81.146484375,
+        "p95": 83.233984375,
+        "mean": 81.2552734375,
+        "min": 79.35546875,
+        "max": 83.48046875
+      },
+      "completed": {
+        "n": 40,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.575,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 0.0,
+        "p95": 1.0499999999999972,
+        "mean": 0.425,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 170.31354166666665,
+        "p95": 192.24854166666665,
+        "mean": 166.74895833333332,
+        "min": 136.16041666666666,
+        "max": 194.99166666666665
+      },
+      "repair_attempts": 3491,
+      "repair_accepted": 3325,
+      "repair_fallback": 166,
+      "repair_acceptance_rate": 0.9524491549699227,
+      "repair_fallback_rate": 0.047550845030077345,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 154,
+        "no_suffix": 0,
+        "no_unused_hold": 12
+      },
+      "completed_total": 303,
+      "censored_total": 17,
+      "all_flights_completed": false
+    },
+    "16:FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 28.950358350062743,
+        "p95": 42.112111444922625,
+        "mean": 29.75310515250312,
+        "min": 17.429095800034702,
+        "max": 43.566495300037786
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 40.7769590500975,
+        "p95": 56.301388950075484,
+        "mean": 40.79076918749488,
+        "min": 24.89358859998174,
+        "max": 58.92193270009011
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.399158249958418,
+        "p95": 6.745604784926399,
+        "mean": 4.645534452499123,
+        "min": 2.621575500117615,
+        "max": 7.086198600009084
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 5.515499499975704,
+        "p95": 12.353666640084702,
+        "mean": 6.391401484992821,
+        "min": 2.770276599796489,
+        "max": 14.323364899959415
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 23.5,
+        "p95": 27.099999999999994,
+        "mean": 22.4,
+        "min": 18.0,
+        "max": 31.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2514.0,
+        "p95": 3183.0,
+        "mean": 2576.775,
+        "min": 2050.0,
+        "max": 3234.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2514.0,
+        "p95": 3183.0,
+        "mean": 2576.775,
+        "min": 2050.0,
+        "max": 3234.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 156.0,
+        "p95": 220.34999999999997,
+        "mean": 169.325,
+        "min": 129.0,
+        "max": 228.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 80.115234375,
+        "p95": 83.587890625,
+        "mean": 80.5900390625,
+        "min": 78.03125,
+        "max": 83.80859375
+      },
+      "completed": {
+        "n": 40,
+        "p50": 6.0,
+        "p95": 8.0,
+        "mean": 5.975,
+        "min": 5.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 10.0,
+        "p95": 11.0,
+        "mean": 10.025,
+        "min": 8.0,
+        "max": 11.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 246.89322916666669,
+        "p95": 256.1329166666667,
+        "mean": 243.77111979166665,
+        "min": 224.88645833333334,
+        "max": 261.59791666666666
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 239,
+      "censored_total": 401,
+      "all_flights_completed": false
+    },
+    "16:REPAIR_FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 30.683033149922267,
+        "p95": 46.69056892984081,
+        "mean": 32.41867762000184,
+        "min": 19.75264110020362,
+        "max": 47.93893889989704
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 41.547500550048426,
+        "p95": 62.01700467998162,
+        "mean": 43.145643222524086,
+        "min": 27.001964900176972,
+        "max": 72.34547640010715
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.6652765000471845,
+        "p95": 6.740731345000676,
+        "mean": 4.663344882521779,
+        "min": 2.722097699996084,
+        "max": 7.267704300116748
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 5.0440810499712825,
+        "p95": 10.136961949989194,
+        "mean": 6.062807362509193,
+        "min": 3.2525048998650163,
+        "max": 23.657988300081342
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 23.5,
+        "p95": 27.0,
+        "mean": 22.5,
+        "min": 18.0,
+        "max": 31.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2887.0,
+        "p95": 3566.4999999999995,
+        "mean": 2980.0,
+        "min": 2403.0,
+        "max": 3654.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2887.0,
+        "p95": 3566.4999999999995,
+        "mean": 2980.0,
+        "min": 2403.0,
+        "max": 3654.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 178.5,
+        "p95": 250.25,
+        "mean": 192.475,
+        "min": 145.0,
+        "max": 268.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 83.22265625,
+        "p95": 86.4384765625,
+        "mean": 83.28203125,
+        "min": 80.3359375,
+        "max": 86.78515625
+      },
+      "completed": {
+        "n": 40,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 7.45,
+        "min": 6.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 9.0,
+        "p95": 10.0,
+        "mean": 8.55,
+        "min": 7.0,
+        "max": 10.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 233.28177083333333,
+        "p95": 246.1485416666667,
+        "mean": 231.05356770833333,
+        "min": 210.021875,
+        "max": 250.21458333333334
+      },
+      "repair_attempts": 4220,
+      "repair_accepted": 3985,
+      "repair_fallback": 235,
+      "repair_acceptance_rate": 0.9443127962085308,
+      "repair_fallback_rate": 0.05568720379146919,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 214,
+        "no_suffix": 0,
+        "no_unused_hold": 21
+      },
+      "completed_total": 298,
+      "censored_total": 342,
+      "all_flights_completed": false
+    },
+    "32:FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 29.930257700034417,
+        "p95": 43.835812734882346,
+        "mean": 30.72257993503008,
+        "min": 17.870939400047064,
+        "max": 44.985206600045785
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 41.69036809995305,
+        "p95": 59.35915842987596,
+        "mean": 41.770900555001575,
+        "min": 24.026820400031283,
+        "max": 71.31029839999974
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.727665450191125,
+        "p95": 6.881617919972632,
+        "mean": 4.763577827508561,
+        "min": 2.7669550999999046,
+        "max": 6.924323000013828
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 5.445672450005077,
+        "p95": 10.11458728995639,
+        "mean": 6.284045692475047,
+        "min": 2.4655379001051188,
+        "max": 23.511033500079066
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 35.5,
+        "p95": 40.14999999999999,
+        "mean": 36.075,
+        "min": 34.0,
+        "max": 44.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2495.5,
+        "p95": 3204.2999999999997,
+        "mean": 2595.6,
+        "min": 2050.0,
+        "max": 3254.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2495.5,
+        "p95": 3204.2999999999997,
+        "mean": 2595.6,
+        "min": 2050.0,
+        "max": 3254.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 157.0,
+        "p95": 225.14999999999998,
+        "mean": 171.2,
+        "min": 127.0,
+        "max": 231.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 80.95703125,
+        "p95": 84.025,
+        "mean": 81.0798828125,
+        "min": 78.22265625,
+        "max": 84.30078125
+      },
+      "completed": {
+        "n": 40,
+        "p50": 6.0,
+        "p95": 8.0,
+        "mean": 6.1,
+        "min": 4.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 26.0,
+        "p95": 27.0,
+        "mean": 25.9,
+        "min": 23.0,
+        "max": 28.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 269.71380208333335,
+        "p95": 275.2353645833333,
+        "mean": 268.2528125,
+        "min": 258.0390625,
+        "max": 279.20416666666665
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 244,
+      "censored_total": 1036,
+      "all_flights_completed": false
+    },
+    "32:REPAIR_FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 30.454067149898037,
+        "p95": 47.541702970175535,
+        "mean": 32.370288242492826,
+        "min": 18.6691602000501,
+        "max": 48.75715610012412
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 46.39341374998912,
+        "p95": 64.14236682506741,
+        "mean": 44.48622516751057,
+        "min": 25.745072399964556,
+        "max": 71.86470640008338
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.624067900003865,
+        "p95": 6.904400449933019,
+        "mean": 4.682636387489038,
+        "min": 2.6304760000202805,
+        "max": 7.197355200070888
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 5.764086850103922,
+        "p95": 19.809515399893275,
+        "mean": 7.43200418750057,
+        "min": 3.0904320999979973,
+        "max": 22.13421620009467
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 35.5,
+        "p95": 40.14999999999999,
+        "mean": 36.075,
+        "min": 34.0,
+        "max": 44.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2885.0,
+        "p95": 3531.0,
+        "mean": 2945.1,
+        "min": 2346.0,
+        "max": 3678.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2885.0,
+        "p95": 3531.0,
+        "mean": 2945.1,
+        "min": 2346.0,
+        "max": 3678.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 184.5,
+        "p95": 248.1,
+        "mean": 191.325,
+        "min": 145.0,
+        "max": 255.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 83.48828125,
+        "p95": 86.7748046875,
+        "mean": 83.5578125,
+        "min": 80.7578125,
+        "max": 87.09375
+      },
+      "completed": {
+        "n": 40,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 7.475,
+        "min": 6.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 25.0,
+        "p95": 26.0,
+        "mean": 24.525,
+        "min": 23.0,
+        "max": 26.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 263.3677083333333,
+        "p95": 270.46296875,
+        "mean": 262.71307291666665,
+        "min": 252.70937500000002,
+        "max": 272.65104166666663
+      },
+      "repair_attempts": 4186,
+      "repair_accepted": 3936,
+      "repair_fallback": 250,
+      "repair_acceptance_rate": 0.9402771141901577,
+      "repair_fallback_rate": 0.05972288580984233,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 228,
+        "no_suffix": 0,
+        "no_unused_hold": 22
+      },
+      "completed_total": 299,
+      "censored_total": 981,
+      "all_flights_completed": false
+    },
+    "64:FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 29.782154849846847,
+        "p95": 44.587454059964514,
+        "mean": 30.35403671498643,
+        "min": 17.38659069989808,
+        "max": 45.074632399948314
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 41.35024225001689,
+        "p95": 57.870817124994936,
+        "mean": 40.94064139000839,
+        "min": 24.017731299856678,
+        "max": 58.59143190016039
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.660814950009808,
+        "p95": 7.007159189961385,
+        "mean": 4.747757035010727,
+        "min": 2.557625599903986,
+        "max": 7.030440200120211
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 4.925645300070755,
+        "p95": 10.906391474837436,
+        "mean": 5.838130424986593,
+        "min": 2.982237899908796,
+        "max": 12.751347800018266
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 67.0,
+        "p95": 69.05,
+        "mean": 67.175,
+        "min": 66.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2495.5,
+        "p95": 3252.2,
+        "mean": 2588.975,
+        "min": 2050.0,
+        "max": 3278.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2495.5,
+        "p95": 3252.2,
+        "mean": 2588.975,
+        "min": 2050.0,
+        "max": 3278.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 157.5,
+        "p95": 218.74999999999994,
+        "mean": 169.9,
+        "min": 129.0,
+        "max": 237.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 81.6484375,
+        "p95": 84.6021484375,
+        "mean": 81.82412109375,
+        "min": 78.9921875,
+        "max": 85.00390625
+      },
+      "completed": {
+        "n": 40,
+        "p50": 6.0,
+        "p95": 8.0,
+        "mean": 6.075,
+        "min": 5.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 58.0,
+        "p95": 59.0,
+        "mean": 57.925,
+        "min": 56.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 281.62578125,
+        "p95": 285.67804687500006,
+        "mean": 281.38897786458335,
+        "min": 274.9955729166667,
+        "max": 287.6458333333333
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 243,
+      "censored_total": 2317,
+      "all_flights_completed": false
+    },
+    "64:REPAIR_FIFO": {
+      "expected_runs": 40,
+      "successful_runs": 40,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 40,
+        "p50": 31.20526715007145,
+        "p95": 45.223023734975136,
+        "mean": 32.486864892503945,
+        "min": 18.715216600103304,
+        "max": 48.74119480000809
+      },
+      "wall_total_s": {
+        "n": 40,
+        "p50": 43.54618079995271,
+        "p95": 65.96743333005578,
+        "mean": 44.43511578249745,
+        "min": 25.662160800071433,
+        "max": 69.58585879998282
+      },
+      "build_s": {
+        "n": 40,
+        "p50": 4.518809999921359,
+        "p95": 6.717627014976459,
+        "mean": 4.69874333749176,
+        "min": 2.611104300012812,
+        "max": 7.058105599833652
+      },
+      "audit_s": {
+        "n": 40,
+        "p50": 6.041936700115912,
+        "p95": 14.203900394891383,
+        "mean": 7.248726012482075,
+        "min": 3.2933742001187056,
+        "max": 21.71123699983582
+      },
+      "peak_queue_length": {
+        "n": 40,
+        "p50": 67.0,
+        "p95": 69.05,
+        "mean": 67.175,
+        "min": 66.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 40,
+        "p50": 2883.0,
+        "p95": 3633.5,
+        "mean": 2931.675,
+        "min": 2394.0,
+        "max": 3714.0
+      },
+      "final_dynamic_intervals": {
+        "n": 40,
+        "p50": 2883.0,
+        "p95": 3633.5,
+        "mean": 2931.675,
+        "min": 2394.0,
+        "max": 3714.0
+      },
+      "candidate_proposals": {
+        "n": 40,
+        "p50": 177.5,
+        "p95": 248.14999999999998,
+        "mean": 190.925,
+        "min": 141.0,
+        "max": 274.0
+      },
+      "process_peak_rss_mb": {
+        "n": 40,
+        "p50": 83.87890625,
+        "p95": 87.484765625,
+        "mean": 84.130859375,
+        "min": 81.42578125,
+        "max": 88.0078125
+      },
+      "completed": {
+        "n": 40,
+        "p50": 7.0,
+        "p95": 9.0,
+        "mean": 7.35,
+        "min": 6.0,
+        "max": 10.0
+      },
+      "censored": {
+        "n": 40,
+        "p50": 57.0,
+        "p95": 58.0,
+        "mean": 56.65,
+        "min": 54.0,
+        "max": 58.0
+      },
+      "JH_h6": {
+        "n": 40,
+        "p50": 278.91523437499995,
+        "p95": 284.1077734375,
+        "mean": 278.80518229166665,
+        "min": 270.76041666666663,
+        "max": 284.51979166666666
+      },
+      "repair_attempts": 4164,
+      "repair_accepted": 3924,
+      "repair_fallback": 240,
+      "repair_acceptance_rate": 0.9423631123919308,
+      "repair_fallback_rate": 0.05763688760806916,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 211,
+        "no_suffix": 0,
+        "no_unused_hold": 29
+      },
+      "completed_total": 294,
+      "censored_total": 2266,
+      "all_flights_completed": false
+    }
+  },
+  "by_cell": {
+    "8:F1:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.13214780006092,
+        "p95": 20.145466205116826,
+        "mean": 19.210515030031093,
+        "min": 18.302794800139964,
+        "max": 20.75243300013244
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 26.09542705002241,
+        "p95": 32.804269589926115,
+        "mean": 27.115372199960984,
+        "min": 24.33007869985886,
+        "max": 33.95366939995438
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.9060276498785242,
+        "p95": 3.1738682400900866,
+        "mean": 2.930110769998282,
+        "min": 2.7424854000564665,
+        "max": 3.335478900000453
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 3.9740639000665396,
+        "p95": 10.90384312503738,
+        "mean": 4.97399788997136,
+        "min": 2.626219999976456,
+        "max": 12.314730599988252
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 15.0,
+        "p95": 16.549999999999997,
+        "mean": 15.3,
+        "min": 14.0,
+        "max": 17.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2181.5,
+        "p95": 2262.0,
+        "mean": 2179.1,
+        "min": 2086.0,
+        "max": 2262.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2181.5,
+        "p95": 2262.0,
+        "mean": 2179.1,
+        "min": 2086.0,
+        "max": 2262.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 135.5,
+        "p95": 138.55,
+        "mean": 135.1,
+        "min": 128.0,
+        "max": 139.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 78.16015625,
+        "p95": 78.338671875,
+        "mean": 78.1328125,
+        "min": 77.76171875,
+        "max": 78.36328125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 7.0,
+        "mean": 5.8,
+        "min": 5.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 2.0,
+        "p95": 3.0,
+        "mean": 2.2,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 196.56666666666666,
+        "p95": 207.20697916666666,
+        "mean": 196.02249999999998,
+        "min": 184.77708333333334,
+        "max": 208.64791666666667
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 58,
+      "censored_total": 22,
+      "all_flights_completed": false
+    },
+    "8:F1:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 20.52141684992239,
+        "p95": 21.436752605088987,
+        "mean": 20.324536429974252,
+        "min": 18.66193769988604,
+        "max": 21.627999500138685
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 27.612273550010286,
+        "p95": 31.424420214956626,
+        "mean": 27.57453654999845,
+        "min": 24.13416159991175,
+        "max": 31.5612514000386
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.9587214001221582,
+        "p95": 3.119302460027393,
+        "mean": 2.908539210003801,
+        "min": 2.541485100053251,
+        "max": 3.143679500091821
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 3.7266422999091446,
+        "p95": 6.974448030034545,
+        "mean": 4.340677759982645,
+        "min": 2.6438891999423504,
+        "max": 7.326078300131485
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 15.5,
+        "p95": 16.549999999999997,
+        "mean": 15.6,
+        "min": 15.0,
+        "max": 17.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2342.0,
+        "p95": 2342.0,
+        "mean": 2326.0,
+        "min": 2262.0,
+        "max": 2342.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2342.0,
+        "p95": 2342.0,
+        "mean": 2326.0,
+        "min": 2262.0,
+        "max": 2342.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 136.5,
+        "p95": 141.65,
+        "mean": 135.9,
+        "min": 131.0,
+        "max": 143.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 79.740234375,
+        "p95": 80.051953125,
+        "mean": 79.74375,
+        "min": 79.39453125,
+        "max": 80.1328125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.8,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 1.0,
+        "mean": 0.2,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 158.78541666666666,
+        "p95": 177.34552083333332,
+        "mean": 161.04979166666666,
+        "min": 146.97291666666666,
+        "max": 177.63333333333333
+      },
+      "repair_attempts": 875,
+      "repair_accepted": 853,
+      "repair_fallback": 22,
+      "repair_acceptance_rate": 0.9748571428571429,
+      "repair_fallback_rate": 0.025142857142857144,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 19,
+        "no_suffix": 0,
+        "no_unused_hold": 3
+      },
+      "completed_total": 78,
+      "censored_total": 2,
+      "all_flights_completed": false
+    },
+    "8:F1:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.364135700045153,
+        "p95": 20.789316325052642,
+        "mean": 19.47993757999502,
+        "min": 17.99510610010475,
+        "max": 20.820921400096267
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 27.555152499931864,
+        "p95": 30.62944380014669,
+        "mean": 27.632641040044838,
+        "min": 23.569433400174603,
+        "max": 31.469815200194716
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 3.029273850028403,
+        "p95": 3.2245128200156614,
+        "mean": 3.0194849100429564,
+        "min": 2.7118718000128865,
+        "max": 3.2314933999441564
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.270541650010273,
+        "p95": 7.308317265112417,
+        "mean": 5.132562820031308,
+        "min": 2.612987200031057,
+        "max": 7.984470300143585
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 15.0,
+        "p95": 15.0,
+        "mean": 14.9,
+        "min": 14.0,
+        "max": 15.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2098.0,
+        "p95": 2134.55,
+        "mean": 2093.0,
+        "min": 2030.0,
+        "max": 2135.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2098.0,
+        "p95": 2134.55,
+        "mean": 2093.0,
+        "min": 2030.0,
+        "max": 2135.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 131.0,
+        "p95": 133.0,
+        "mean": 130.3,
+        "min": 125.0,
+        "max": 133.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 77.96484375,
+        "p95": 78.259375,
+        "mean": 77.945703125,
+        "min": 77.2890625,
+        "max": 78.37890625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 5.0,
+        "p95": 5.0,
+        "mean": 4.9,
+        "min": 4.0,
+        "max": 5.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 3.0,
+        "p95": 3.549999999999999,
+        "mean": 3.1,
+        "min": 3.0,
+        "max": 4.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 209.496875,
+        "p95": 223.4844791666667,
+        "mean": 211.54250000000002,
+        "min": 202.72291666666666,
+        "max": 228.4354166666667
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 49,
+      "censored_total": 31,
+      "all_flights_completed": false
+    },
+    "8:F1:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 20.261370350024663,
+        "p95": 21.469918985059486,
+        "mean": 20.16635651998222,
+        "min": 18.032753400038928,
+        "max": 21.558457700069994
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 30.55268734996207,
+        "p95": 34.99651371496729,
+        "mean": 30.47421186999418,
+        "min": 25.491331399884075,
+        "max": 35.8604530999437
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.8351952499942854,
+        "p95": 3.3288679700228383,
+        "mean": 2.9149664599681273,
+        "min": 2.578070899937302,
+        "max": 3.4846892000641674
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.457533299922943,
+        "p95": 13.205647399963345,
+        "mean": 7.392061009956524,
+        "min": 2.8426665000151843,
+        "max": 13.32855589990504
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 16.0,
+        "p95": 16.549999999999997,
+        "mean": 15.7,
+        "min": 15.0,
+        "max": 17.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2286.0,
+        "p95": 2342.0,
+        "mean": 2287.8,
+        "min": 2234.0,
+        "max": 2342.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2286.0,
+        "p95": 2342.0,
+        "mean": 2287.8,
+        "min": 2234.0,
+        "max": 2342.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 135.0,
+        "p95": 139.55,
+        "mean": 134.8,
+        "min": 130.0,
+        "max": 140.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 79.587890625,
+        "p95": 79.868359375,
+        "mean": 79.591015625,
+        "min": 79.35546875,
+        "max": 79.9140625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 7.549999999999999,
+        "mean": 6.9,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 1.0,
+        "p95": 2.0,
+        "mean": 1.1,
+        "min": 0.0,
+        "max": 2.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 187.05208333333331,
+        "p95": 194.29697916666666,
+        "mean": 185.92354166666667,
+        "min": 168.59166666666667,
+        "max": 194.99166666666665
+      },
+      "repair_attempts": 858,
+      "repair_accepted": 831,
+      "repair_fallback": 27,
+      "repair_acceptance_rate": 0.9685314685314685,
+      "repair_fallback_rate": 0.03146853146853147,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 24,
+        "no_suffix": 0,
+        "no_unused_hold": 3
+      },
+      "completed_total": 69,
+      "censored_total": 11,
+      "all_flights_completed": false
+    },
+    "8:F2:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 38.4893215498887,
+        "p95": 40.21020379499532,
+        "mean": 38.105052089970556,
+        "min": 33.76301659992896,
+        "max": 40.38668160000816
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 49.94199919991661,
+        "p95": 56.50625330499606,
+        "mean": 50.33255669996142,
+        "min": 42.48207670007832,
+        "max": 56.91362980008125
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.358983499929309,
+        "p95": 6.588873839960433,
+        "mean": 6.352689539990388,
+        "min": 5.960875400109217,
+        "max": 6.59470529993996
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.169529050006531,
+        "p95": 12.128178964974357,
+        "mean": 5.874089670018293,
+        "min": 2.687539900187403,
+        "max": 13.420458500040695
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 25.5,
+        "p95": 27.0,
+        "mean": 25.5,
+        "min": 24.0,
+        "max": 27.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2569.0,
+        "p95": 2578.4,
+        "mean": 2563.6,
+        "min": 2526.0,
+        "max": 2582.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2569.0,
+        "p95": 2578.4,
+        "mean": 2563.6,
+        "min": 2526.0,
+        "max": 2582.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 165.0,
+        "p95": 184.39999999999998,
+        "mean": 169.5,
+        "min": 159.0,
+        "max": 188.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.62890625,
+        "p95": 82.08515625,
+        "mean": 81.59375,
+        "min": 80.90625,
+        "max": 82.32421875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.8,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 1.0,
+        "mean": 0.2,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 166.04375,
+        "p95": 169.11520833333333,
+        "mean": 163.946875,
+        "min": 153.3375,
+        "max": 169.23333333333335
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 78,
+      "censored_total": 2,
+      "all_flights_completed": false
+    },
+    "8:F2:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 40.200076399953105,
+        "p95": 41.52485812997911,
+        "mean": 40.136231100000444,
+        "min": 38.53535380004905,
+        "max": 41.529403399908915
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 52.51405390002765,
+        "p95": 56.641600134933825,
+        "mean": 52.915573450014925,
+        "min": 50.18235610006377,
+        "max": 58.6829917000141
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.46934319997672,
+        "p95": 6.919532715040258,
+        "mean": 6.478912630025297,
+        "min": 5.956564099993557,
+        "max": 7.0502556001301855
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.563468349981122,
+        "p95": 11.568209784908682,
+        "mean": 6.299614099948667,
+        "min": 3.5857987999916077,
+        "max": 13.791622299933806
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 25.0,
+        "p95": 27.549999999999997,
+        "mean": 25.7,
+        "min": 24.0,
+        "max": 28.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2564.0,
+        "p95": 2573.1,
+        "mean": 2564.4,
+        "min": 2552.0,
+        "max": 2574.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2564.0,
+        "p95": 2573.1,
+        "mean": 2564.4,
+        "min": 2552.0,
+        "max": 2574.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 172.5,
+        "p95": 188.95,
+        "mean": 172.6,
+        "min": 156.0,
+        "max": 193.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 82.833984375,
+        "p95": 83.3662109375,
+        "mean": 82.881640625,
+        "min": 82.33203125,
+        "max": 83.48046875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 8.0,
+        "min": 8.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 0.0,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 141.16875,
+        "p95": 146.23395833333333,
+        "mean": 141.268125,
+        "min": 136.16041666666666,
+        "max": 147.49583333333334
+      },
+      "repair_attempts": 880,
+      "repair_accepted": 830,
+      "repair_fallback": 50,
+      "repair_acceptance_rate": 0.9431818181818182,
+      "repair_fallback_rate": 0.056818181818181816,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 47,
+        "no_suffix": 0,
+        "no_unused_hold": 3
+      },
+      "completed_total": 80,
+      "censored_total": 0,
+      "all_flights_completed": true
+    },
+    "8:F2:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 38.477275200071745,
+        "p95": 41.662254200037566,
+        "mean": 38.948198610008696,
+        "min": 36.24332979996689,
+        "max": 42.08089100010693
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 51.418349549989216,
+        "p95": 61.84327309500657,
+        "mean": 52.30159602002241,
+        "min": 45.588344500167295,
+        "max": 68.1187404000666
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.5054073500214145,
+        "p95": 7.034477505099494,
+        "mean": 6.497991370037198,
+        "min": 5.811569000128657,
+        "max": 7.099945800146088
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.616450700093992,
+        "p95": 14.995584750047406,
+        "mean": 6.85469539007172,
+        "min": 3.532879700185731,
+        "max": 19.878758399980143
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 25.5,
+        "p95": 28.099999999999998,
+        "mean": 25.9,
+        "min": 25.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2483.0,
+        "p95": 2534.4,
+        "mean": 2493.0,
+        "min": 2440.0,
+        "max": 2538.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2483.0,
+        "p95": 2534.4,
+        "mean": 2493.0,
+        "min": 2440.0,
+        "max": 2538.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 171.5,
+        "p95": 184.55,
+        "mean": 172.2,
+        "min": 157.0,
+        "max": 185.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.6171875,
+        "p95": 81.9318359375,
+        "mean": 81.671875,
+        "min": 81.41796875,
+        "max": 82.0390625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 7.0,
+        "mean": 6.5,
+        "min": 5.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 1.0,
+        "p95": 2.549999999999999,
+        "mean": 1.5,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 190.590625,
+        "p95": 205.58656249999999,
+        "mean": 193.49395833333332,
+        "min": 185.3125,
+        "max": 208.04375
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 65,
+      "censored_total": 15,
+      "all_flights_completed": false
+    },
+    "8:F2:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 39.497426650021225,
+        "p95": 40.91243332503363,
+        "mean": 39.61654066001065,
+        "min": 37.9995325000491,
+        "max": 40.918432499980554
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 52.038612850010395,
+        "p95": 64.7668169950135,
+        "mean": 54.56856950998772,
+        "min": 47.251479800092056,
+        "max": 65.15158089995384
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.097594699822366,
+        "p95": 6.603307459934149,
+        "mean": 6.2340178699465465,
+        "min": 5.9847196999471635,
+        "max": 6.6185540000442415
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.396524399984628,
+        "p95": 19.340673235070426,
+        "mean": 8.717237450019457,
+        "min": 3.266460900194943,
+        "max": 19.599994600052014
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 25.5,
+        "p95": 28.099999999999998,
+        "mean": 25.7,
+        "min": 24.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2565.0,
+        "p95": 2573.3,
+        "mean": 2562.4,
+        "min": 2534.0,
+        "max": 2576.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2565.0,
+        "p95": 2573.3,
+        "mean": 2562.4,
+        "min": 2534.0,
+        "max": 2576.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 173.0,
+        "p95": 176.55,
+        "mean": 173.0,
+        "min": 166.0,
+        "max": 177.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 82.84375,
+        "p95": 83.2994140625,
+        "mean": 82.8046875,
+        "min": 82.16015625,
+        "max": 83.375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.6,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 1.0,
+        "mean": 0.4,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 178.65833333333333,
+        "p95": 190.20072916666666,
+        "mean": 178.754375,
+        "min": 165.70416666666668,
+        "max": 192.18541666666667
+      },
+      "repair_attempts": 878,
+      "repair_accepted": 811,
+      "repair_fallback": 67,
+      "repair_acceptance_rate": 0.9236902050113895,
+      "repair_fallback_rate": 0.07630979498861047,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 64,
+        "no_suffix": 0,
+        "no_unused_hold": 3
+      },
+      "completed_total": 76,
+      "censored_total": 4,
+      "all_flights_completed": false
+    },
+    "16:F1:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.30978759995196,
+        "p95": 21.095472180109937,
+        "mean": 19.544693380012177,
+        "min": 17.648663300089538,
+        "max": 21.209909700090066
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 29.49084350001067,
+        "p95": 32.813400670106056,
+        "mean": 29.183731430047192,
+        "min": 25.51837550010532,
+        "max": 32.87917960016057
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.8508403000887483,
+        "p95": 3.1739667350891976,
+        "mean": 2.9252548100659626,
+        "min": 2.621575500117615,
+        "max": 3.1817453000694513
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.346961199888028,
+        "p95": 11.429415790003256,
+        "mean": 6.713107009930536,
+        "min": 3.0051149998325855,
+        "max": 12.608383300015703
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 19.5,
+        "p95": 22.549999999999997,
+        "mean": 19.8,
+        "min": 18.0,
+        "max": 23.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2283.5,
+        "p95": 2403.2,
+        "mean": 2280.0,
+        "min": 2160.0,
+        "max": 2432.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2283.5,
+        "p95": 2403.2,
+        "mean": 2280.0,
+        "min": 2160.0,
+        "max": 2432.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 140.0,
+        "p95": 148.55,
+        "mean": 141.8,
+        "min": 135.0,
+        "max": 149.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 78.5625,
+        "p95": 78.8607421875,
+        "mean": 78.52421875,
+        "min": 78.03125,
+        "max": 78.92578125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 5.5,
+        "p95": 6.0,
+        "mean": 5.5,
+        "min": 5.0,
+        "max": 6.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 10.5,
+        "p95": 11.0,
+        "mean": 10.5,
+        "min": 10.0,
+        "max": 11.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 246.1578125,
+        "p95": 249.40932291666667,
+        "mean": 244.7680208333333,
+        "min": 237.809375,
+        "max": 249.76979166666666
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 55,
+      "censored_total": 105,
+      "all_flights_completed": false
+    },
+    "16:F1:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 21.259022599901073,
+        "p95": 22.30515099486802,
+        "mean": 21.208185940026304,
+        "min": 19.75264110020362,
+        "max": 22.397061199881136
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 28.762497999938205,
+        "p95": 33.336770450009496,
+        "mean": 29.272751449979843,
+        "min": 27.001964900176972,
+        "max": 33.978444800013676
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.9112495500594378,
+        "p95": 3.054963184916414,
+        "mean": 2.8994922100100666,
+        "min": 2.7386646000668406,
+        "max": 3.106870099902153
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.30021380004473,
+        "p95": 9.263906494923866,
+        "mean": 5.164308259985409,
+        "min": 3.2525048998650163,
+        "max": 10.032089299988002
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 19.5,
+        "p95": 22.549999999999997,
+        "mean": 19.8,
+        "min": 18.0,
+        "max": 23.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2815.0,
+        "p95": 3065.45,
+        "mean": 2839.9,
+        "min": 2654.0,
+        "max": 3128.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2815.0,
+        "p95": 3065.45,
+        "mean": 2839.9,
+        "min": 2654.0,
+        "max": 3128.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 167.0,
+        "p95": 177.5,
+        "mean": 167.2,
+        "min": 155.0,
+        "max": 182.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.517578125,
+        "p95": 82.326953125,
+        "mean": 81.6140625,
+        "min": 81.03125,
+        "max": 82.66796875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.549999999999999,
+        "mean": 7.7,
+        "min": 7.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 9.0,
+        "mean": 8.3,
+        "min": 7.0,
+        "max": 9.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 227.95677083333334,
+        "p95": 235.19140625,
+        "mean": 227.89510416666667,
+        "min": 218.10520833333334,
+        "max": 235.625
+      },
+      "repair_attempts": 1061,
+      "repair_accepted": 1031,
+      "repair_fallback": 30,
+      "repair_acceptance_rate": 0.9717247879359096,
+      "repair_fallback_rate": 0.02827521206409048,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 25,
+        "no_suffix": 0,
+        "no_unused_hold": 5
+      },
+      "completed_total": 77,
+      "censored_total": 83,
+      "all_flights_completed": false
+    },
+    "16:F1:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.40155784995295,
+        "p95": 20.48350850499701,
+        "mean": 19.46463820999488,
+        "min": 17.429095800034702,
+        "max": 20.693325100000948
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 26.32300940004643,
+        "p95": 32.11990584502928,
+        "mean": 27.487576989969238,
+        "min": 24.89358859998174,
+        "max": 32.40639290004037
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.9302354998653755,
+        "p95": 3.2420787499053403,
+        "mean": 2.9553311899537222,
+        "min": 2.6363785001449287,
+        "max": 3.2694220999255776
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.006576349958777,
+        "p95": 10.327326710079792,
+        "mean": 5.0668162100249905,
+        "min": 2.770276599796489,
+        "max": 12.340260500088334
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 18.0,
+        "p95": 19.0,
+        "mean": 18.2,
+        "min": 18.0,
+        "max": 19.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2167.5,
+        "p95": 2230.85,
+        "mean": 2154.5,
+        "min": 2050.0,
+        "max": 2234.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2167.5,
+        "p95": 2230.85,
+        "mean": 2154.5,
+        "min": 2050.0,
+        "max": 2234.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 135.0,
+        "p95": 141.1,
+        "mean": 135.5,
+        "min": 129.0,
+        "max": 142.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 78.412109375,
+        "p95": 78.698828125,
+        "mean": 78.40703125,
+        "min": 78.1171875,
+        "max": 78.73046875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 5.0,
+        "p95": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 11.0,
+        "p95": 11.0,
+        "mean": 11.0,
+        "min": 11.0,
+        "max": 11.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 252.865625,
+        "p95": 260.38197916666667,
+        "mean": 253.8671875,
+        "min": 248.8125,
+        "max": 261.59791666666666
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 50,
+      "censored_total": 110,
+      "all_flights_completed": false
+    },
+    "16:F1:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 21.272962350049056,
+        "p95": 21.980897829902823,
+        "mean": 21.2486729799537,
+        "min": 20.62193479994312,
+        "max": 22.364843499846756
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 29.717134450096637,
+        "p95": 31.13796747503802,
+        "mean": 29.588323600008152,
+        "min": 27.892347500193864,
+        "max": 31.580118800047785
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.912964850082062,
+        "p95": 3.135206644982099,
+        "mean": 2.8898550000041725,
+        "min": 2.722097699996084,
+        "max": 3.298711400013417
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.603058350039646,
+        "p95": 7.197369220061227,
+        "mean": 5.449066450027749,
+        "min": 3.4342241999693215,
+        "max": 7.416428500087932
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 18.0,
+        "p95": 19.0,
+        "mean": 18.2,
+        "min": 18.0,
+        "max": 19.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2532.0,
+        "p95": 2662.2,
+        "mean": 2543.3,
+        "min": 2403.0,
+        "max": 2673.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2532.0,
+        "p95": 2662.2,
+        "mean": 2543.3,
+        "min": 2403.0,
+        "max": 2673.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 153.0,
+        "p95": 158.55,
+        "mean": 152.8,
+        "min": 145.0,
+        "max": 159.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 80.697265625,
+        "p95": 81.355859375,
+        "mean": 80.793359375,
+        "min": 80.3359375,
+        "max": 81.5
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 7.0,
+        "mean": 6.6,
+        "min": 6.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 9.0,
+        "p95": 10.0,
+        "mean": 9.4,
+        "min": 9.0,
+        "max": 10.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 241.8015625,
+        "p95": 248.37380208333335,
+        "mean": 241.47875,
+        "min": 233.57916666666665,
+        "max": 250.21458333333334
+      },
+      "repair_attempts": 952,
+      "repair_accepted": 910,
+      "repair_fallback": 42,
+      "repair_acceptance_rate": 0.9558823529411765,
+      "repair_fallback_rate": 0.04411764705882353,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 37,
+        "no_suffix": 0,
+        "no_unused_hold": 5
+      },
+      "completed_total": 66,
+      "censored_total": 94,
+      "all_flights_completed": false
+    },
+    "16:F2:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 41.35335145005956,
+        "p95": 42.3368158950354,
+        "mean": 40.69752815000247,
+        "min": 38.05588099989109,
+        "max": 42.53904990013689
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 54.64428740006406,
+        "p95": 56.68803559497464,
+        "mean": 53.7179403799586,
+        "min": 48.915677999844775,
+        "max": 57.228479699930176
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.399872350040823,
+        "p95": 7.070999220048543,
+        "mean": 6.4979087799787525,
+        "min": 5.987207299796864,
+        "max": 7.086198600009084
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 7.076014699996449,
+        "p95": 7.692577800014988,
+        "mean": 6.521783179999329,
+        "min": 4.868334700120613,
+        "max": 7.738535400014371
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 26.0,
+        "p95": 29.199999999999996,
+        "mean": 26.0,
+        "min": 24.0,
+        "max": 31.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3175.0,
+        "p95": 3219.6,
+        "mean": 3156.0,
+        "min": 3028.0,
+        "max": 3234.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3175.0,
+        "p95": 3219.6,
+        "mean": 3156.0,
+        "min": 3028.0,
+        "max": 3234.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 216.5,
+        "p95": 227.55,
+        "mean": 214.4,
+        "min": 198.0,
+        "max": 228.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 83.470703125,
+        "p95": 83.7259765625,
+        "mean": 83.4515625,
+        "min": 83.09375,
+        "max": 83.80859375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 8.0,
+        "mean": 7.4,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 9.0,
+        "p95": 9.0,
+        "mean": 8.6,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 229.33802083333336,
+        "p95": 233.00052083333335,
+        "mean": 229.22947916666666,
+        "min": 224.88645833333334,
+        "max": 233.38958333333335
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 74,
+      "censored_total": 86,
+      "all_flights_completed": false
+    },
+    "16:F2:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 44.92845745012164,
+        "p95": 47.73183692997554,
+        "mean": 44.40918493999634,
+        "min": 39.92905579996295,
+        "max": 47.93893889989704
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 58.12822805007454,
+        "p95": 67.93471270508597,
+        "mean": 58.83694866008591,
+        "min": 50.409809599863365,
+        "max": 72.34547640010715
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.356644850107841,
+        "p95": 6.713256104977336,
+        "mean": 6.368465320067481,
+        "min": 6.057850799988955,
+        "max": 6.726379500003532
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.309347599977627,
+        "p95": 17.476903905055938,
+        "mean": 8.058451259997673,
+        "min": 3.782766299787909,
+        "max": 23.657988300081342
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 26.5,
+        "p95": 29.199999999999996,
+        "mean": 26.3,
+        "min": 24.0,
+        "max": 31.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3504.0,
+        "p95": 3653.1,
+        "mean": 3511.6,
+        "min": 3406.0,
+        "max": 3654.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3504.0,
+        "p95": 3653.1,
+        "mean": 3511.6,
+        "min": 3406.0,
+        "max": 3654.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 243.0,
+        "p95": 262.15,
+        "mean": 244.5,
+        "min": 227.0,
+        "max": 268.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 86.224609375,
+        "p95": 86.77109375,
+        "mean": 86.148828125,
+        "min": 85.515625,
+        "max": 86.78515625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.5,
+        "p95": 9.0,
+        "mean": 8.5,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 7.5,
+        "p95": 8.0,
+        "mean": 7.5,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 216.684375,
+        "p95": 222.93520833333332,
+        "mean": 217.15906249999998,
+        "min": 210.021875,
+        "max": 223.38333333333333
+      },
+      "repair_attempts": 1187,
+      "repair_accepted": 1109,
+      "repair_fallback": 78,
+      "repair_acceptance_rate": 0.9342881213142376,
+      "repair_fallback_rate": 0.06571187868576242,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 72,
+        "no_suffix": 0,
+        "no_unused_hold": 6
+      },
+      "completed_total": 85,
+      "censored_total": 75,
+      "all_flights_completed": false
+    },
+    "16:F2:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 39.06856915005483,
+        "p95": 42.32668464004527,
+        "mean": 39.30556087000296,
+        "min": 36.69080700003542,
+        "max": 43.566495300037786
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 52.45906829996966,
+        "p95": 57.720730600086966,
+        "mean": 52.77382795000449,
+        "min": 48.67473850003444,
+        "max": 58.92193270009011
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.20432715001516,
+        "p95": 6.6913172449916605,
+        "mean": 6.203643029998057,
+        "min": 5.528894399991259,
+        "max": 6.729456499917433
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.565519000054337,
+        "p95": 13.0959733400261,
+        "mean": 7.2638995400164275,
+        "min": 4.342173999873921,
+        "max": 14.323364899959415
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 25.0,
+        "p95": 28.099999999999998,
+        "mean": 25.6,
+        "min": 24.0,
+        "max": 29.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2717.0,
+        "p95": 2847.5,
+        "mean": 2716.6,
+        "min": 2596.0,
+        "max": 2870.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2717.0,
+        "p95": 2847.5,
+        "mean": 2716.6,
+        "min": 2596.0,
+        "max": 2870.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 185.5,
+        "p95": 200.2,
+        "mean": 185.6,
+        "min": 163.0,
+        "max": 202.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.91796875,
+        "p95": 82.7201171875,
+        "mean": 81.97734375,
+        "min": 81.3046875,
+        "max": 82.8203125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 6.549999999999999,
+        "mean": 6.0,
+        "min": 5.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 10.0,
+        "p95": 10.549999999999999,
+        "mean": 10.0,
+        "min": 9.0,
+        "max": 11.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 247.4609375,
+        "p95": 252.09557291666667,
+        "mean": 247.21979166666665,
+        "min": 242.80937500000002,
+        "max": 252.22916666666666
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 60,
+      "censored_total": 100,
+      "all_flights_completed": false
+    },
+    "16:F2:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 42.69950435007922,
+        "p95": 45.87557929503964,
+        "mean": 42.808666620031,
+        "min": 38.9690050999634,
+        "max": 46.62495660013519
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 53.85221480007749,
+        "p95": 60.383458705036894,
+        "mean": 54.88454918002244,
+        "min": 49.116556300083175,
+        "max": 61.98927969997749
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.416037249960937,
+        "p95": 7.1532747450401075,
+        "mean": 6.495567000005394,
+        "min": 6.031841600080952,
+        "max": 7.267704300116748
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.955439500045031,
+        "p95": 9.46416669499594,
+        "mean": 5.57940348002594,
+        "min": 4.114871800178662,
+        "max": 12.129542300011963
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 26.0,
+        "p95": 27.0,
+        "mean": 25.7,
+        "min": 24.0,
+        "max": 27.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3071.0,
+        "p95": 3204.8999999999996,
+        "mean": 3025.2,
+        "min": 2820.0,
+        "max": 3276.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3071.0,
+        "p95": 3204.8999999999996,
+        "mean": 3025.2,
+        "min": 2820.0,
+        "max": 3276.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 208.0,
+        "p95": 220.55,
+        "mean": 205.4,
+        "min": 175.0,
+        "max": 221.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 84.640625,
+        "p95": 85.309765625,
+        "mean": 84.571875,
+        "min": 83.77734375,
+        "max": 85.53125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 8.0,
+        "mean": 7.0,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 9.0,
+        "p95": 10.0,
+        "mean": 9.0,
+        "min": 8.0,
+        "max": 10.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 236.90989583333334,
+        "p95": 245.62984375000002,
+        "mean": 237.6813541666667,
+        "min": 227.81770833333334,
+        "max": 246.61562500000002
+      },
+      "repair_attempts": 1020,
+      "repair_accepted": 935,
+      "repair_fallback": 85,
+      "repair_acceptance_rate": 0.9166666666666666,
+      "repair_fallback_rate": 0.08333333333333333,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 80,
+        "no_suffix": 0,
+        "no_unused_hold": 5
+      },
+      "completed_total": 70,
+      "censored_total": 90,
+      "all_flights_completed": false
+    },
+    "32:F1:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.97353989991825,
+        "p95": 21.153405835002193,
+        "mean": 19.968224480049685,
+        "min": 18.729325600201264,
+        "max": 21.506552200065926
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 27.662145250011235,
+        "p95": 31.428970790002495,
+        "mean": 28.170574660040437,
+        "min": 25.603988300077617,
+        "max": 31.52612749999389
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.981151699903421,
+        "p95": 3.270684615068603,
+        "mean": 3.012117279996164,
+        "min": 2.7669550999999046,
+        "max": 3.3800676001701504
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.656987399910577,
+        "p95": 7.479423839971423,
+        "mean": 5.189540859963745,
+        "min": 3.2473811998497695,
+        "max": 7.525149599881843
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 34.0,
+        "p95": 38.099999999999994,
+        "mean": 34.9,
+        "min": 34.0,
+        "max": 39.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2344.0,
+        "p95": 2406.25,
+        "mean": 2313.3,
+        "min": 2176.0,
+        "max": 2413.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2344.0,
+        "p95": 2406.25,
+        "mean": 2313.3,
+        "min": 2176.0,
+        "max": 2413.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 141.5,
+        "p95": 150.55,
+        "mean": 142.8,
+        "min": 135.0,
+        "max": 151.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 79.099609375,
+        "p95": 79.69765625,
+        "mean": 79.159375,
+        "min": 78.87109375,
+        "max": 79.89453125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 6.0,
+        "mean": 5.7,
+        "min": 5.0,
+        "max": 6.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 26.0,
+        "p95": 27.0,
+        "mean": 26.3,
+        "min": 26.0,
+        "max": 27.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 266.76145833333334,
+        "p95": 270.791875,
+        "mean": 267.33984375,
+        "min": 264.66822916666666,
+        "max": 270.9953125
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 57,
+      "censored_total": 263,
+      "all_flights_completed": false
+    },
+    "32:F1:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 21.197050250018947,
+        "p95": 22.67178104496561,
+        "mean": 21.127258050022647,
+        "min": 19.47646759985946,
+        "max": 22.784568100003526
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 30.645429500145838,
+        "p95": 35.14416358002927,
+        "mean": 30.359705740003847,
+        "min": 25.74751829984598,
+        "max": 36.136821100022644
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.8836607999401167,
+        "p95": 3.1099346500472165,
+        "mean": 2.887269359943457,
+        "min": 2.6304760000202805,
+        "max": 3.1718794000335038
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.039700800087303,
+        "p95": 11.795165099890433,
+        "mean": 6.342437979998067,
+        "min": 3.3112247998360544,
+        "max": 14.028663599863648
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 34.0,
+        "p95": 38.099999999999994,
+        "mean": 34.9,
+        "min": 34.0,
+        "max": 39.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2798.0,
+        "p95": 2937.0,
+        "mean": 2814.9,
+        "min": 2724.0,
+        "max": 2982.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2798.0,
+        "p95": 2937.0,
+        "mean": 2814.9,
+        "min": 2724.0,
+        "max": 2982.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 169.0,
+        "p95": 174.2,
+        "mean": 167.8,
+        "min": 160.0,
+        "max": 176.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 82.0859375,
+        "p95": 82.5796875,
+        "mean": 82.133984375,
+        "min": 81.80078125,
+        "max": 82.69921875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.6,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 24.0,
+        "p95": 25.0,
+        "mean": 24.4,
+        "min": 24.0,
+        "max": 25.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 260.4171875,
+        "p95": 263.18427083333336,
+        "mean": 260.0136458333333,
+        "min": 256.91875,
+        "max": 263.4223958333333
+      },
+      "repair_attempts": 1055,
+      "repair_accepted": 1020,
+      "repair_fallback": 35,
+      "repair_acceptance_rate": 0.966824644549763,
+      "repair_fallback_rate": 0.03317535545023697,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 29,
+        "no_suffix": 0,
+        "no_unused_hold": 6
+      },
+      "completed_total": 76,
+      "censored_total": 244,
+      "all_flights_completed": false
+    },
+    "32:F1:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.371954850037582,
+        "p95": 20.522420729964505,
+        "mean": 19.372094890009613,
+        "min": 17.870939400047064,
+        "max": 20.56903379992582
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 26.99117080005817,
+        "p95": 31.100359394971747,
+        "mean": 27.408358269999734,
+        "min": 24.026820400031283,
+        "max": 31.62268829997629
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.9632567500229925,
+        "p95": 3.0742182700312695,
+        "mean": 2.95767324003391,
+        "min": 2.7719252998940647,
+        "max": 3.108356799930334
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.3339272500015795,
+        "p95": 8.668551274924537,
+        "mean": 5.077884229971096,
+        "min": 2.4655379001051188,
+        "max": 9.298579399939626
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 34.0,
+        "p95": 35.55,
+        "mean": 34.3,
+        "min": 34.0,
+        "max": 36.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2162.0,
+        "p95": 2215.75,
+        "mean": 2143.9,
+        "min": 2050.0,
+        "max": 2227.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2162.0,
+        "p95": 2215.75,
+        "mean": 2143.9,
+        "min": 2050.0,
+        "max": 2227.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 133.5,
+        "p95": 139.75,
+        "mean": 133.4,
+        "min": 127.0,
+        "max": 142.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 78.76953125,
+        "p95": 79.18515625,
+        "mean": 78.743359375,
+        "min": 78.22265625,
+        "max": 79.19921875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 5.0,
+        "p95": 5.0,
+        "mean": 4.9,
+        "min": 4.0,
+        "max": 5.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 27.0,
+        "p95": 27.549999999999997,
+        "mean": 27.1,
+        "min": 27.0,
+        "max": 28.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 274.81536458333335,
+        "p95": 277.48901041666664,
+        "mean": 274.76453125,
+        "min": 272.16770833333334,
+        "max": 279.20416666666665
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 49,
+      "censored_total": 271,
+      "all_flights_completed": false
+    },
+    "32:F1:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 20.965136099956,
+        "p95": 21.780102464801164,
+        "mean": 20.867738219955935,
+        "min": 18.6691602000501,
+        "max": 22.026836699806154
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 28.209601300070062,
+        "p95": 39.30378103990805,
+        "mean": 30.06100683999248,
+        "min": 25.745072399964556,
+        "max": 44.39166949992068
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.847711249953136,
+        "p95": 3.2242239449638874,
+        "mean": 2.9385380199877544,
+        "min": 2.7024371000006795,
+        "max": 3.2414148000534624
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.3819522998528555,
+        "p95": 15.094089324970252,
+        "mean": 6.253891179943457,
+        "min": 3.0904320999979973,
+        "max": 19.709102799883112
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 34.0,
+        "p95": 35.55,
+        "mean": 34.3,
+        "min": 34.0,
+        "max": 36.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2498.0,
+        "p95": 2650.0499999999997,
+        "mean": 2497.5,
+        "min": 2346.0,
+        "max": 2673.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2498.0,
+        "p95": 2650.0499999999997,
+        "mean": 2497.5,
+        "min": 2346.0,
+        "max": 2673.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 151.0,
+        "p95": 156.1,
+        "mean": 150.6,
+        "min": 145.0,
+        "max": 157.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.11328125,
+        "p95": 81.543359375,
+        "mean": 81.116015625,
+        "min": 80.7578125,
+        "max": 81.546875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 7.0,
+        "mean": 6.6,
+        "min": 6.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 25.0,
+        "p95": 26.0,
+        "mean": 25.4,
+        "min": 25.0,
+        "max": 26.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 269.5880208333333,
+        "p95": 272.5254166666666,
+        "mean": 269.0434375,
+        "min": 264.44895833333334,
+        "max": 272.65104166666663
+      },
+      "repair_attempts": 943,
+      "repair_accepted": 900,
+      "repair_fallback": 43,
+      "repair_acceptance_rate": 0.9544008483563097,
+      "repair_fallback_rate": 0.04559915164369035,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 38,
+        "no_suffix": 0,
+        "no_unused_hold": 5
+      },
+      "completed_total": 66,
+      "censored_total": 254,
+      "all_flights_completed": false
+    },
+    "32:F2:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 42.00625440001022,
+        "p95": 44.453243599971756,
+        "mean": 42.05324209004175,
+        "min": 38.35396320000291,
+        "max": 44.985206600045785
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 54.96503764996305,
+        "p95": 67.14219531492562,
+        "mean": 57.277286169980655,
+        "min": 52.5344815000426,
+        "max": 71.31029839999974
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.469868949963711,
+        "p95": 6.832318760012276,
+        "mean": 6.458878420013934,
+        "min": 6.0752633002121,
+        "max": 6.880500799976289
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.901914049987681,
+        "p95": 18.885022430086963,
+        "mean": 8.764459779998287,
+        "min": 4.348788899835199,
+        "max": 23.511033500079066
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 37.0,
+        "p95": 43.55,
+        "mean": 38.5,
+        "min": 36.0,
+        "max": 44.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3173.0,
+        "p95": 3251.3,
+        "mean": 3176.2,
+        "min": 3092.0,
+        "max": 3254.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3173.0,
+        "p95": 3251.3,
+        "mean": 3176.2,
+        "min": 3092.0,
+        "max": 3254.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 219.5,
+        "p95": 229.65,
+        "mean": 217.4,
+        "min": 202.0,
+        "max": 231.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 83.853515625,
+        "p95": 84.1900390625,
+        "mean": 83.79765625,
+        "min": 83.30859375,
+        "max": 84.30078125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.549999999999999,
+        "mean": 7.8,
+        "min": 7.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 24.0,
+        "p95": 25.0,
+        "mean": 24.2,
+        "min": 23.0,
+        "max": 25.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 260.33828125,
+        "p95": 261.80744791666666,
+        "mean": 260.1090625,
+        "min": 258.0390625,
+        "max": 261.97760416666665
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 78,
+      "censored_total": 242,
+      "all_flights_completed": false
+    },
+    "32:F2:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 44.466203399933875,
+        "p95": 48.26981937502278,
+        "mean": 44.9542144499952,
+        "min": 41.350610999856144,
+        "max": 48.75715610012412
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 60.16208130004816,
+        "p95": 67.77668603511992,
+        "mean": 60.427200599992645,
+        "min": 54.68238550005481,
+        "max": 71.86470640008338
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.344177950057201,
+        "p95": 7.103254575037863,
+        "mean": 6.424337450019084,
+        "min": 6.006720999954268,
+        "max": 7.197355200070888
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 7.606430749990977,
+        "p95": 16.49952330505474,
+        "mean": 9.047871880000457,
+        "min": 5.683848400134593,
+        "max": 21.71735480008647
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 37.0,
+        "p95": 43.55,
+        "mean": 38.5,
+        "min": 36.0,
+        "max": 44.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3487.0,
+        "p95": 3620.3999999999996,
+        "mean": 3494.4,
+        "min": 3374.0,
+        "max": 3678.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3487.0,
+        "p95": 3620.3999999999996,
+        "mean": 3494.4,
+        "min": 3374.0,
+        "max": 3678.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 239.5,
+        "p95": 252.75,
+        "mean": 239.4,
+        "min": 215.0,
+        "max": 255.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 86.1796875,
+        "p95": 86.9619140625,
+        "mean": 86.30625,
+        "min": 85.75390625,
+        "max": 87.09375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 9.0,
+        "p95": 9.0,
+        "mean": 8.6,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 23.0,
+        "p95": 24.0,
+        "mean": 23.4,
+        "min": 23.0,
+        "max": 24.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 254.70937500000002,
+        "p95": 257.0645572916667,
+        "mean": 254.78005208333335,
+        "min": 252.70937500000002,
+        "max": 257.4604166666667
+      },
+      "repair_attempts": 1180,
+      "repair_accepted": 1083,
+      "repair_fallback": 97,
+      "repair_acceptance_rate": 0.9177966101694915,
+      "repair_fallback_rate": 0.08220338983050847,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 91,
+        "no_suffix": 0,
+        "no_unused_hold": 6
+      },
+      "completed_total": 86,
+      "censored_total": 234,
+      "all_flights_completed": false
+    },
+    "32:F2:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 41.02284144994337,
+        "p95": 43.731973069941155,
+        "mean": 41.49675828001928,
+        "min": 39.15739469998516,
+        "max": 44.45798929990269
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 54.64339444995858,
+        "p95": 56.561482904921284,
+        "mean": 54.22738311998546,
+        "min": 51.75804789992981,
+        "max": 56.75131949991919
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.592294550035149,
+        "p95": 6.914657089964021,
+        "mean": 6.625642369990237,
+        "min": 6.153766500065103,
+        "max": 6.924323000013828
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.354937299969606,
+        "p95": 9.603550660004839,
+        "mean": 6.10429789996706,
+        "min": 3.935568599961698,
+        "max": 9.950565099949017
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 36.5,
+        "p95": 38.55,
+        "mean": 36.6,
+        "min": 35.0,
+        "max": 39.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2753.0,
+        "p95": 2934.6,
+        "mean": 2749.0,
+        "min": 2578.0,
+        "max": 2976.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2753.0,
+        "p95": 2934.6,
+        "mean": 2749.0,
+        "min": 2578.0,
+        "max": 2976.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 190.0,
+        "p95": 214.39999999999998,
+        "mean": 191.2,
+        "min": 163.0,
+        "max": 218.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 82.71484375,
+        "p95": 83.3291015625,
+        "mean": 82.619140625,
+        "min": 82.01953125,
+        "max": 83.35546875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 7.0,
+        "mean": 6.0,
+        "min": 5.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 26.0,
+        "p95": 27.0,
+        "mean": 26.0,
+        "min": 25.0,
+        "max": 27.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 271.75755208333334,
+        "p95": 273.5910416666667,
+        "mean": 270.7978125,
+        "min": 265.8380208333333,
+        "max": 273.9979166666667
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 60,
+      "censored_total": 260,
+      "all_flights_completed": false
+    },
+    "32:F2:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 43.004529700032435,
+        "p95": 43.94518888003658,
+        "mean": 42.53194224999752,
+        "min": 38.12356619979255,
+        "max": 43.95159219997004
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 55.62332250014879,
+        "p95": 67.68999207501764,
+        "mean": 57.09698749005329,
+        "min": 48.39515800005756,
+        "max": 70.88285479997285
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.461556199938059,
+        "p95": 6.810099345014896,
+        "mean": 6.480400720005855,
+        "min": 6.08134389994666,
+        "max": 6.899987699929625
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.572237199987285,
+        "p95": 18.28811750005697,
+        "mean": 8.083815710060298,
+        "min": 3.9129824000410736,
+        "max": 22.13421620009467
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 36.5,
+        "p95": 38.55,
+        "mean": 36.6,
+        "min": 35.0,
+        "max": 39.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2954.0,
+        "p95": 3147.3,
+        "mean": 2973.6,
+        "min": 2836.0,
+        "max": 3150.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2954.0,
+        "p95": 3147.3,
+        "mean": 2973.6,
+        "min": 2836.0,
+        "max": 3150.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 204.0,
+        "p95": 224.0,
+        "mean": 207.5,
+        "min": 193.0,
+        "max": 224.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 84.650390625,
+        "p95": 85.0607421875,
+        "mean": 84.675,
+        "min": 84.27734375,
+        "max": 85.1328125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 8.0,
+        "mean": 7.1,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 25.0,
+        "p95": 25.549999999999997,
+        "mean": 24.9,
+        "min": 24.0,
+        "max": 26.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 266.8802083333333,
+        "p95": 269.72734375,
+        "mean": 267.01515624999996,
+        "min": 263.3130208333333,
+        "max": 269.753125
+      },
+      "repair_attempts": 1008,
+      "repair_accepted": 933,
+      "repair_fallback": 75,
+      "repair_acceptance_rate": 0.9255952380952381,
+      "repair_fallback_rate": 0.0744047619047619,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 70,
+        "no_suffix": 0,
+        "no_unused_hold": 5
+      },
+      "completed_total": 71,
+      "censored_total": 249,
+      "all_flights_completed": false
+    },
+    "64:F1:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.4457929499913,
+        "p95": 21.32386603989871,
+        "mean": 19.48233128997963,
+        "min": 17.38659069989808,
+        "max": 21.763931299792603
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 30.227985000004992,
+        "p95": 33.03314205497736,
+        "mean": 29.654871180001646,
+        "min": 24.678513700142503,
+        "max": 33.243174199946225
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 3.080839299946092,
+        "p95": 3.5436325750080866,
+        "mean": 3.0857784599997102,
+        "min": 2.557625599903986,
+        "max": 3.652661500032991
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.892459399998188,
+        "p95": 11.906354944931806,
+        "mean": 7.08605929997284,
+        "min": 3.683961800066754,
+        "max": 12.751347800018266
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 66.0,
+        "p95": 66.55,
+        "mean": 66.1,
+        "min": 66.0,
+        "max": 67.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2322.0,
+        "p95": 2406.25,
+        "mean": 2302.3,
+        "min": 2176.0,
+        "max": 2413.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2322.0,
+        "p95": 2406.25,
+        "mean": 2302.3,
+        "min": 2176.0,
+        "max": 2413.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 139.0,
+        "p95": 151.55,
+        "mean": 141.9,
+        "min": 135.0,
+        "max": 152.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 79.970703125,
+        "p95": 80.1966796875,
+        "mean": 79.76953125,
+        "min": 79.01171875,
+        "max": 80.2265625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 6.0,
+        "mean": 5.6,
+        "min": 5.0,
+        "max": 6.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 58.0,
+        "p95": 59.0,
+        "mean": 58.4,
+        "min": 58.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 279.8786458333333,
+        "p95": 281.36679687500003,
+        "mean": 280.0336458333333,
+        "min": 278.5317708333333,
+        "max": 281.4265625
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 56,
+      "censored_total": 584,
+      "all_flights_completed": false
+    },
+    "64:F1:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 21.14773129997775,
+        "p95": 22.966986649960745,
+        "mean": 21.125786479958332,
+        "min": 19.38091309997253,
+        "max": 23.220992299960926
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 29.41930584993679,
+        "p95": 36.10563495008974,
+        "mean": 30.662786810006946,
+        "min": 26.846151300007477,
+        "max": 36.11066640005447
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.7918700000736862,
+        "p95": 3.1721500199870203,
+        "mean": 2.857213560026139,
+        "min": 2.611104300012812,
+        "max": 3.2918835000600666
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.8446046999888495,
+        "p95": 13.928080469928682,
+        "mean": 6.67901958997827,
+        "min": 3.2933742001187056,
+        "max": 14.10674549988471
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 66.0,
+        "p95": 66.55,
+        "mean": 66.1,
+        "min": 66.0,
+        "max": 67.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2745.5,
+        "p95": 2887.3,
+        "mean": 2766.8,
+        "min": 2628.0,
+        "max": 2890.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2745.5,
+        "p95": 2887.3,
+        "mean": 2766.8,
+        "min": 2628.0,
+        "max": 2890.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 162.5,
+        "p95": 168.1,
+        "mean": 163.3,
+        "min": 160.0,
+        "max": 169.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 82.5703125,
+        "p95": 82.8708984375,
+        "mean": 82.46640625,
+        "min": 81.90625,
+        "max": 82.88671875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 8.0,
+        "mean": 7.4,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 57.0,
+        "p95": 57.0,
+        "mean": 56.6,
+        "min": 56.0,
+        "max": 57.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 276.6811197916667,
+        "p95": 278.06398437499996,
+        "mean": 276.809609375,
+        "min": 274.9075520833333,
+        "max": 278.15
+      },
+      "repair_attempts": 1036,
+      "repair_accepted": 999,
+      "repair_fallback": 37,
+      "repair_acceptance_rate": 0.9642857142857143,
+      "repair_fallback_rate": 0.03571428571428571,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 30,
+        "no_suffix": 0,
+        "no_unused_hold": 7
+      },
+      "completed_total": 74,
+      "censored_total": 566,
+      "all_flights_completed": false
+    },
+    "64:F1:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 19.140983649995178,
+        "p95": 19.990812769997866,
+        "mean": 19.119137199991382,
+        "min": 18.28749560005963,
+        "max": 20.07186649995856
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 26.293368149898015,
+        "p95": 27.64147784485249,
+        "mean": 26.151898439927027,
+        "min": 24.017731299856678,
+        "max": 28.22882859990932
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 2.8044617499690503,
+        "p95": 3.2317850249353794,
+        "mean": 2.908628399949521,
+        "min": 2.6195208998396993,
+        "max": 3.2333976000081748
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.002343050087802,
+        "p95": 5.854577359964605,
+        "mean": 4.123419389966875,
+        "min": 2.982237899908796,
+        "max": 5.981917999917641
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 66.0,
+        "p95": 66.55,
+        "mean": 66.1,
+        "min": 66.0,
+        "max": 67.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2170.5,
+        "p95": 2227.55,
+        "mean": 2154.6,
+        "min": 2050.0,
+        "max": 2228.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2170.5,
+        "p95": 2227.55,
+        "mean": 2154.6,
+        "min": 2050.0,
+        "max": 2228.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 135.0,
+        "p95": 140.75,
+        "mean": 134.4,
+        "min": 129.0,
+        "max": 143.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 79.4140625,
+        "p95": 79.752734375,
+        "mean": 79.460546875,
+        "min": 78.9921875,
+        "max": 79.77734375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 5.0,
+        "p95": 5.0,
+        "mean": 5.0,
+        "min": 5.0,
+        "max": 5.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 59.0,
+        "p95": 59.0,
+        "mean": 59.0,
+        "min": 59.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 285.39075520833336,
+        "p95": 286.90216145833335,
+        "mean": 285.4432291666667,
+        "min": 283.9276041666667,
+        "max": 287.6458333333333
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 50,
+      "censored_total": 590,
+      "all_flights_completed": false
+    },
+    "64:F1:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 21.50728685001377,
+        "p95": 22.924281860073098,
+        "mean": 21.482068000012077,
+        "min": 18.715216600103304,
+        "max": 23.221204100176692
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 31.14718820003327,
+        "p95": 35.052886305015996,
+        "mean": 30.824592309980652,
+        "min": 25.662160800071433,
+        "max": 36.487964699976146
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 3.100218949955888,
+        "p95": 3.241340155003127,
+        "mean": 3.0711924699600788,
+        "min": 2.652190600056201,
+        "max": 3.2430106000974774
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.4954727499280125,
+        "p95": 10.385384035040621,
+        "mean": 6.2705358199542385,
+        "min": 3.8148403998930007,
+        "max": 11.901218800107017
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 66.0,
+        "p95": 66.55,
+        "mean": 66.1,
+        "min": 66.0,
+        "max": 67.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2491.5,
+        "p95": 2656.85,
+        "mean": 2502.1,
+        "min": 2394.0,
+        "max": 2723.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2491.5,
+        "p95": 2656.85,
+        "mean": 2502.1,
+        "min": 2394.0,
+        "max": 2723.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 153.0,
+        "p95": 159.2,
+        "mean": 151.9,
+        "min": 141.0,
+        "max": 161.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 81.615234375,
+        "p95": 82.00390625,
+        "mean": 81.6703125,
+        "min": 81.42578125,
+        "max": 82.109375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 7.0,
+        "mean": 6.4,
+        "min": 6.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 58.0,
+        "p95": 58.0,
+        "mean": 57.6,
+        "min": 57.0,
+        "max": 58.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 282.7618489583333,
+        "p95": 284.35854166666667,
+        "mean": 282.69028645833333,
+        "min": 280.346875,
+        "max": 284.51979166666666
+      },
+      "repair_attempts": 943,
+      "repair_accepted": 901,
+      "repair_fallback": 42,
+      "repair_acceptance_rate": 0.9554612937433722,
+      "repair_fallback_rate": 0.044538706256627786,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 35,
+        "no_suffix": 0,
+        "no_unused_hold": 7
+      },
+      "completed_total": 64,
+      "censored_total": 576,
+      "all_flights_completed": false
+    },
+    "64:F2:nominal:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 41.97002224996686,
+        "p95": 44.85432535995496,
+        "mean": 41.74155454996507,
+        "min": 37.80037839990109,
+        "max": 45.074632399948314
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 55.3452185500646,
+        "p95": 58.307744880148675,
+        "mean": 55.02471757004969,
+        "min": 50.46023219986819,
+        "max": 58.59143190016039
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.365642050048336,
+        "p95": 6.875370185030624,
+        "mean": 6.410497510037385,
+        "min": 5.668968399986625,
+        "max": 7.00641499995254
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 5.743144650012255,
+        "p95": 10.647145700058898,
+        "mean": 6.871980639989488,
+        "min": 4.821212799986824,
+        "max": 11.5296974000521
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 68.5,
+        "p95": 70.55,
+        "mean": 68.6,
+        "min": 67.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3189.0,
+        "p95": 3268.1,
+        "mean": 3180.8,
+        "min": 3050.0,
+        "max": 3278.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3189.0,
+        "p95": 3268.1,
+        "mean": 3180.8,
+        "min": 3050.0,
+        "max": 3278.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 215.5,
+        "p95": 235.2,
+        "mean": 217.8,
+        "min": 207.0,
+        "max": 237.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 84.48828125,
+        "p95": 84.8615234375,
+        "mean": 84.459375,
+        "min": 84.08203125,
+        "max": 85.00390625
+      },
+      "completed": {
+        "n": 10,
+        "p50": 8.0,
+        "p95": 8.0,
+        "mean": 7.9,
+        "min": 7.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 56.0,
+        "p95": 56.55,
+        "mean": 56.1,
+        "min": 56.0,
+        "max": 57.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 276.345703125,
+        "p95": 277.2548828125,
+        "mean": 276.33411458333336,
+        "min": 274.9955729166667,
+        "max": 277.28593750000005
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 79,
+      "censored_total": 561,
+      "all_flights_completed": false
+    },
+    "64:F2:nominal:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 44.0637348999735,
+        "p95": 47.76478340503527,
+        "mean": 44.664723000023514,
+        "min": 42.619827799964696,
+        "max": 48.74119480000809
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 57.954773000092246,
+        "p95": 66.88558063007657,
+        "mean": 59.28094341000542,
+        "min": 54.6308436000254,
+        "max": 67.7119132000953
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.499721800093539,
+        "p95": 6.827869865030515,
+        "mean": 6.482334380038083,
+        "min": 6.150506200036034,
+        "max": 6.997877300018445
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.511526399990544,
+        "p95": 14.131937684980217,
+        "mean": 8.133118920004927,
+        "min": 4.746247099945322,
+        "max": 16.04984340001829
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 68.5,
+        "p95": 70.55,
+        "mean": 68.6,
+        "min": 67.0,
+        "max": 71.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 3478.0,
+        "p95": 3707.7,
+        "mean": 3494.6,
+        "min": 3280.0,
+        "max": 3714.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 3478.0,
+        "p95": 3707.7,
+        "mean": 3494.6,
+        "min": 3280.0,
+        "max": 3714.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 240.5,
+        "p95": 263.65,
+        "mean": 243.3,
+        "min": 231.0,
+        "max": 274.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 86.814453125,
+        "p95": 87.8759765625,
+        "mean": 86.945703125,
+        "min": 86.00390625,
+        "max": 88.0078125
+      },
+      "completed": {
+        "n": 10,
+        "p50": 9.0,
+        "p95": 9.549999999999999,
+        "mean": 8.7,
+        "min": 8.0,
+        "max": 10.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 55.0,
+        "p95": 56.0,
+        "mean": 55.3,
+        "min": 54.0,
+        "max": 56.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 274.1204427083333,
+        "p95": 275.7080859375,
+        "mean": 273.69765625,
+        "min": 270.76041666666663,
+        "max": 275.96015625
+      },
+      "repair_attempts": 1182,
+      "repair_accepted": 1102,
+      "repair_fallback": 80,
+      "repair_acceptance_rate": 0.9323181049069373,
+      "repair_fallback_rate": 0.0676818950930626,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 72,
+        "no_suffix": 0,
+        "no_unused_hold": 8
+      },
+      "completed_total": 87,
+      "censored_total": 553,
+      "all_flights_completed": false
+    },
+    "64:F2:stress:FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 40.64337435003836,
+        "p95": 43.79092074497603,
+        "mean": 41.07312382000964,
+        "min": 39.21635330002755,
+        "max": 44.63291839999147
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 53.20783164992463,
+        "p95": 56.14255890503991,
+        "mean": 52.93107837005518,
+        "min": 49.457310300087556,
+        "max": 56.37492680014111
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.485195450019091,
+        "p95": 7.026326570124366,
+        "mean": 6.586123770056292,
+        "min": 6.173537200083956,
+        "max": 7.030440200120211
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 4.731930100009777,
+        "p95": 8.000518254912459,
+        "mean": 5.271062370017171,
+        "min": 3.555869100149721,
+        "max": 8.10801069997251
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 68.0,
+        "p95": 69.0,
+        "mean": 67.9,
+        "min": 67.0,
+        "max": 69.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2727.0,
+        "p95": 2833.6,
+        "mean": 2718.2,
+        "min": 2578.0,
+        "max": 2884.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2727.0,
+        "p95": 2833.6,
+        "mean": 2718.2,
+        "min": 2578.0,
+        "max": 2884.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 186.0,
+        "p95": 204.14999999999998,
+        "mean": 185.5,
+        "min": 163.0,
+        "max": 210.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 83.619140625,
+        "p95": 83.910546875,
+        "mean": 83.60703125,
+        "min": 83.0703125,
+        "max": 83.94921875
+      },
+      "completed": {
+        "n": 10,
+        "p50": 6.0,
+        "p95": 6.549999999999999,
+        "mean": 5.8,
+        "min": 5.0,
+        "max": 7.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 58.0,
+        "p95": 59.0,
+        "mean": 58.2,
+        "min": 57.0,
+        "max": 59.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 283.87799479166665,
+        "p95": 284.7009635416667,
+        "mean": 283.744921875,
+        "min": 281.825,
+        "max": 284.76588541666666
+      },
+      "repair_attempts": 0,
+      "repair_accepted": 0,
+      "repair_fallback": 0,
+      "repair_acceptance_rate": null,
+      "repair_fallback_rate": 0.0,
+      "repair_rejection_reasons": {},
+      "completed_total": 58,
+      "censored_total": 582,
+      "all_flights_completed": false
+    },
+    "64:F2:stress:REPAIR_FIFO": {
+      "expected_runs": 10,
+      "successful_runs": 10,
+      "failed_runs": 0,
+      "all_audits_pass": true,
+      "runtime_s": {
+        "n": 10,
+        "p50": 43.1427659499459,
+        "p95": 44.60558903014753,
+        "mean": 42.67488209002185,
+        "min": 39.18933019996621,
+        "max": 44.72573030018248
+      },
+      "wall_total_s": {
+        "n": 10,
+        "p50": 56.52406150009483,
+        "p95": 64.91680468997218,
+        "mean": 56.972140599996784,
+        "min": 50.60439689992927,
+        "max": 69.58585879998282
+      },
+      "build_s": {
+        "n": 10,
+        "p50": 6.414591599954292,
+        "p95": 6.898252729896921,
+        "mean": 6.3842329399427395,
+        "min": 5.745736499782652,
+        "max": 7.058105599833652
+      },
+      "audit_s": {
+        "n": 10,
+        "p50": 6.737092799972743,
+        "p95": 16.1096846999484,
+        "mean": 7.912229719990864,
+        "min": 4.072530899895355,
+        "max": 21.71123699983582
+      },
+      "peak_queue_length": {
+        "n": 10,
+        "p50": 68.0,
+        "p95": 69.0,
+        "mean": 67.9,
+        "min": 67.0,
+        "max": 69.0
+      },
+      "peak_dynamic_intervals": {
+        "n": 10,
+        "p50": 2940.0,
+        "p95": 3116.9,
+        "mean": 2963.2,
+        "min": 2784.0,
+        "max": 3170.0
+      },
+      "final_dynamic_intervals": {
+        "n": 10,
+        "p50": 2940.0,
+        "p95": 3116.9,
+        "mean": 2963.2,
+        "min": 2784.0,
+        "max": 3170.0
+      },
+      "candidate_proposals": {
+        "n": 10,
+        "p50": 207.0,
+        "p95": 220.04999999999998,
+        "mean": 205.2,
+        "min": 186.0,
+        "max": 225.0
+      },
+      "process_peak_rss_mb": {
+        "n": 10,
+        "p50": 85.576171875,
+        "p95": 85.7734375,
+        "mean": 85.441015625,
+        "min": 84.87109375,
+        "max": 85.84375
+      },
+      "completed": {
+        "n": 10,
+        "p50": 7.0,
+        "p95": 7.549999999999999,
+        "mean": 6.9,
+        "min": 6.0,
+        "max": 8.0
+      },
+      "censored": {
+        "n": 10,
+        "p50": 57.0,
+        "p95": 58.0,
+        "mean": 57.1,
+        "min": 56.0,
+        "max": 58.0
+      },
+      "JH_h6": {
+        "n": 10,
+        "p50": 281.85546875,
+        "p95": 283.71740885416665,
+        "mean": 282.0231770833333,
+        "min": 279.68046875,
+        "max": 284.1049479166667
+      },
+      "repair_attempts": 1003,
+      "repair_accepted": 922,
+      "repair_fallback": 81,
+      "repair_acceptance_rate": 0.9192422731804586,
+      "repair_fallback_rate": 0.08075772681954138,
+      "repair_rejection_reasons": {
+        "no_earlier_start": 74,
+        "no_suffix": 0,
+        "no_unused_hold": 7
+      },
+      "completed_total": 69,
+      "censored_total": 571,
+      "all_flights_completed": false
+    }
+  },
+  "scaling_slopes": {
+    "pooled": {
+      "runtime_s": {
+        "log2_ols_slope": 0.9355982649954967,
+        "endpoint_ratio_64_over_8": 1.1016512567640597,
+        "per_scale_p50": {
+          "8": 27.695508050033823,
+          "16": 29.54393409995828,
+          "32": 30.454067149898037,
+          "64": 30.510791250038892
+        }
+      },
+      "wall_total_s": {
+        "log2_ols_slope": 1.6470939900027588,
+        "endpoint_ratio_64_over_8": 1.097044928462848,
+        "per_scale_p50": {
+          "8": 39.17126490001101,
+          "16": 41.326591650024056,
+          "32": 46.39341374998912,
+          "64": 42.97263750003185
+        }
+      },
+      "peak_queue_length": {
+        "log2_ols_slope": 15.15,
+        "endpoint_ratio_64_over_8": 3.268292682926829,
+        "per_scale_p50": {
+          "8": 20.5,
+          "16": 23.5,
+          "32": 35.5,
+          "64": 67.0
+        }
+      },
+      "peak_dynamic_intervals": {
+        "log2_ols_slope": 102.15,
+        "endpoint_ratio_64_over_8": 1.1421999163529903,
+        "per_scale_p50": {
+          "8": 2391.0,
+          "16": 2778.0,
+          "32": 2779.5,
+          "64": 2731.0
+        }
+      },
+      "process_peak_rss_mb": {
+        "log2_ols_slope": 0.805078125,
+        "endpoint_ratio_64_over_8": 1.0305389802551788,
+        "per_scale_p50": {
+          "8": 80.51953125,
+          "16": 81.6171875,
+          "32": 82.291015625,
+          "64": 82.978515625
+        }
+      },
+      "completed": {
+        "log2_ols_slope": 0.0,
+        "endpoint_ratio_64_over_8": 1.0,
+        "per_scale_p50": {
+          "8": 7.0,
+          "16": 7.0,
+          "32": 7.0,
+          "64": 7.0
+        }
+      },
+      "JH_h6": {
+        "log2_ols_slope": 31.64520833333334,
+        "endpoint_ratio_64_over_8": 1.5188369842823553,
+        "per_scale_p50": {
+          "8": 185.16875,
+          "16": 237.7859375,
+          "32": 266.0208333333333,
+          "64": 281.24114583333335
+        }
+      }
+    },
+    "by_method": {
+      "FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.8450456899474375,
+          "endpoint_ratio_64_over_8": 1.0912424402150347,
+          "per_scale_p50": {
+            "8": 27.291969000012614,
+            "16": 28.950358350062743,
+            "32": 29.930257700034417,
+            "64": 29.782154849846847
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.0310516649857164,
+          "endpoint_ratio_64_over_8": 1.0819608458037724,
+          "per_scale_p50": {
+            "8": 38.21787305001635,
+            "16": 40.7769590500975,
+            "32": 41.69036809995305,
+            "64": 41.35024225001689
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 15.15,
+          "endpoint_ratio_64_over_8": 3.268292682926829,
+          "per_scale_p50": {
+            "8": 20.5,
+            "16": 23.5,
+            "32": 35.5,
+            "64": 67.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 41.5,
+          "endpoint_ratio_64_over_8": 1.0614632071458954,
+          "per_scale_p50": {
+            "8": 2351.0,
+            "16": 2514.0,
+            "32": 2495.5,
+            "64": 2495.5
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.6859375,
+          "endpoint_ratio_64_over_8": 1.0251857664860093,
+          "per_scale_p50": {
+            "8": 79.642578125,
+            "16": 80.115234375,
+            "32": 80.95703125,
+            "64": 81.6484375
+          }
+        },
+        "completed": {
+          "log2_ols_slope": 0.0,
+          "endpoint_ratio_64_over_8": 1.0,
+          "per_scale_p50": {
+            "8": 6.0,
+            "16": 6.0,
+            "32": 6.0,
+            "64": 6.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 28.86635416666666,
+          "endpoint_ratio_64_over_8": 1.4591143120820762,
+          "per_scale_p50": {
+            "8": 193.01145833333334,
+            "16": 246.89322916666669,
+            "32": 269.71380208333335,
+            "64": 281.62578125
+          }
+        }
+      },
+      "REPAIR_FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.3945537449908443,
+          "endpoint_ratio_64_over_8": 1.0466731089917716,
+          "per_scale_p50": {
+            "8": 29.813766000093892,
+            "16": 30.683033149922267,
+            "32": 30.454067149898037,
+            "64": 31.20526715007145
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.081655624974519,
+          "endpoint_ratio_64_over_8": 1.0478923851362858,
+          "per_scale_p50": {
+            "8": 41.55596645001788,
+            "16": 41.547500550048426,
+            "32": 46.39341374998912,
+            "64": 43.54618079995271
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 15.15,
+          "endpoint_ratio_64_over_8": 3.268292682926829,
+          "per_scale_p50": {
+            "8": 20.5,
+            "16": 23.5,
+            "32": 35.5,
+            "64": 67.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 133.3,
+          "endpoint_ratio_64_over_8": 1.182526661197703,
+          "per_scale_p50": {
+            "8": 2438.0,
+            "16": 2887.0,
+            "32": 2885.0,
+            "64": 2883.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.8462890625,
+          "endpoint_ratio_64_over_8": 1.033672708017426,
+          "per_scale_p50": {
+            "8": 81.146484375,
+            "16": 83.22265625,
+            "32": 83.48828125,
+            "64": 83.87890625
+          }
+        },
+        "completed": {
+          "log2_ols_slope": -0.3,
+          "endpoint_ratio_64_over_8": 0.875,
+          "per_scale_p50": {
+            "8": 8.0,
+            "16": 7.0,
+            "32": 7.0,
+            "64": 7.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 35.58910156249999,
+          "endpoint_ratio_64_over_8": 1.6376574149393581,
+          "per_scale_p50": {
+            "8": 170.31354166666665,
+            "16": 233.28177083333333,
+            "32": 263.3677083333333,
+            "64": 278.91523437499995
+          }
+        }
+      }
+    },
+    "by_cell": {
+      "F1:nominal:FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.16046877497574313,
+          "endpoint_ratio_64_over_8": 1.0163936194309235,
+          "per_scale_p50": {
+            "8": 19.13214780006092,
+            "16": 19.30978759995196,
+            "32": 19.97353989991825,
+            "64": 19.4457929499913
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.0568975599948316,
+          "endpoint_ratio_64_over_8": 1.158363300284792,
+          "per_scale_p50": {
+            "8": 26.09542705002241,
+            "16": 29.49084350001067,
+            "32": 27.662145250011235,
+            "64": 30.227985000004992
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 16.75,
+          "endpoint_ratio_64_over_8": 4.4,
+          "per_scale_p50": {
+            "8": 15.0,
+            "16": 19.5,
+            "32": 34.0,
+            "64": 66.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 48.2,
+          "endpoint_ratio_64_over_8": 1.0644052257620904,
+          "per_scale_p50": {
+            "8": 2181.5,
+            "16": 2283.5,
+            "32": 2344.0,
+            "64": 2322.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.596875,
+          "endpoint_ratio_64_over_8": 1.0231645759408265,
+          "per_scale_p50": {
+            "8": 78.16015625,
+            "16": 78.5625,
+            "32": 79.099609375,
+            "64": 79.970703125
+          }
+        },
+        "completed": {
+          "log2_ols_slope": 0.05,
+          "endpoint_ratio_64_over_8": 1.0,
+          "per_scale_p50": {
+            "8": 6.0,
+            "16": 5.5,
+            "32": 6.0,
+            "64": 6.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 27.05395833333332,
+          "endpoint_ratio_64_over_8": 1.4238357427505508,
+          "per_scale_p50": {
+            "8": 196.56666666666666,
+            "16": 246.1578125,
+            "32": 266.76145833333334,
+            "64": 279.8786458333333
+          }
+        }
+      },
+      "F1:nominal:REPAIR_FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.18169710002839565,
+          "endpoint_ratio_64_over_8": 1.0305200393635456,
+          "per_scale_p50": {
+            "8": 20.52141684992239,
+            "16": 21.259022599901073,
+            "32": 21.197050250018947,
+            "64": 21.14773129997775
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 0.7304028399987146,
+          "endpoint_ratio_64_over_8": 1.065443082644161,
+          "per_scale_p50": {
+            "8": 27.612273550010286,
+            "16": 28.762497999938205,
+            "32": 30.645429500145838,
+            "64": 29.41930584993679
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 16.6,
+          "endpoint_ratio_64_over_8": 4.258064516129032,
+          "per_scale_p50": {
+            "8": 15.5,
+            "16": 19.5,
+            "32": 34.0,
+            "64": 66.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 119.35,
+          "endpoint_ratio_64_over_8": 1.1722886421861656,
+          "per_scale_p50": {
+            "8": 2342.0,
+            "16": 2815.0,
+            "32": 2798.0,
+            "64": 2745.5
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.905859375,
+          "endpoint_ratio_64_over_8": 1.0354912190462193,
+          "per_scale_p50": {
+            "8": 79.740234375,
+            "16": 81.517578125,
+            "32": 82.0859375,
+            "64": 82.5703125
+          }
+        },
+        "completed": {
+          "log2_ols_slope": -0.3,
+          "endpoint_ratio_64_over_8": 0.875,
+          "per_scale_p50": {
+            "8": 8.0,
+            "16": 8.0,
+            "32": 8.0,
+            "64": 7.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 38.61475260416667,
+          "endpoint_ratio_64_over_8": 1.7424844522875476,
+          "per_scale_p50": {
+            "8": 158.78541666666666,
+            "16": 227.95677083333334,
+            "32": 260.4171875,
+            "64": 276.6811197916667
+          }
+        }
+      },
+      "F1:stress:FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": -0.06990591500652954,
+          "endpoint_ratio_64_over_8": 0.9884760128979341,
+          "per_scale_p50": {
+            "8": 19.364135700045153,
+            "16": 19.40155784995295,
+            "32": 19.371954850037582,
+            "64": 19.140983649995178
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": -0.3117191650089808,
+          "endpoint_ratio_64_over_8": 0.954208769120876,
+          "per_scale_p50": {
+            "8": 27.555152499931864,
+            "16": 26.32300940004643,
+            "32": 26.99117080005817,
+            "64": 26.293368149898015
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 16.9,
+          "endpoint_ratio_64_over_8": 4.4,
+          "per_scale_p50": {
+            "8": 15.0,
+            "16": 18.0,
+            "32": 34.0,
+            "64": 66.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 21.2,
+          "endpoint_ratio_64_over_8": 1.034556720686368,
+          "per_scale_p50": {
+            "8": 2098.0,
+            "16": 2167.5,
+            "32": 2162.0,
+            "64": 2170.5
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.4705078125,
+          "endpoint_ratio_64_over_8": 1.0185881056165138,
+          "per_scale_p50": {
+            "8": 77.96484375,
+            "16": 78.412109375,
+            "32": 78.76953125,
+            "64": 79.4140625
+          }
+        },
+        "completed": {
+          "log2_ols_slope": 0.0,
+          "endpoint_ratio_64_over_8": 1.0,
+          "per_scale_p50": {
+            "8": 5.0,
+            "16": 5.0,
+            "32": 5.0,
+            "64": 5.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 24.963138020833348,
+          "endpoint_ratio_64_over_8": 1.362267361784434,
+          "per_scale_p50": {
+            "8": 209.496875,
+            "16": 252.865625,
+            "32": 274.81536458333335,
+            "64": 285.39075520833336
+          }
+        }
+      },
+      "F1:stress:REPAIR_FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.3429923249874264,
+          "endpoint_ratio_64_over_8": 1.0614922129384794,
+          "per_scale_p50": {
+            "8": 20.261370350024663,
+            "16": 21.272962350049056,
+            "32": 20.965136099956,
+            "64": 21.50728685001377
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 0.027596940018702297,
+          "endpoint_ratio_64_over_8": 1.019458217971518,
+          "per_scale_p50": {
+            "8": 30.55268734996207,
+            "16": 29.717134450096637,
+            "32": 28.209601300070062,
+            "64": 31.14718820003327
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 16.6,
+          "endpoint_ratio_64_over_8": 4.125,
+          "per_scale_p50": {
+            "8": 16.0,
+            "16": 18.0,
+            "32": 34.0,
+            "64": 66.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 58.25,
+          "endpoint_ratio_64_over_8": 1.0898950131233596,
+          "per_scale_p50": {
+            "8": 2286.0,
+            "16": 2532.0,
+            "32": 2498.0,
+            "64": 2491.5
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.6498046875,
+          "endpoint_ratio_64_over_8": 1.0254730177427667,
+          "per_scale_p50": {
+            "8": 79.587890625,
+            "16": 80.697265625,
+            "32": 81.11328125,
+            "64": 81.615234375
+          }
+        },
+        "completed": {
+          "log2_ols_slope": -0.3,
+          "endpoint_ratio_64_over_8": 0.8571428571428571,
+          "per_scale_p50": {
+            "8": 7.0,
+            "16": 7.0,
+            "32": 7.0,
+            "64": 6.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 31.49157552083333,
+          "endpoint_ratio_64_over_8": 1.511674416662026,
+          "per_scale_p50": {
+            "8": 187.05208333333331,
+            "16": 241.8015625,
+            "32": 269.5880208333333,
+            "64": 282.7618489583333
+          }
+        }
+      },
+      "F2:nominal:FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 1.1095005050185136,
+          "endpoint_ratio_64_over_8": 1.0904328930705256,
+          "per_scale_p50": {
+            "8": 38.4893215498887,
+            "16": 41.35335145005956,
+            "32": 42.00625440001022,
+            "64": 41.97002224996686
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.653040830034297,
+          "endpoint_ratio_64_over_8": 1.1081898890054247,
+          "per_scale_p50": {
+            "8": 49.94199919991661,
+            "16": 54.64428740006406,
+            "32": 54.96503764996305,
+            "64": 55.3452185500646
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 14.0,
+          "endpoint_ratio_64_over_8": 2.6862745098039214,
+          "per_scale_p50": {
+            "8": 25.5,
+            "16": 26.0,
+            "32": 37.0,
+            "64": 68.5
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 185.8,
+          "endpoint_ratio_64_over_8": 1.2413390424289608,
+          "per_scale_p50": {
+            "8": 2569.0,
+            "16": 3175.0,
+            "32": 3173.0,
+            "64": 3189.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.89609375,
+          "endpoint_ratio_64_over_8": 1.0350289515241422,
+          "per_scale_p50": {
+            "8": 81.62890625,
+            "16": 83.470703125,
+            "32": 83.853515625,
+            "64": 84.48828125
+          }
+        },
+        "completed": {
+          "log2_ols_slope": 0.1,
+          "endpoint_ratio_64_over_8": 1.0,
+          "per_scale_p50": {
+            "8": 8.0,
+            "16": 7.0,
+            "32": 8.0,
+            "64": 8.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 36.19061197916667,
+          "endpoint_ratio_64_over_8": 1.6642945195166938,
+          "per_scale_p50": {
+            "8": 166.04375,
+            "16": 229.33802083333336,
+            "32": 260.33828125,
+            "64": 276.345703125
+          }
+        }
+      },
+      "F2:nominal:REPAIR_FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 1.112872144987341,
+          "endpoint_ratio_64_over_8": 1.096110725302624,
+          "per_scale_p50": {
+            "8": 40.200076399953105,
+            "16": 44.92845745012164,
+            "32": 44.466203399933875,
+            "64": 44.0637348999735
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.8356010550167412,
+          "endpoint_ratio_64_over_8": 1.1036050103924986,
+          "per_scale_p50": {
+            "8": 52.51405390002765,
+            "16": 58.12822805007454,
+            "32": 60.16208130004816,
+            "64": 57.954773000092246
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 14.1,
+          "endpoint_ratio_64_over_8": 2.74,
+          "per_scale_p50": {
+            "8": 25.0,
+            "16": 26.5,
+            "32": 37.0,
+            "64": 68.5
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 272.5,
+          "endpoint_ratio_64_over_8": 1.356474258970359,
+          "per_scale_p50": {
+            "8": 2564.0,
+            "16": 3504.0,
+            "32": 3487.0,
+            "64": 3478.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 1.1896484375,
+          "endpoint_ratio_64_over_8": 1.0480535710075216,
+          "per_scale_p50": {
+            "8": 82.833984375,
+            "16": 86.224609375,
+            "32": 86.1796875,
+            "64": 86.814453125
+          }
+        },
+        "completed": {
+          "log2_ols_slope": 0.35,
+          "endpoint_ratio_64_over_8": 1.125,
+          "per_scale_p50": {
+            "8": 8.0,
+            "16": 8.5,
+            "32": 9.0,
+            "64": 9.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 43.688007812500004,
+          "endpoint_ratio_64_over_8": 1.9417926609701746,
+          "per_scale_p50": {
+            "8": 141.16875,
+            "16": 216.684375,
+            "32": 254.70937500000002,
+            "64": 274.1204427083333
+          }
+        }
+      },
+      "F2:stress:FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 0.8452569749788381,
+          "endpoint_ratio_64_over_8": 1.0562955442843462,
+          "per_scale_p50": {
+            "8": 38.477275200071745,
+            "16": 39.06856915005483,
+            "32": 41.02284144994337,
+            "64": 40.64337435003836
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 0.7552772449795156,
+          "endpoint_ratio_64_over_8": 1.0348024025585587,
+          "per_scale_p50": {
+            "8": 51.418349549989216,
+            "16": 52.45906829996966,
+            "32": 54.64339444995858,
+            "64": 53.20783164992463
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 13.9,
+          "endpoint_ratio_64_over_8": 2.6666666666666665,
+          "per_scale_p50": {
+            "8": 25.5,
+            "16": 25.0,
+            "32": 36.5,
+            "64": 68.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 76.8,
+          "endpoint_ratio_64_over_8": 1.0982682239226742,
+          "per_scale_p50": {
+            "8": 2483.0,
+            "16": 2717.0,
+            "32": 2753.0,
+            "64": 2727.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.6802734375,
+          "endpoint_ratio_64_over_8": 1.024528572796018,
+          "per_scale_p50": {
+            "8": 81.6171875,
+            "16": 81.91796875,
+            "32": 82.71484375,
+            "64": 83.619140625
+          }
+        },
+        "completed": {
+          "log2_ols_slope": -0.3,
+          "endpoint_ratio_64_over_8": 0.8571428571428571,
+          "per_scale_p50": {
+            "8": 7.0,
+            "16": 6.0,
+            "32": 6.0,
+            "64": 6.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 30.415872395833333,
+          "endpoint_ratio_64_over_8": 1.4894646302338672,
+          "per_scale_p50": {
+            "8": 190.590625,
+            "16": 247.4609375,
+            "32": 271.75755208333334,
+            "64": 283.87799479166665
+          }
+        }
+      },
+      "F2:stress:REPAIR_FIFO": {
+        "runtime_s": {
+          "log2_ols_slope": 1.1241043249727227,
+          "endpoint_ratio_64_over_8": 1.092293083603276,
+          "per_scale_p50": {
+            "8": 39.497426650021225,
+            "16": 42.69950435007922,
+            "32": 43.004529700032435,
+            "64": 43.1427659499459
+          }
+        },
+        "wall_total_s": {
+          "log2_ols_slope": 1.5227453650324605,
+          "endpoint_ratio_64_over_8": 1.0861946236540303,
+          "per_scale_p50": {
+            "8": 52.038612850010395,
+            "16": 53.85221480007749,
+            "32": 55.62332250014879,
+            "64": 56.52406150009483
+          }
+        },
+        "peak_queue_length": {
+          "log2_ols_slope": 13.8,
+          "endpoint_ratio_64_over_8": 2.6666666666666665,
+          "per_scale_p50": {
+            "8": 25.5,
+            "16": 26.0,
+            "32": 36.5,
+            "64": 68.0
+          }
+        },
+        "peak_dynamic_intervals": {
+          "log2_ols_slope": 100.8,
+          "endpoint_ratio_64_over_8": 1.1461988304093567,
+          "per_scale_p50": {
+            "8": 2565.0,
+            "16": 3071.0,
+            "32": 2954.0,
+            "64": 2940.0
+          }
+        },
+        "process_peak_rss_mb": {
+          "log2_ols_slope": 0.820703125,
+          "endpoint_ratio_64_over_8": 1.0329828366654092,
+          "per_scale_p50": {
+            "8": 82.84375,
+            "16": 84.640625,
+            "32": 84.650390625,
+            "64": 85.576171875
+          }
+        },
+        "completed": {
+          "log2_ols_slope": -0.3,
+          "endpoint_ratio_64_over_8": 0.875,
+          "per_scale_p50": {
+            "8": 8.0,
+            "16": 7.0,
+            "32": 7.0,
+            "64": 7.0
+          }
+        },
+        "JH_h6": {
+          "log2_ols_slope": 33.956171874999995,
+          "endpoint_ratio_64_over_8": 1.5776228485470405,
+          "per_scale_p50": {
+            "8": 178.65833333333333,
+            "16": 236.90989583333334,
+            "32": 266.8802083333333,
+            "64": 281.85546875
+          }
+        }
+      }
+    }
+  },
+  "feasibility_64_flight": {
+    "n_flights": 64,
+    "n_stands": 4,
+    "audited_simulation_feasible": true,
+    "successful_runs": 80,
+    "expected_runs": 80,
+    "all_audits_pass": true,
+    "all_flights_completed": false,
+    "completed": {
+      "n": 80,
+      "p50": 7.0,
+      "p95": 9.0,
+      "mean": 6.7125,
+      "min": 5.0,
+      "max": 10.0
+    },
+    "censored": {
+      "n": 80,
+      "p50": 57.0,
+      "p95": 59.0,
+      "mean": 57.2875,
+      "min": 54.0,
+      "max": 59.0
+    },
+    "JH_h6": {
+      "n": 80,
+      "p50": 281.24114583333335,
+      "p95": 285.4766536458334,
+      "mean": 280.09708007812503,
+      "min": 270.76041666666663,
+      "max": 287.6458333333333
+    },
+    "runtime_s": {
+      "n": 80,
+      "p50": 30.510791250038892,
+      "p95": 45.07613412495702,
+      "mean": 31.42045080374519,
+      "min": 17.38659069989808,
+      "max": 48.74119480000809
+    },
+    "peak_dynamic_intervals": {
+      "n": 80,
+      "p50": 2731.0,
+      "p95": 3494.3,
+      "mean": 2760.325,
+      "min": 2050.0,
+      "max": 3714.0
+    },
+    "peak_queue_length": {
+      "n": 80,
+      "p50": 67.0,
+      "p95": 69.05,
+      "mean": 67.175,
+      "min": 66.0,
+      "max": 71.0
+    },
+    "process_peak_rss_mb": {
+      "n": 80,
+      "p50": 82.978515625,
+      "p95": 86.8275390625,
+      "mean": 82.977490234375,
+      "min": 78.9921875,
+      "max": 88.0078125
+    },
+    "statement": "64-flight construction is feasible for audited simulation; this does not imply full completion."
+  },
+  "diagnostics_numerical_parity": {
+    "study": "M21",
+    "purpose": "Verify passive runtime diagnostics do not change simulation decisions or numerical results",
+    "case": {
+      "n_flights": 8,
+      "n_stands": 4,
+      "seed": 1900001,
+      "fleet": 1,
+      "condition": "nominal",
+      "service_bound_multiplier": 1.7,
+      "reservation_policy": "nominal_bound"
+    },
+    "comparison": "Exact serialized equality before vs after diagnostics instrumentation",
+    "compared_fields": [
+      "flights",
+      "tasks",
+      "vehicles",
+      "crews",
+      "assignments",
+      "events",
+      "reservations",
+      "final_state",
+      "physical_trajectories",
+      "kpis"
+    ],
+    "methods": {
+      "FIFO": {
+        "numerically_identical": true,
+        "baseline_sha256": "0d2f6bc988c98f93a8d5d9d24186a857f0be75ff2c26e848e0ee169faf4409e0",
+        "diagnostics": {
+          "peak_queue_length": 15,
+          "peak_dynamic_intervals": 2206,
+          "final_dynamic_intervals": 2206,
+          "candidate_proposals": 136,
+          "process_peak_rss_mb": 49.19921875,
+          "process_peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize"
+        }
+      },
+      "REPAIR_FIFO": {
+        "numerically_identical": true,
+        "baseline_sha256": "b18c27657612c8f71284bff4eb1bebdacc63c2dc13ef147c3f4d512b2c9aa141",
+        "diagnostics": {
+          "peak_queue_length": 15,
+          "peak_dynamic_intervals": 2342,
+          "final_dynamic_intervals": 2342,
+          "candidate_proposals": 138,
+          "process_peak_rss_mb": 57.16015625,
+          "process_peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize"
+        }
+      }
+    },
+    "all_methods_numerically_identical": true,
+    "note": "The baseline snapshots were captured before editing runtime/model/safe_apron/engine.py and geometry.py. RSS is expected to differ because it is a new diagnostic, and is excluded from the numerical comparison."
+  },
+  "failures": [],
+  "manifest": {
+    "study": "M21",
+    "planned_runs": 320,
+    "successful_runs": 320,
+    "failed_runs": 0,
+    "workers": 12,
+    "fresh_process_per_run": true,
+    "resumed_existing_runs": 86,
+    "elapsed_seconds": 896.8490203002002,
+    "elapsed_scope": "current invocation; per-run timings cover the entire resumed campaign",
+    "campaign_status": "complete",
+    "clean": false,
+    "analyze_only": false,
+    "all_required_audits": [
+      "body",
+      "resource",
+      "zone",
+      "record",
+      "reservation",
+      "geometry",
+      "finite"
+    ],
+    "work_cap_equals_bound": true,
+    "reservation_policy": "nominal_bound"
+  }
+}

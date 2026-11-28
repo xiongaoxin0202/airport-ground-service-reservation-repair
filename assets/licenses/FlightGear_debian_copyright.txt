@@ -1,0 +1,35 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: flightgear-data
+Upstream-Contact: Curtis L. Olson <curt@flightgear.org>
+Source: https://home.flightgear.org
+Files-Excluded:
+ Aircraft/c172p/WebPanel
+ Fonts/LiberationFonts
+ Phi
+ Timezone
+
+Files: *
+Copyright: 1999-2017 Curtis L. Olson <curt@flightgear.org>
+ and the FlightGear team (see the Thanks file).
+License: GPL-2+
+
+Files: debian/*
+Copyright: 2001-2012 Ove Kaaven <ovek@arcticnet.no>
+           2013 Scott Howard <showard@debian.org>
+           2013-2017 Markus Wanner <markus@bluegap.ch>
+           2017-2020 Dr. Tobias Quathamer <toddy@debian.org>
+License: GPL-2+
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License
+ as published by the Free Software Foundation; either version 2
+ of the License, or (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ A copy of the license is available on Debian systems at
+ /usr/share/common-licenses/GPL-2

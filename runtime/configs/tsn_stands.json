@@ -1,0 +1,502 @@
+{
+  "source": "tsn-airport-3d-完整源码包\\tsn-airport-3d\\src\\30_buildings.js",
+  "coordinate_system": "Unrotated local TSN Three.js airport group; world rotation160deg applied only to rendering",
+  "data_boundary": "User-provided schematic model, not surveyed airport operational geometry",
+  "stands": [
+    {
+      "id": "ST000",
+      "source_index": 0,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": -152.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST001",
+      "source_index": 1,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": -114.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST002",
+      "source_index": 2,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": -76.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST003",
+      "source_index": 3,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": -38.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST004",
+      "source_index": 4,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": 0.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST005",
+      "source_index": 5,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": 38.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST006",
+      "source_index": 6,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": 76.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST007",
+      "source_index": 7,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": 114.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST008",
+      "source_index": 8,
+      "zone": "T2main",
+      "nose_x_m": 1215.0,
+      "z_m": 152.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST009",
+      "source_index": 9,
+      "zone": "T2N",
+      "nose_x_m": 1250.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST010",
+      "source_index": 10,
+      "zone": "T2N",
+      "nose_x_m": 1316.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST011",
+      "source_index": 11,
+      "zone": "T2N",
+      "nose_x_m": 1382.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST012",
+      "source_index": 12,
+      "zone": "T2N",
+      "nose_x_m": 1448.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST013",
+      "source_index": 13,
+      "zone": "T2N",
+      "nose_x_m": 1514.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST014",
+      "source_index": 14,
+      "zone": "T2N",
+      "nose_x_m": 1580.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST015",
+      "source_index": 15,
+      "zone": "T2S",
+      "nose_x_m": 1250.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST016",
+      "source_index": 16,
+      "zone": "T2S",
+      "nose_x_m": 1316.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST017",
+      "source_index": 17,
+      "zone": "T2S",
+      "nose_x_m": 1382.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST018",
+      "source_index": 18,
+      "zone": "T2S",
+      "nose_x_m": 1448.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST019",
+      "source_index": 19,
+      "zone": "T2S",
+      "nose_x_m": 1514.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST020",
+      "source_index": 20,
+      "zone": "T2S",
+      "nose_x_m": 1580.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST021",
+      "source_index": 21,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": -133.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST022",
+      "source_index": 22,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": -95.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST023",
+      "source_index": 23,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": -57.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST024",
+      "source_index": 24,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": -19.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST025",
+      "source_index": 25,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": 19.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST026",
+      "source_index": 26,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": 57.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST027",
+      "source_index": 27,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": 95.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST028",
+      "source_index": 28,
+      "zone": "T1main",
+      "nose_x_m": 730.0,
+      "z_m": 133.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST029",
+      "source_index": 29,
+      "zone": "T1N",
+      "nose_x_m": 850.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST030",
+      "source_index": 30,
+      "zone": "T1N",
+      "nose_x_m": 910.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST031",
+      "source_index": 31,
+      "zone": "T1N",
+      "nose_x_m": 970.0,
+      "z_m": -240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST032",
+      "source_index": 32,
+      "zone": "T1S",
+      "nose_x_m": 850.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST033",
+      "source_index": 33,
+      "zone": "T1S",
+      "nose_x_m": 910.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST034",
+      "source_index": 34,
+      "zone": "T1S",
+      "nose_x_m": 970.0,
+      "z_m": 240.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST035",
+      "source_index": 35,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": -450.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST036",
+      "source_index": 36,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": -390.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST037",
+      "source_index": 37,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": -330.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST038",
+      "source_index": 38,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": -270.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST039",
+      "source_index": 39,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": 270.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST040",
+      "source_index": 40,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": 330.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST041",
+      "source_index": 41,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": 390.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST042",
+      "source_index": 42,
+      "zone": "remote",
+      "nose_x_m": 1810.0,
+      "z_m": 450.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST043",
+      "source_index": 43,
+      "zone": "cargo",
+      "nose_x_m": 1160.0,
+      "z_m": 640.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST044",
+      "source_index": 44,
+      "zone": "cargo",
+      "nose_x_m": 1160.0,
+      "z_m": 750.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST045",
+      "source_index": 45,
+      "zone": "cargo",
+      "nose_x_m": 1160.0,
+      "z_m": 860.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST046",
+      "source_index": 46,
+      "zone": "cargo",
+      "nose_x_m": 1160.0,
+      "z_m": 970.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST047",
+      "source_index": 47,
+      "zone": "airbus",
+      "nose_x_m": 560.0,
+      "z_m": 560.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST048",
+      "source_index": 48,
+      "zone": "airbus",
+      "nose_x_m": 560.0,
+      "z_m": 740.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST049",
+      "source_index": 49,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": -40.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST050",
+      "source_index": 50,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": 70.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST051",
+      "source_index": 51,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": 180.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST052",
+      "source_index": 52,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": 290.0,
+      "wide": true,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST053",
+      "source_index": 53,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": 400.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    },
+    {
+      "id": "ST054",
+      "source_index": 54,
+      "zone": "WEST",
+      "nose_x_m": 430.0,
+      "z_m": 510.0,
+      "wide": false,
+      "aircraft_heading_radians": -1.5707963267948966
+    }
+  ]
+}

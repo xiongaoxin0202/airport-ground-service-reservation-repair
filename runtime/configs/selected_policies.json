@@ -1,0 +1,122 @@
+{
+  "CRED_ROBUST": {
+    "policy": {
+      "kind": "cred",
+      "weights": [
+        1.0,
+        0.052411053568050495,
+        1.0969400343831965,
+        0.05163524064605126,
+        3.185095324767691,
+        0.21940807517187355,
+        0.3567624864109199
+      ]
+    },
+    "optimizer_seed": 2202,
+    "validation_worst_condition_delay": 19.038194444444446,
+    "all_optimizer_scores": {
+      "2201": 21.88263888888889,
+      "2202": 19.038194444444446,
+      "2203": 21.56458333333333,
+      "2204": 20.749074074074073,
+      "2205": 19.82060185185185
+    },
+    "selection": "minimum worst-condition validation mean, earliest optimizer seed breaks ties"
+  },
+  "CRED_NOMINAL": {
+    "policy": {
+      "kind": "cred",
+      "weights": [
+        1.0,
+        0.6810730402881314,
+        0.19419827573451903,
+        0.046646403960489365,
+        5.599978081728312,
+        0.583247922516714,
+        3.947554855104447
+      ]
+    },
+    "optimizer_seed": 2202,
+    "validation_worst_condition_delay": 19.690972222222225,
+    "all_optimizer_scores": {
+      "2201": 21.965277777777775,
+      "2202": 19.690972222222225,
+      "2203": 21.02337962962963,
+      "2204": 22.402546296296293,
+      "2205": 21.538194444444446
+    },
+    "selection": "minimum worst-condition validation mean, earliest optimizer seed breaks ties"
+  },
+  "NOEXT_ROBUST": {
+    "policy": {
+      "kind": "no_externality",
+      "weights": [
+        1.0,
+        0.4718925477617396,
+        1.0973892171635824,
+        0.12201922128271961,
+        3.106997661376489,
+        0.27705731822798413,
+        0.0
+      ]
+    },
+    "optimizer_seed": 2205,
+    "validation_worst_condition_delay": 19.67523148148148,
+    "all_optimizer_scores": {
+      "2201": 22.309027777777775,
+      "2202": 20.009722222222223,
+      "2203": 22.085185185185185,
+      "2204": 21.184027777777775,
+      "2205": 19.67523148148148
+    },
+    "selection": "minimum worst-condition validation mean, earliest optimizer seed breaks ties"
+  },
+  "NOEXT_NOMINAL": {
+    "policy": {
+      "kind": "no_externality",
+      "weights": [
+        1.0,
+        0.10433439184163913,
+        0.7001938548839929,
+        0.0863996670196714,
+        0.4418539083828529,
+        0.17935163843550828,
+        0.0
+      ]
+    },
+    "optimizer_seed": 2201,
+    "validation_worst_condition_delay": 19.744444444444444,
+    "all_optimizer_scores": {
+      "2201": 19.744444444444444,
+      "2202": 22.47962962962963,
+      "2203": 19.807870370370374,
+      "2204": 23.664583333333336,
+      "2205": 19.90740740740741
+    },
+    "selection": "minimum worst-condition validation mean, earliest optimizer seed breaks ties"
+  },
+  "UNWEIGHTED_ROBUST": {
+    "policy": {
+      "kind": "unweighted",
+      "weights": [
+        1.0,
+        0.4178453925518701,
+        0.6548868980823614,
+        0.1284889768187003,
+        4.363850783086824,
+        0.9213898495364637,
+        1.6142978233496255
+      ]
+    },
+    "optimizer_seed": 2205,
+    "validation_worst_condition_delay": 19.552546296296295,
+    "all_optimizer_scores": {
+      "2201": 22.39236111111111,
+      "2202": 20.65416666666667,
+      "2203": 21.560185185185187,
+      "2204": 21.53935185185185,
+      "2205": 19.552546296296295
+    },
+    "selection": "minimum worst-condition validation mean, earliest optimizer seed breaks ties"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "passed": true,
+  "protocol": {
+    "version": "M20-1",
+    "date": "2026-11-24",
+    "order_seed": 20261124,
+    "blocks": 5,
+    "modes": [
+      "SCALAR",
+      "BATCH_1",
+      "BATCH_2",
+      "BATCH_4",
+      "BATCH_8"
+    ],
+    "warmup": "one complete untimed pass per mode",
+    "timing": "complete layer construction and thread-pool lifecycle; source loading and hashing excluded",
+    "cache": "no persistent height-layer cache; source meshes loaded once before timing",
+    "semantics": "normalized little-endian WKB with 8-byte length prefix and SHA256",
+    "categories": [
+      "safety",
+      "bus",
+      "belt",
+      "fuel",
+      "catering",
+      "cleaning",
+      "water",
+      "tug",
+      "stairs"
+    ],
+    "unique_heights_m": [
+      2.398,
+      2.565,
+      3.15,
+      3.16,
+      3.25,
+      3.962,
+      4.464,
+      6.197
+    ],
+    "n_types": 39,
+    "n_layers": 312,
+    "total_triangle_inputs": 1259032
+  },
+  "protocol_sha256": "c2dfcac61f78effcd84280401a1510578eac66818194418a867929a5e21f4545",
+  "orders": [
+    [
+      "SCALAR",
+      "BATCH_8",
+      "BATCH_2",
+      "BATCH_4",
+      "BATCH_1"
+    ],
+    [
+      "BATCH_4",
+      "BATCH_8",
+      "SCALAR",
+      "BATCH_1",
+      "BATCH_2"
+    ],
+    [
+      "BATCH_1",
+      "BATCH_4",
+      "BATCH_2",
+      "BATCH_8",
+      "SCALAR"
+    ],
+    [
+      "BATCH_8",
+      "BATCH_4",
+      "BATCH_1",
+      "BATCH_2",
+      "SCALAR"
+    ],
+    [
+      "SCALAR",
+      "BATCH_2",
+      "BATCH_1",
+      "BATCH_4",
+      "BATCH_8"
+    ]
+  ],
+  "rows": [
+    {
+      "block": 0,
+      "mode": "SCALAR",
+      "elapsed_seconds": 40.24092280003242,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 0,
+      "mode": "BATCH_8",
+      "elapsed_seconds": 3.0241157000418752,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 0,
+      "mode": "BATCH_2",
+      "elapsed_seconds": 10.531628599856049,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 0,
+      "mode": "BATCH_4",
+      "elapsed_seconds": 5.497297000139952,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 0,
+      "mode": "BATCH_1",
+      "elapsed_seconds": 21.041613599983975,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 1,
+      "mode": "BATCH_4",
+      "elapsed_seconds": 5.474545999895781,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 1,
+      "mode": "BATCH_8",
+      "elapsed_seconds": 2.986688100034371,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 1,
+      "mode": "SCALAR",
+      "elapsed_seconds": 40.15125930006616,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 1,
+      "mode": "BATCH_1",
+      "elapsed_seconds": 20.929247700143605,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 1,
+      "mode": "BATCH_2",
+      "elapsed_seconds": 10.606868100119755,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 2,
+      "mode": "BATCH_1",
+      "elapsed_seconds": 20.919491700129583,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 2,
+      "mode": "BATCH_4",
+      "elapsed_seconds": 5.39051409997046,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 2,
+      "mode": "BATCH_2",
+      "elapsed_seconds": 10.44434510008432,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 2,
+      "mode": "BATCH_8",
+      "elapsed_seconds": 2.9747250999789685,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 2,
+      "mode": "SCALAR",
+      "elapsed_seconds": 40.4209141000174,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 3,
+      "mode": "BATCH_8",
+      "elapsed_seconds": 2.9750902999658138,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 3,
+      "mode": "BATCH_4",
+      "elapsed_seconds": 5.5756590000819415,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 3,
+      "mode": "BATCH_1",
+      "elapsed_seconds": 20.874628100078553,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 3,
+      "mode": "BATCH_2",
+      "elapsed_seconds": 10.361124499933794,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 3,
+      "mode": "SCALAR",
+      "elapsed_seconds": 40.34649090003222,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 4,
+      "mode": "SCALAR",
+      "elapsed_seconds": 40.494733799947426,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 4,
+      "mode": "BATCH_2",
+      "elapsed_seconds": 10.547062099911273,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 4,
+      "mode": "BATCH_1",
+      "elapsed_seconds": 20.832383699947968,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 4,
+      "mode": "BATCH_4",
+      "elapsed_seconds": 5.466790899867192,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    },
+    {
+      "block": 4,
+      "mode": "BATCH_8",
+      "elapsed_seconds": 2.9711594998370856,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true
+    }
+  ],
+  "summary": {
+    "SCALAR": {
+      "median_seconds": 40.34649090003222,
+      "min_seconds": 40.15125930006616,
+      "max_seconds": 40.494733799947426
+    },
+    "BATCH_1": {
+      "median_seconds": 20.919491700129583,
+      "min_seconds": 20.832383699947968,
+      "max_seconds": 21.041613599983975
+    },
+    "BATCH_2": {
+      "median_seconds": 10.531628599856049,
+      "min_seconds": 10.361124499933794,
+      "max_seconds": 10.606868100119755
+    },
+    "BATCH_4": {
+      "median_seconds": 5.474545999895781,
+      "min_seconds": 5.39051409997046,
+      "max_seconds": 5.5756590000819415
+    },
+    "BATCH_8": {
+      "median_seconds": 2.9750902999658138,
+      "min_seconds": 2.9711594998370856,
+      "max_seconds": 3.0241157000418752
+    }
+  },
+  "ratios": {
+    "BATCH_1": {
+      "scalar_median": 1.9322130135584037,
+      "scalar_range": [
+        1.9124447185962519,
+        1.9438358271045366
+      ],
+      "batch1_median": 1.0,
+      "batch1_range": [
+        1.0,
+        1.0
+      ]
+    },
+    "BATCH_2": {
+      "scalar_median": 3.8394325752844565,
+      "scalar_range": [
+        3.785401960415897,
+        3.8940262613667107
+      ],
+      "batch1_median": 1.9979448952720933,
+      "batch1_range": [
+        1.973178840595492,
+        2.014706811042753
+      ]
+    },
+    "BATCH_4": {
+      "scalar_median": 7.334171509533488,
+      "scalar_range": [
+        7.236183364054236,
+        7.498526736112035
+      ],
+      "batch1_median": 3.8230106570557694,
+      "batch1_range": [
+        3.743885359519256,
+        3.8807971395982848
+      ]
+    },
+    "BATCH_8": {
+      "scalar_median": 13.561434051428906,
+      "scalar_range": [
+        13.306674344329881,
+        13.629269583867117
+      ],
+      "batch1_median": 7.0115332755075075,
+      "batch1_range": [
+        6.957939340645138,
+        7.03241173454229
+      ]
+    }
+  },
+  "complete_workload_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+  "all_layer_hashes_equal": true,
+  "n_equal": 312,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "logical_cpus": 24,
+    "numpy": "2.4.6",
+    "shapely": "2.1.2",
+    "geos": "3.13.1",
+    "active_power_scheme": "\u7535\u6e90\u65b9\u6848 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (\u5e73\u8861)",
+    "thread_environment": "default; no affinity or thread-pool limits imposed",
+    "concurrent_workload": "none during timed blocks"
+  },
+  "scope": "single-host repeated local measurement; not independent hardware samples or end-to-end simulation speedup"
+}

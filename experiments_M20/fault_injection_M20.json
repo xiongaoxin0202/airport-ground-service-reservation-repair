@@ -1,0 +1,423 @@
+{
+  "fault_cases": 44,
+  "detected": 44,
+  "controls": 3,
+  "accepted": 3,
+  "records": [
+    {
+      "case": "vehicle_overlap_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_3",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_4",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_5",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_6",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "vehicle_overlap_7",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_3",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_4",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_5",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_6",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "crew_overlap_7",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "zone_overlap_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_3",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_4",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_5",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_6",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "zone_overlap_7",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "precedence_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_3",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_4",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_5",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_6",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "precedence_7",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "resource"
+      ]
+    },
+    {
+      "case": "nonfinite_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "finite"
+      ]
+    },
+    {
+      "case": "nonfinite_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "finite"
+      ]
+    },
+    {
+      "case": "nonfinite_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "finite"
+      ]
+    },
+    {
+      "case": "degenerate_geometry_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "geometry"
+      ]
+    },
+    {
+      "case": "degenerate_geometry_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "geometry"
+      ]
+    },
+    {
+      "case": "degenerate_geometry_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "geometry"
+      ]
+    },
+    {
+      "case": "cross_view_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "cross_view_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "cross_view_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "zone"
+      ]
+    },
+    {
+      "case": "metadata_hash_0",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "metadata"
+      ]
+    },
+    {
+      "case": "metadata_hash_1",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "metadata"
+      ]
+    },
+    {
+      "case": "metadata_hash_2",
+      "kind": "fault",
+      "detected": true,
+      "error": null,
+      "failed_checks": [
+        "metadata"
+      ]
+    },
+    {
+      "case": "unchanged",
+      "kind": "control",
+      "accepted": true,
+      "failed_checks": []
+    },
+    {
+      "case": "independent_valid_export",
+      "kind": "control",
+      "accepted": true,
+      "failed_checks": []
+    },
+    {
+      "case": "complete_time_translation",
+      "kind": "control",
+      "accepted": true,
+      "failed_checks": []
+    }
+  ],
+  "scope": "targeted mutations and three controls; not incident prevalence or population diagnostic sensitivity"
+}

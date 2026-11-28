@@ -1,0 +1,54 @@
+{
+  "study": "M21",
+  "purpose": "Verify passive runtime diagnostics do not change simulation decisions or numerical results",
+  "case": {
+    "n_flights": 8,
+    "n_stands": 4,
+    "seed": 1900001,
+    "fleet": 1,
+    "condition": "nominal",
+    "service_bound_multiplier": 1.7,
+    "reservation_policy": "nominal_bound"
+  },
+  "comparison": "Exact serialized equality before vs after diagnostics instrumentation",
+  "compared_fields": [
+    "flights",
+    "tasks",
+    "vehicles",
+    "crews",
+    "assignments",
+    "events",
+    "reservations",
+    "final_state",
+    "physical_trajectories",
+    "kpis"
+  ],
+  "methods": {
+    "FIFO": {
+      "numerically_identical": true,
+      "baseline_sha256": "0d2f6bc988c98f93a8d5d9d24186a857f0be75ff2c26e848e0ee169faf4409e0",
+      "diagnostics": {
+        "peak_queue_length": 15,
+        "peak_dynamic_intervals": 2206,
+        "final_dynamic_intervals": 2206,
+        "candidate_proposals": 136,
+        "process_peak_rss_mb": 49.19921875,
+        "process_peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize"
+      }
+    },
+    "REPAIR_FIFO": {
+      "numerically_identical": true,
+      "baseline_sha256": "b18c27657612c8f71284bff4eb1bebdacc63c2dc13ef147c3f4d512b2c9aa141",
+      "diagnostics": {
+        "peak_queue_length": 15,
+        "peak_dynamic_intervals": 2342,
+        "final_dynamic_intervals": 2342,
+        "candidate_proposals": 138,
+        "process_peak_rss_mb": 57.16015625,
+        "process_peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize"
+      }
+    }
+  },
+  "all_methods_numerically_identical": true,
+  "note": "The baseline snapshots were captured before editing runtime/model/safe_apron/engine.py and geometry.py. RSS is expected to differ because it is a new diagnostic, and is excluded from the numerical comparison."
+}

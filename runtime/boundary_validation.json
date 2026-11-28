@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "checks": {
+    "waits past a conflicting accepted body interval": true,
+    "repaired return and resources are synchronized": true,
+    "only replacement return event remains": true,
+    "independent continuous body audit accepts delayed repair": true,
+    "no earlier feasible gap preserves original commitment": true,
+    "zero-slack durations produce zero repairs": true,
+    "zero-slack full identity events": true,
+    "zero-slack full identity assignments": true,
+    "zero-slack full identity final_state": true,
+    "zero-slack full identity physical_trajectories": true,
+    "zero-slack full identity reservations": true,
+    "zero-slack independent physical audits pass": true,
+    "zero-slack independent resource reconstructions pass": true
+  },
+  "scope": "Two explicitly synthetic calendar boundary fixtures and a four-flight no-slack airport intervention; not additional algorithm-effect replicates",
+  "algorithm_sha256": "35bd2f5f3e50655236d58302349dbbe240ed0649ee9d0dc652081c64783a8161",
+  "delayed_fixture_record": {
+    "assignment_id": "A",
+    "task_id": "T",
+    "observed_at": 10.0,
+    "original_suffix_start": 100.0,
+    "repaired_suffix_start": 51,
+    "original_return": 110.0,
+    "repaired_return": 61.0,
+    "reclaimed_seconds": 49.0,
+    "no_past_pose_change": true,
+    "unchanged_route_and_speed": true
+  },
+  "delayed_fixture_audit": {
+    "passed": true,
+    "collision_count": 0,
+    "issues": [],
+    "continuity_issues": [],
+    "mesh_coverage_issues": [],
+    "drivable_surface_issues": [],
+    "checked_trajectory_intervals": 5,
+    "static_narrow_tests": 0,
+    "dynamic_narrow_tests": 0,
+    "stationary_or_service_intervals": 4,
+    "scope": "Independent exported 2-D convex body trajectories, including parked/service/return; continuous translation and conservative circumscribed rotation envelopes. Static concave building intersections use independent GEOS/Shapely. No 3-D articulated or wheel-steering validation."
+  },
+  "no_slack_seed": 1700003,
+  "no_slack_audits": {
+    "fixed": {
+      "passed": true,
+      "collision_count": 0,
+      "issues": [],
+      "continuity_issues": [],
+      "mesh_coverage_issues": [],
+      "drivable_surface_issues": [],
+      "checked_trajectory_intervals": 1224,
+      "static_narrow_tests": 0,
+      "dynamic_narrow_tests": 264,
+      "stationary_or_service_intervals": 618,
+      "scope": "Independent exported 2-D convex body trajectories, including parked/service/return; continuous translation and conservative circumscribed rotation envelopes. Static concave building intersections use independent GEOS/Shapely. No 3-D articulated or wheel-steering validation."
+    },
+    "repair": {
+      "passed": true,
+      "collision_count": 0,
+      "issues": [],
+      "continuity_issues": [],
+      "mesh_coverage_issues": [],
+      "drivable_surface_issues": [],
+      "checked_trajectory_intervals": 1224,
+      "static_narrow_tests": 0,
+      "dynamic_narrow_tests": 264,
+      "stationary_or_service_intervals": 618,
+      "scope": "Independent exported 2-D convex body trajectories, including parked/service/return; continuous translation and conservative circumscribed rotation envelopes. Static concave building intersections use independent GEOS/Shapely. No 3-D articulated or wheel-steering validation."
+    }
+  }
+}

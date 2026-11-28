@@ -1,0 +1,335 @@
+{
+  "passed": true,
+  "protocol_sha256": "45eb0e96d99d13b0e1b2433729fef34643e401e223dddf0448e4878681241cf4",
+  "rows": [
+    {
+      "phase": "warmup",
+      "repetition": -1,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 42.25917570013553,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "warmup",
+      "repetition": -1,
+      "method": "BATCH_1",
+      "elapsed_seconds": 21.229388300096616,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "warmup",
+      "repetition": -1,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 11.666983500123024,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "warmup",
+      "repetition": -1,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 6.247556499904022,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "warmup",
+      "repetition": -1,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.356425500009209,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 0,
+      "method": "BATCH_1",
+      "elapsed_seconds": 21.924462700029835,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 0,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 11.950981799978763,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 0,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 6.493502700002864,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 0,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 48.84102940000594,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 0,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.459103100001812,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 1,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 6.417937099933624,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 1,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 12.496948400046676,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 1,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 46.18250470003113,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 1,
+      "method": "BATCH_1",
+      "elapsed_seconds": 22.415830800076947,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 1,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.3493087000679225,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 2,
+      "method": "BATCH_1",
+      "elapsed_seconds": 22.15710169984959,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 2,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 6.391477500088513,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 2,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 41.25794930011034,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 2,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 11.843160100048408,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 2,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.2949934999924153,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 3,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 5.931042700074613,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 3,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 11.255261400016025,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 3,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.143404700094834,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 3,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 43.187710999976844,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 3,
+      "method": "BATCH_1",
+      "elapsed_seconds": 22.742237699916586,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 4,
+      "method": "BATCH_1",
+      "elapsed_seconds": 20.997850300045684,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 4,
+      "method": "BATCH_THREADS_8",
+      "elapsed_seconds": 3.050077399937436,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 4,
+      "method": "M10_SCALAR",
+      "elapsed_seconds": 39.448318500071764,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 4,
+      "method": "BATCH_THREADS_2",
+      "elapsed_seconds": 10.818513700040057,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    },
+    {
+      "phase": "timed",
+      "repetition": 4,
+      "method": "BATCH_THREADS_4",
+      "elapsed_seconds": 5.890648300061002,
+      "complete_layer_hash": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+      "semantic_equal": true,
+      "n_layers": 312
+    }
+  ],
+  "summaries": {
+    "M10_SCALAR": {
+      "median_seconds": 43.187710999976844,
+      "minimum_seconds": 39.448318500071764,
+      "maximum_seconds": 48.84102940000594,
+      "layers_per_second": 7.224277294996424,
+      "median_paired_speedup_vs_scalar": 1.0,
+      "median_paired_speedup_vs_batch_1": 0.5265904854260227
+    },
+    "BATCH_1": {
+      "median_seconds": 22.15710169984959,
+      "minimum_seconds": 20.997850300045684,
+      "maximum_seconds": 22.742237699916586,
+      "layers_per_second": 14.081264067227618,
+      "median_paired_speedup_vs_scalar": 1.8990088649075745,
+      "median_paired_speedup_vs_batch_1": 1.0
+    },
+    "BATCH_THREADS_2": {
+      "median_seconds": 11.843160100048408,
+      "minimum_seconds": 10.818513700040057,
+      "maximum_seconds": 12.496948400046676,
+      "layers_per_second": 26.34432004332397,
+      "median_paired_speedup_vs_scalar": 3.6955025516356166,
+      "median_paired_speedup_vs_batch_1": 1.8708774949144718
+    },
+    "BATCH_THREADS_4": {
+      "median_seconds": 6.391477500088513,
+      "minimum_seconds": 5.890648300061002,
+      "maximum_seconds": 6.493502700002864,
+      "layers_per_second": 48.8150040418165,
+      "median_paired_speedup_vs_scalar": 7.19584875652782,
+      "median_paired_speedup_vs_batch_1": 3.4926847133339427
+    },
+    "BATCH_THREADS_8": {
+      "median_seconds": 3.2949934999924153,
+      "minimum_seconds": 3.050077399937436,
+      "maximum_seconds": 3.459103100001812,
+      "layers_per_second": 94.68910940210297,
+      "median_paired_speedup_vs_scalar": 13.73915073635727,
+      "median_paired_speedup_vs_batch_1": 6.724475086187756
+    }
+  },
+  "canonical_output_sha256": "c6c480b179403ed1ce44b9962049be931cf3b330c16df22cf9c22a0e844b11fc",
+  "n_triangle_inputs": 1259032,
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "logical_cpus": 24,
+    "numpy": "2.4.6",
+    "shapely": "2.1.2",
+    "geos": "3.13.1",
+    "trimesh": "5.1.1"
+  },
+  "limits": [
+    "Measures source-height geometric preprocessing only, not event-engine wall-clock speedup",
+    "Source meshes preloaded equally; persistent layer caches bypassed equally",
+    "39 source models are research geometry; only four types have existing full-cycle operational verification",
+    "Five execution orders on one host do not establish hardware-general scaling"
+  ]
+}

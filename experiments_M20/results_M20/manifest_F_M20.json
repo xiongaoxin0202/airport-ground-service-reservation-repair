@@ -1,0 +1,9 @@
+{
+  "rows": 240,
+  "pairs": 40,
+  "repeats": 3,
+  "workers": 1,
+  "warmup": "one untimed execution per method before timed pairs",
+  "ordering": "alternating FIFO/repair order by pair index",
+  "host": "single local process; no concurrent M20 simulation campaign"
+}

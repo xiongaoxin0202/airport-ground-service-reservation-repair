@@ -1,0 +1,18 @@
+{
+  "capacity_mode": "capacity_lab",
+  "n_stands": 4,
+  "n_flights": 4,
+  "initial_parked": 2,
+  "horizon_seconds": 18000,
+  "aircraft_types": [
+    "A319",
+    "A320",
+    "A321",
+    "E195"
+  ],
+  "seed": 2026103002,
+  "arrival_mode": "taxi_in",
+  "service_duration_scale": 1.0,
+  "vehicle_outage_probability": 0.0,
+  "crew_per_category": 1
+}
