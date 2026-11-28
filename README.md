@@ -45,17 +45,17 @@ python experiments_M21/make_tables_m21.py
 python experiments_M21/assemble_manuscript_m21.py
 ```
 
-`scripts/reanalyze_retained.py` recomputes the resource-hold arm means and matched scaling summaries from `Reproducibility_Archive_M21.zip`:
+`scripts/reanalyze_retained.py` recomputes the resource-hold arm means and matched scaling summaries from this repository:
 
 ```bash
-python scripts/reanalyze_retained.py Reproducibility_Archive_M21.zip
+python scripts/reanalyze_retained.py .
 ```
 
 ## Data statement
 
 All flight, task, vehicle, crew and outage records in this repository are synthetic. No confidential airport operating records were used. The supplied Tianjin network SVG and flight workbook were inspected but lack an operational source system, extraction audit and airport authorization; they are not treated as real-airport calibration data.
 
-The repository includes per-run rows for the retained and sensitivity studies and all 320 repair-enabled scaling raw exports. The 557 MB legacy raw archive is not included because of size; its structure and audit scope are documented in `docs/REPRODUCIBILITY.md`.
+The repository includes per-run rows for the retained and sensitivity studies. The 320 repair-enabled scaling raw exports are provided as the GitHub Release asset `M21_Corrected_Raw_M21.zip`. The 557 MB legacy raw archive is not included because of size; its structure and audit scope are documented in `docs/REPRODUCIBILITY.md`.
 
 ## Model assets and third-party materials
 
