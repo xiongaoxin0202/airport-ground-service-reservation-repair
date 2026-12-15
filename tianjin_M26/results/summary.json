@@ -1,0 +1,622 @@
+{
+  "scope": "Author-provided movement demand in two 2025 windows, replayed through a documented stand and service reconstruction on public mapped stand and road resources. Calendar verification with modeled operations.",
+  "observed_movements": 2539,
+  "modeled_turns": 1551,
+  "dates": {
+    "2025-08-07": {
+      "inbound": 194,
+      "outbound": 210,
+      "total": 404
+    },
+    "2025-08-08": {
+      "inbound": 218,
+      "outbound": 210,
+      "total": 428
+    },
+    "2025-08-09": {
+      "inbound": 211,
+      "outbound": 217,
+      "total": 428
+    },
+    "2025-10-06": {
+      "inbound": 214,
+      "outbound": 214,
+      "total": 428
+    },
+    "2025-10-07": {
+      "inbound": 214,
+      "outbound": 209,
+      "total": 423
+    },
+    "2025-10-08": {
+      "inbound": 213,
+      "outbound": 215,
+      "total": 428
+    }
+  },
+  "by_block": {
+    "2025-08-07": {
+      "movements": 1260,
+      "inbound": 623,
+      "outbound": 637,
+      "modeled_turns": 767,
+      "model_stands": 57,
+      "used_stands": 55,
+      "gse": 187,
+      "crews": 187,
+      "weather_slowed_turns": 0,
+      "weather_unobserved_turns": 0,
+      "arms": {
+        "FIFO": {
+          "completed": {
+            "mean": 685.6666666666666,
+            "min": 685,
+            "max": 687
+          },
+          "incomplete_at_horizon": {
+            "mean": 81.33333333333333,
+            "min": 80,
+            "max": 82
+          },
+          "completion_rate": {
+            "mean": 0.8939591481964363,
+            "min": 0.8930899608865711,
+            "max": 0.8956975228161669
+          },
+          "JH_min": {
+            "mean": 181.38385484571924,
+            "min": 176.7343980877879,
+            "max": 185.71371142981315
+          },
+          "completed_mean_delay_min": {
+            "mean": 141.81444934367957,
+            "min": 138.6866327025716,
+            "max": 146.65671532846716
+          },
+          "completed_tasks": {
+            "mean": 7718.333333333333,
+            "min": 7711,
+            "max": 7728
+          },
+          "trips": {
+            "mean": 7732.666666666667,
+            "min": 7724,
+            "max": 7742
+          },
+          "events": {
+            "mean": 25321.666666666668,
+            "min": 25295,
+            "max": 25353
+          },
+          "peak_stand_waiting": {
+            "mean": 60.0,
+            "min": 59,
+            "max": 61
+          },
+          "interval_count": {
+            "mean": 315230.3333333333,
+            "min": 314499,
+            "max": 316122
+          },
+          "repair_attempts": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "repairs_accepted": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "repair_fallbacks": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reclaimed_vehicle_s": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "simulation_s": {
+            "mean": 12.742922200200459,
+            "min": 12.241663200315088,
+            "max": 13.44525479990989
+          }
+        },
+        "REPAIR_FIFO": {
+          "completed": {
+            "mean": 702.6666666666666,
+            "min": 701,
+            "max": 704
+          },
+          "incomplete_at_horizon": {
+            "mean": 64.33333333333333,
+            "min": 63,
+            "max": 66
+          },
+          "completion_rate": {
+            "mean": 0.9161234245980009,
+            "min": 0.9139504563233377,
+            "max": 0.9178617992177314
+          },
+          "JH_min": {
+            "mean": 144.5029190207156,
+            "min": 138.02136027813992,
+            "max": 151.44428509343763
+          },
+          "completed_mean_delay_min": {
+            "mean": 114.57152257780308,
+            "min": 110.36597913703177,
+            "max": 121.42424242424244
+          },
+          "completed_tasks": {
+            "mean": 7848.333333333333,
+            "min": 7835,
+            "max": 7857
+          },
+          "trips": {
+            "mean": 7855.0,
+            "min": 7840,
+            "max": 7867
+          },
+          "events": {
+            "mean": 33069.666666666664,
+            "min": 33005,
+            "max": 33111
+          },
+          "peak_stand_waiting": {
+            "mean": 50.0,
+            "min": 48,
+            "max": 52
+          },
+          "interval_count": {
+            "mean": 324167.3333333333,
+            "min": 322844,
+            "max": 325254
+          },
+          "repair_attempts": {
+            "mean": 7848.333333333333,
+            "min": 7835,
+            "max": 7857
+          },
+          "repairs_accepted": {
+            "mean": 7334.0,
+            "min": 7308,
+            "max": 7351
+          },
+          "repair_fallbacks": {
+            "mean": 514.3333333333334,
+            "min": 502,
+            "max": 527
+          },
+          "reclaimed_vehicle_s": {
+            "mean": 1682186.0,
+            "min": 1671804.0,
+            "max": 1692985.0
+          },
+          "simulation_s": {
+            "mean": 11.275778466525177,
+            "min": 10.745734199881554,
+            "max": 12.158382199704647
+          }
+        }
+      },
+      "paired_differences": {
+        "completed": {
+          "mean": 17.0,
+          "min": 16,
+          "max": 18
+        },
+        "incomplete_at_horizon": {
+          "mean": -17.0,
+          "min": -18,
+          "max": -16
+        },
+        "JH_min": {
+          "mean": -36.88093582500361,
+          "min": -43.68209474141676,
+          "max": -25.290112994350267
+        },
+        "completed_mean_delay_min": {
+          "mean": -27.24292676587649,
+          "min": -34.7323691563321,
+          "max": -17.26239027832915
+        },
+        "completed_tasks": {
+          "mean": 130.0,
+          "min": 107,
+          "max": 146
+        },
+        "trips": {
+          "mean": 122.33333333333333,
+          "min": 98,
+          "max": 143
+        }
+      }
+    },
+    "2025-10-06": {
+      "movements": 1279,
+      "inbound": 641,
+      "outbound": 638,
+      "modeled_turns": 784,
+      "model_stands": 57,
+      "used_stands": 56,
+      "gse": 187,
+      "crews": 187,
+      "weather_slowed_turns": 0,
+      "weather_unobserved_turns": 0,
+      "arms": {
+        "FIFO": {
+          "completed": {
+            "mean": 704.3333333333334,
+            "min": 703,
+            "max": 707
+          },
+          "incomplete_at_horizon": {
+            "mean": 79.66666666666667,
+            "min": 77,
+            "max": 81
+          },
+          "completion_rate": {
+            "mean": 0.8983843537414966,
+            "min": 0.8966836734693877,
+            "max": 0.9017857142857143
+          },
+          "JH_min": {
+            "mean": 197.7830286281179,
+            "min": 193.81994047619048,
+            "max": 201.53705357142854
+          },
+          "completed_mean_delay_min": {
+            "mean": 155.41161306843955,
+            "min": 153.56199620673303,
+            "max": 157.33333333333331
+          },
+          "completed_tasks": {
+            "mean": 7857.666666666667,
+            "min": 7852,
+            "max": 7865
+          },
+          "trips": {
+            "mean": 7869.333333333333,
+            "min": 7866,
+            "max": 7875
+          },
+          "events": {
+            "mean": 25785.0,
+            "min": 25766,
+            "max": 25812
+          },
+          "peak_stand_waiting": {
+            "mean": 64.33333333333333,
+            "min": 64,
+            "max": 65
+          },
+          "interval_count": {
+            "mean": 319071.3333333333,
+            "min": 318784,
+            "max": 319467
+          },
+          "repair_attempts": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "repairs_accepted": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "repair_fallbacks": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "reclaimed_vehicle_s": {
+            "mean": 0.0,
+            "min": 0,
+            "max": 0
+          },
+          "simulation_s": {
+            "mean": 11.747196433134377,
+            "min": 11.02300569973886,
+            "max": 12.776640799827874
+          }
+        },
+        "REPAIR_FIFO": {
+          "completed": {
+            "mean": 722.6666666666666,
+            "min": 722,
+            "max": 723
+          },
+          "incomplete_at_horizon": {
+            "mean": 61.333333333333336,
+            "min": 61,
+            "max": 62
+          },
+          "completion_rate": {
+            "mean": 0.9217687074829932,
+            "min": 0.9209183673469388,
+            "max": 0.9221938775510204
+          },
+          "JH_min": {
+            "mean": 153.44523100907028,
+            "min": 150.49759778911564,
+            "max": 156.4265093537415
+          },
+          "completed_mean_delay_min": {
+            "mean": 127.7533442037916,
+            "min": 125.47710926694329,
+            "max": 129.92024469067405
+          },
+          "completed_tasks": {
+            "mean": 8017.666666666667,
+            "min": 8010,
+            "max": 8027
+          },
+          "trips": {
+            "mean": 8029.333333333333,
+            "min": 8015,
+            "max": 8043
+          },
+          "events": {
+            "mean": 33772.333333333336,
+            "min": 33733,
+            "max": 33808
+          },
+          "peak_stand_waiting": {
+            "mean": 50.666666666666664,
+            "min": 50,
+            "max": 52
+          },
+          "interval_count": {
+            "mean": 331567.6666666667,
+            "min": 330480,
+            "max": 332750
+          },
+          "repair_attempts": {
+            "mean": 8017.666666666667,
+            "min": 8010,
+            "max": 8027
+          },
+          "repairs_accepted": {
+            "mean": 7470.333333333333,
+            "min": 7464,
+            "max": 7474
+          },
+          "repair_fallbacks": {
+            "mean": 547.3333333333334,
+            "min": 542,
+            "max": 554
+          },
+          "reclaimed_vehicle_s": {
+            "mean": 1713319.0,
+            "min": 1708881.0,
+            "max": 1719226.0
+          },
+          "simulation_s": {
+            "mean": 11.474375666895261,
+            "min": 10.91348690027371,
+            "max": 11.819010200444609
+          }
+        }
+      },
+      "paired_differences": {
+        "completed": {
+          "mean": 18.333333333333332,
+          "min": 15,
+          "max": 20
+        },
+        "incomplete_at_horizon": {
+          "mean": -18.333333333333332,
+          "min": -20,
+          "max": -15
+        },
+        "JH_min": {
+          "mean": -44.33779761904762,
+          "min": -51.0394557823129,
+          "max": -37.39343112244899
+        },
+        "completed_mean_delay_min": {
+          "mean": -27.658268864647923,
+          "min": -31.856224066390027,
+          "max": -25.419264974578198
+        },
+        "completed_tasks": {
+          "mean": 160.0,
+          "min": 145,
+          "max": 175
+        },
+        "trips": {
+          "mean": 160.0,
+          "min": 140,
+          "max": 177
+        }
+      }
+    }
+  },
+  "pooled_means": {
+    "FIFO": {
+      "completed": 1390.0,
+      "incomplete_at_horizon": 161.0,
+      "completion_rate": 0.8961960025789814,
+      "completed_per_h": 9.652777777777779,
+      "JH_min": 189.67331470735724,
+      "repair_attempts": 0.0,
+      "repairs_accepted": 0.0,
+      "reclaimed_vehicle_s": 0.0
+    },
+    "REPAIR_FIFO": {
+      "completed": 1425.3333333333333,
+      "incomplete_at_horizon": 125.66666666666674,
+      "completion_rate": 0.918977004083387,
+      "completed_per_h": 9.898148148148147,
+      "JH_min": 149.02308188265636,
+      "repair_attempts": 15866.0,
+      "repairs_accepted": 14804.333333333332,
+      "reclaimed_vehicle_s": 3395505.0
+    }
+  },
+  "seed_pairs": [
+    {
+      "block_id": "2025-08-07",
+      "replicate": 0,
+      "seed": 2026120701,
+      "movements": 1260,
+      "modeled_turns": 767,
+      "fifo_completed": 685,
+      "repair_completed": 703,
+      "difference_completed": 18,
+      "fifo_incomplete_at_horizon": 82,
+      "repair_incomplete_at_horizon": 64,
+      "difference_incomplete_at_horizon": -18,
+      "fifo_JH_min": 181.70345501955669,
+      "repair_JH_min": 138.02136027813992,
+      "difference_JH_min": -43.68209474141676,
+      "fifo_completed_mean_delay_min": 140.1,
+      "repair_completed_mean_delay_min": 110.36597913703177,
+      "difference_completed_mean_delay_min": -29.734020862968222,
+      "fifo_completed_tasks": 7711,
+      "repair_completed_tasks": 7857,
+      "difference_completed_tasks": 146,
+      "fifo_trips": 7724,
+      "repair_trips": 7867,
+      "difference_trips": 143
+    },
+    {
+      "block_id": "2025-08-07",
+      "replicate": 1,
+      "seed": 2026120711,
+      "movements": 1260,
+      "modeled_turns": 767,
+      "fifo_completed": 685,
+      "repair_completed": 701,
+      "difference_completed": 16,
+      "fifo_incomplete_at_horizon": 82,
+      "repair_incomplete_at_horizon": 66,
+      "difference_incomplete_at_horizon": -16,
+      "fifo_JH_min": 185.71371142981315,
+      "repair_JH_min": 144.04311169056933,
+      "difference_JH_min": -41.67059973924381,
+      "fifo_completed_mean_delay_min": 146.65671532846716,
+      "repair_completed_mean_delay_min": 111.92434617213506,
+      "difference_completed_mean_delay_min": -34.7323691563321,
+      "fifo_completed_tasks": 7716,
+      "repair_completed_tasks": 7853,
+      "difference_completed_tasks": 137,
+      "fifo_trips": 7732,
+      "repair_trips": 7858,
+      "difference_trips": 126
+    },
+    {
+      "block_id": "2025-08-07",
+      "replicate": 2,
+      "seed": 2026120721,
+      "movements": 1260,
+      "modeled_turns": 767,
+      "fifo_completed": 687,
+      "repair_completed": 704,
+      "difference_completed": 17,
+      "fifo_incomplete_at_horizon": 80,
+      "repair_incomplete_at_horizon": 63,
+      "difference_incomplete_at_horizon": -17,
+      "fifo_JH_min": 176.7343980877879,
+      "repair_JH_min": 151.44428509343763,
+      "difference_JH_min": -25.290112994350267,
+      "fifo_completed_mean_delay_min": 138.6866327025716,
+      "repair_completed_mean_delay_min": 121.42424242424244,
+      "difference_completed_mean_delay_min": -17.26239027832915,
+      "fifo_completed_tasks": 7728,
+      "repair_completed_tasks": 7835,
+      "difference_completed_tasks": 107,
+      "fifo_trips": 7742,
+      "repair_trips": 7840,
+      "difference_trips": 98
+    },
+    {
+      "block_id": "2025-10-06",
+      "replicate": 0,
+      "seed": 2026120702,
+      "movements": 1279,
+      "modeled_turns": 784,
+      "fifo_completed": 703,
+      "repair_completed": 723,
+      "difference_completed": 20,
+      "fifo_incomplete_at_horizon": 81,
+      "repair_incomplete_at_horizon": 61,
+      "difference_incomplete_at_horizon": -20,
+      "fifo_JH_min": 197.9920918367347,
+      "repair_JH_min": 153.4115858843537,
+      "difference_JH_min": -44.580505952380975,
+      "fifo_completed_mean_delay_min": 153.56199620673303,
+      "repair_completed_mean_delay_min": 127.86267865375748,
+      "difference_completed_mean_delay_min": -25.699317552975543,
+      "fifo_completed_tasks": 7856,
+      "repair_completed_tasks": 8016,
+      "difference_completed_tasks": 160,
+      "fifo_trips": 7867,
+      "repair_trips": 8030,
+      "difference_trips": 163
+    },
+    {
+      "block_id": "2025-10-06",
+      "replicate": 1,
+      "seed": 2026120712,
+      "movements": 1279,
+      "modeled_turns": 784,
+      "fifo_completed": 707,
+      "repair_completed": 722,
+      "difference_completed": 15,
+      "fifo_incomplete_at_horizon": 77,
+      "repair_incomplete_at_horizon": 62,
+      "difference_incomplete_at_horizon": -15,
+      "fifo_JH_min": 193.81994047619048,
+      "repair_JH_min": 156.4265093537415,
+      "difference_JH_min": -37.39343112244899,
+      "fifo_completed_mean_delay_min": 155.33950966525225,
+      "repair_completed_mean_delay_min": 129.92024469067405,
+      "difference_completed_mean_delay_min": -25.419264974578198,
+      "fifo_completed_tasks": 7865,
+      "repair_completed_tasks": 8010,
+      "difference_completed_tasks": 145,
+      "fifo_trips": 7875,
+      "repair_trips": 8015,
+      "difference_trips": 140
+    },
+    {
+      "block_id": "2025-10-06",
+      "replicate": 2,
+      "seed": 2026120722,
+      "movements": 1279,
+      "modeled_turns": 784,
+      "fifo_completed": 703,
+      "repair_completed": 723,
+      "difference_completed": 20,
+      "fifo_incomplete_at_horizon": 81,
+      "repair_incomplete_at_horizon": 61,
+      "difference_incomplete_at_horizon": -20,
+      "fifo_JH_min": 201.53705357142854,
+      "repair_JH_min": 150.49759778911564,
+      "difference_JH_min": -51.0394557823129,
+      "fifo_completed_mean_delay_min": 157.33333333333331,
+      "repair_completed_mean_delay_min": 125.47710926694329,
+      "difference_completed_mean_delay_min": -31.856224066390027,
+      "fifo_completed_tasks": 7852,
+      "repair_completed_tasks": 8027,
+      "difference_completed_tasks": 175,
+      "fifo_trips": 7866,
+      "repair_trips": 8043,
+      "difference_trips": 177
+    }
+  ],
+  "verification": {
+    "all_runs_passed": true,
+    "runs": 12,
+    "matched_pairs": 6,
+    "repeats_per_block": 3,
+    "raw_hash_verified": true,
+    "daily_balance_verified": true,
+    "contrast_scope": "Policy pairs share the same workload and placement. Seeds share the same two field-demand windows."
+  }
+}

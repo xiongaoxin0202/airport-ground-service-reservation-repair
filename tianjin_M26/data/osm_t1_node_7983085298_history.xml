@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1254374 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="7983085298" visible="true" version="1" changeset="92071879" timestamp="2020-10-06T22:21:40Z" user="user_2008655" uid="2008655" lat="39.1301683" lon="117.3516216"/>
+ <node id="7983085298" visible="true" version="2" changeset="92172275" timestamp="2020-10-08T11:30:49Z" user="AlQuoz" uid="10652799" lat="39.1301829" lon="117.3516296"/>
+ <node id="7983085298" visible="true" version="3" changeset="176302913" timestamp="2025-12-23T11:18:02Z" user="Orlppor" uid="14227751" lat="39.1301850" lon="117.3515907"/>
+</osm>

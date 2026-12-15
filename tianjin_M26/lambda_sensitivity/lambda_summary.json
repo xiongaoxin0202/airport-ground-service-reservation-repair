@@ -1,0 +1,58 @@
+{
+  "1.5": {
+    "2025-08-07": {
+      "delta_completed_mean": 11.666666666666666,
+      "delta_completed_min": 10,
+      "delta_completed_max": 15,
+      "fifo_completed_mean": 690.3333333333334,
+      "repair_completed_mean": 702.0,
+      "delta_JH_mean": -25.799224974648723,
+      "delta_JH_min": -28.568535419382897,
+      "delta_JH_max": -24.055280312907456,
+      "fifo_JH_mean": 173.7268796175576,
+      "repair_JH_mean": 147.9276546429089,
+      "runs": 6
+    },
+    "2025-10-06": {
+      "delta_completed_mean": 9.666666666666666,
+      "delta_completed_min": 9,
+      "delta_completed_max": 10,
+      "fifo_completed_mean": 710.6666666666666,
+      "repair_completed_mean": 720.3333333333334,
+      "delta_JH_mean": -25.980725623582753,
+      "delta_JH_min": -29.685735544217692,
+      "delta_JH_max": -20.398681972789092,
+      "fifo_JH_mean": 187.09467120181407,
+      "repair_JH_mean": 161.1139455782313,
+      "runs": 6
+    }
+  },
+  "1.9": {
+    "2025-08-07": {
+      "delta_completed_mean": 23.666666666666668,
+      "delta_completed_min": 21,
+      "delta_completed_max": 26,
+      "fifo_completed_mean": 682.0,
+      "repair_completed_mean": 705.6666666666666,
+      "delta_JH_mean": -57.01301607996523,
+      "delta_JH_min": -64.9316384180791,
+      "delta_JH_max": -49.760365058670146,
+      "fifo_JH_mean": 192.47170795306388,
+      "repair_JH_mean": 135.45869187309867,
+      "runs": 6
+    },
+    "2025-10-06": {
+      "delta_completed_mean": 20.666666666666668,
+      "delta_completed_min": 19,
+      "delta_completed_max": 22,
+      "fifo_completed_mean": 703.3333333333334,
+      "repair_completed_mean": 724.0,
+      "delta_JH_mean": -57.043154761904766,
+      "delta_JH_min": -58.64285714285717,
+      "delta_JH_max": -55.84861819727891,
+      "fifo_JH_mean": 204.01549744897957,
+      "repair_JH_mean": 146.9723426870748,
+      "runs": 6
+    }
+  }
+}

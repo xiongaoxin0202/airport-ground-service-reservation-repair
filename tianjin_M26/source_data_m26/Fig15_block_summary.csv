@@ -1,0 +1,5 @@
+﻿block_id,arm,completed_mean,backlog_turn_hours_mean,backlog_turn_hours_min,backlog_turn_hours_max,peak_backlog_mean,peak_backlog_min,peak_backlog_max
+2025-08-07,FIFO,685.6667,3591.94,3532.54,3647.31,89.33,88,90
+2025-08-07,REPAIR_FIFO,702.6667,3099.22,3016.61,3188.1,78.0,76,81
+2025-10-06,FIFO,704.3333,3803.29,3751.47,3852.37,91.33,91,92
+2025-10-06,REPAIR_FIFO,722.6667,3201.95,3162.73,3241.72,74.67,74,75

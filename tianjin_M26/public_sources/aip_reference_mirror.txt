@@ -1,0 +1,409 @@
+ZBTJ 航图 | Tianjin Binhai International Airport | EAIP航图下载 - 航图服务
+航图服务
+航图
+⭐ 我的航图
+机场
+空域地图
+关于我们
+🛒
+购物车
+0
+🌐 中文
+English
+中文
+日本語
+← 返回列表
+✈️
+ZBTJ 航图 - Tianjin Binhai International Airport
+ZBTJ
+🇨🇳 CN
+大型机场
+⛰️ 10 ft
+📥 收录本机场航图
+1
+中国航图 AIRAC 202613
+含 SID / STAR / 进近图 / 机场平面图完整 PDF · 1.4 GB
+¥20.00 CNY
+🛒 加入购物车
+查看详情
+查看全部 14 个数据包 ↓
+🔄 AIRAC 2603 改版
+3 航图
+本机场航图在最新周期（2603）中进行了改版
+改版概要:
+航图改版 (ADC, APDC 共3张)
+改版航图列表（共 3 张）
+ADC
+ADC
+ADC
+ADC
+APDC
+APDC
+查看最新航图包 (AIRAC 2603) ↓
+■
+AIXM 5.1.1 官方数据 (Cycle 2607)
+注：AIXM 5.1.1 为民航局发布的官方数字空域及机场数据集（AIP Data Set）。其发布周期（AIRAC Cycle 2607）独立于航图 PDF 包。
+机场代码 (ICAO/IATA)
+ZBTJ / TSN
+官方名称
+BINHAI
+标高
+1.8 m
+磁偏角
+-7°
+坐标 (ARP)
+39.1233, 117.3450
+Tianjin Binhai International Airport（ZBTJ）是位于中国天津（Tianjin）的大型国际机场。机场拥有2条跑道，最长跑道11,811英尺（3,600米）。下载包含机场图、SID/STAR及仪表进近程序的IFR航图，用于飞行模拟。
+可用数据包
+包含此机场航图的数据包：
+中国航图 AIRAC 202613
+版本:
+1
+1.4 GB
+¥20.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202612
+版本:
+1
+1.4 GB
+¥20.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202611
+版本:
+1
+1.38 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202610
+版本:
+1
+1.17 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202609
+版本:
+1
+1.17 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202608
+版本:
+1
+1.16 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202607
+版本:
+1
+1.16 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202606
+版本:
+1
+1.15 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202605
+版本:
+1
+1.11 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 202604
+版本:
+1
+1.11 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 20260318
+版本:
+1
+1.06 GB
+¥10.00 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 20260219
+版本:
+1
+1.55 GB
+¥12.50 CNY
+🛒 加入购物车
+查看详情
+中国航图 AIRAC 20260122
+版本:
+1
+1.52 GB
+¥12.50 CNY
+🛒 加入购物车
+查看详情
+中国航图 2025 Nr.11
+版本:
+1
+1.21 GB
+¥12.50 CNY
+🛒 加入购物车
+查看详情
+ℹ️ 机场信息
+📊 难度评级
+综合
+★★★☆☆
+进近
+★★☆☆☆
+滑行
+★★★☆☆
+景观
+★★★☆☆
+🛬 跑道
+编号
+长度
+宽度
+表面
+灯光
+16L/34R
+10,499 ft
+(3,200 m)
+148 ft
+(45 m)
+CON
+💡 有
+16R/34L
+11,811 ft
+(3,600 m)
+197 ft
+(60 m)
+CON
+💡 有
+📻 ATC 频率
+APP
+118.2 MHz
+TIANJIN APP
+ATIS
+126.4 MHz
+ATIS
+GND
+121.75 MHz
+RAMP CON
+TWR
+118.2 MHz
+TIANJIN TWR
+TWR
+118.425 MHz
+TIANJIN TWR
+TWR
+118.875 MHz
+TIANJIN TWR
+TWR
+130 MHz
+TIANJIN TWR
+📡 导航设施
+类型
+标识
+名称
+频率 / 频道
+NDB
+CG
+Tianjin
+339 kHz
+NDB
+J
+Tianjin
+517 kHz
+NDB
+JS
+Tianjin
+452 kHz
+VOR-DME
+TAJ
+Tianjin
+112.1 MHz
+/ 058X
+✈️ 推荐飞行路线 (SimBrief)
+ZBAA
+🇨🇳
+📏 67 NM
+⏱️ 0h 30m
+Beijing Capital International Airport
+📝 SimBrief 飞行计划
+查看详情
+ZBSJ
+🇨🇳
+📏 134 NM
+⏱️ 0h 39m
+Shijiazhuang Zhengding International Airport
+📝 SimBrief 飞行计划
+查看详情
+ZSJN
+🇨🇳
+📏 136 NM
+⏱️ 0h 39m
+Jinan Yaoqiang International Airport
+📝 SimBrief 飞行计划
+查看详情
+ZBDT
+🇨🇳
+📏 187 NM
+⏱️ 0h 47m
+Datong Yungang International Airport
+📝 SimBrief 飞行计划
+查看详情
+ZSYT
+🇨🇳
+📏 192 NM
+⏱️ 0h 47m
+Yantai Penglai International Airport
+📝 SimBrief 飞行计划
+查看详情
+ZYTL
+🇨🇳
+📏 196 NM
+⏱️ 0h 48m
+Dalian Zhoushuizi International Airport
+📝 SimBrief 飞行计划
+查看详情
+🌍 附近主要机场
+🇨🇳
+ZBAD
+Beijing Daxing International Airport
+49 NM
+🇨🇳
+ZBAA
+Beijing Capital International Airport
+67 NM
+🇨🇳
+ZBSJ
+Shijiazhuang Zhengding International Airport
+134 NM
+🇨🇳
+ZSJN
+Jinan Yaoqiang International Airport
+136 NM
+🇨🇳
+ZBDT
+Datong Yungang International Airport
+187 NM
+🇨🇳
+ZSYT
+Yantai Penglai International Airport
+192 NM
+🇨🇳
+ZYTL
+Dalian Zhoushuizi International Airport
+196 NM
+🇨🇳
+ZSQD
+Qingdao Jiaodong International Airport
+211 NM
+本服务仅供飞行模拟和教育用途。严禁用于实际飞行或导航。
+机场数据来源于 OurAirports (ourairports.com)，以公共领域许可发布。
+© 2026 航图服务
+·
+关于我们
+·
+Flight Sim Notebook
+·
+仅供飞行模拟使用，严禁用于实际导航。
+🛒
+0
+🛒 购物车
+×
+同时购买2件享8折（20% OFF），3件及以上享65折（35% OFF）！
+购物车还是空的
+小计
+-
+组合购买优惠
+-
+应付总额
+-
+💳 信用卡 / 借记卡支付 (Stripe)
+💚 微信 / 支付宝 扫码支付
+清空购物车
+※因数字商品特殊性质，享受组合折扣后不支持单件拆分退款，敬请谅解。
+×
+线下支付
+请扫描二维码付款，然后填写下方表格。
+应付金额：
+-
+WeChat Pay
+Alipay
+商品
+支付方式
+WeChat Pay
+Alipay
+请填入提交给管理员的相关信息，比如微信昵称，交易单号后4位等，以便于我们把下载地址联系给您
+电子邮箱
+我已付款
+※因数字商品特殊性质，享受组合折扣后不支持单件拆分退款，敬请谅解。
+
+航图服务 https://yinlei.org/eaip-download-service/public/zh/
+航图 https://yinlei.org/eaip-download-service/public/index.php?lang=zh
+⭐ 我的航图 https://yinlei.org/eaip-download-service/public/my-charts.php?lang=zh
+机场 https://yinlei.org/eaip-download-service/public/airports/?lang=zh
+空域地图 https://yinlei.org/eaip-download-service/public/china-airspace.php?lang=zh
+关于我们 https://yinlei.org/eaip-download-service/public/about/index.php?lang=zh
+English https://yinlei.org/eaip-download-service/public/airports/ZBTJ?lang=en
+中文 https://yinlei.org/eaip-download-service/public/airports/ZBTJ?lang=zh
+日本語 https://yinlei.org/eaip-download-service/public/airports/ZBTJ?lang=ja
+← 返回列表 https://yinlei.org/eaip-download-service/public/airports/?lang=zh
+中国航图 AIRAC 202613 https://yinlei.org/eaip-download-service/public/products/eaip-china-202613?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202613?lang=zh
+中国航图 AIRAC 202613 https://yinlei.org/eaip-download-service/public/products/eaip-china-202613?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202613?lang=zh
+中国航图 AIRAC 202612 https://yinlei.org/eaip-download-service/public/products/eaip-china-202612?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202612?lang=zh
+中国航图 AIRAC 202611 https://yinlei.org/eaip-download-service/public/products/eaip-china-202611?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202611?lang=zh
+中国航图 AIRAC 202610 https://yinlei.org/eaip-download-service/public/products/eaip-china-202610?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202610?lang=zh
+中国航图 AIRAC 202609 https://yinlei.org/eaip-download-service/public/products/eaip-china-202609?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202609?lang=zh
+中国航图 AIRAC 202608 https://yinlei.org/eaip-download-service/public/products/eaip-china-202608?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202608?lang=zh
+中国航图 AIRAC 202607 https://yinlei.org/eaip-download-service/public/products/eaip-china-202607?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202607?lang=zh
+中国航图 AIRAC 202606 https://yinlei.org/eaip-download-service/public/products/eaip-china-202606?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202606?lang=zh
+中国航图 AIRAC 202605 https://yinlei.org/eaip-download-service/public/products/eaip-china-202605?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202605?lang=zh
+中国航图 AIRAC 202604 https://yinlei.org/eaip-download-service/public/products/eaip-china-202604?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202604?lang=zh
+中国航图 AIRAC 20260318 https://yinlei.org/eaip-download-service/public/products/eaip-china-202603?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202603?lang=zh
+中国航图 AIRAC 20260219 https://yinlei.org/eaip-download-service/public/products/eaip-china-202602?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202602?lang=zh
+中国航图 AIRAC 20260122 https://yinlei.org/eaip-download-service/public/products/eaip-china-202601?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202601?lang=zh
+中国航图 2025 Nr.11 https://yinlei.org/eaip-download-service/public/products/eaip-china-202511?lang=zh
+查看详情 https://yinlei.org/eaip-download-service/public/products/eaip-china-202511?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=205&type=A320&orig=ZBTJ&dest=ZBAA
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZBAA?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=294&type=A320&orig=ZBTJ&dest=ZBSJ
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZBSJ?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=701&type=A320&orig=ZBTJ&dest=ZSJN
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZSJN?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=203&type=A320&orig=ZBTJ&dest=ZBDT
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZBDT?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=527&type=A320&orig=ZBTJ&dest=ZSYT
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZSYT?lang=zh
+📝 SimBrief 飞行计划 https://dispatch.simbrief.com/options/custom?airline=FN&fltnum=402&type=A320&orig=ZBTJ&dest=ZYTL
+查看详情 https://yinlei.org/eaip-download-service/public/airports/ZYTL?lang=zh
+🇨🇳 ZBAD Beijing Daxing International Airport 49 NM https://yinlei.org/eaip-download-service/public/airports/ZBAD?lang=zh
+🇨🇳 ZBAA Beijing Capital International Airport 67 NM https://yinlei.org/eaip-download-service/public/airports/ZBAA?lang=zh
+🇨🇳 ZBSJ Shijiazhuang Zhengding International Airport 134 NM https://yinlei.org/eaip-download-service/public/airports/ZBSJ?lang=zh
+🇨🇳 ZSJN Jinan Yaoqiang International Airport 136 NM https://yinlei.org/eaip-download-service/public/airports/ZSJN?lang=zh
+🇨🇳 ZBDT Datong Yungang International Airport 187 NM https://yinlei.org/eaip-download-service/public/airports/ZBDT?lang=zh
+🇨🇳 ZSYT Yantai Penglai International Airport 192 NM https://yinlei.org/eaip-download-service/public/airports/ZSYT?lang=zh
+🇨🇳 ZYTL Dalian Zhoushuizi International Airport 196 NM https://yinlei.org/eaip-download-service/public/airports/ZYTL?lang=zh
+🇨🇳 ZSQD Qingdao Jiaodong International Airport 211 NM https://yinlei.org/eaip-download-service/public/airports/ZSQD?lang=zh
+关于我们 https://yinlei.org/eaip-download-service/public/about/index.php?lang=zh
+Flight Sim Notebook https://yinlei.org/blog/en/

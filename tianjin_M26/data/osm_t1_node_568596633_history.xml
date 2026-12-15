@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1786803 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="568596633" visible="true" version="1" changeset="3189845" timestamp="2009-11-22T19:25:22Z" user="kenkku" uid="4627" lat="39.1300574" lon="117.3514866"/>
+ <node id="568596633" visible="true" version="2" changeset="7696393" timestamp="2011-03-28T13:00:32Z" user="uk1967" uid="155277" lat="39.1301573" lon="117.3512866"/>
+ <node id="568596633" visible="true" version="3" changeset="45324615" timestamp="2017-01-20T12:17:41Z" user="Austin Zhu" uid="4816761" lat="39.1300137" lon="117.3514556"/>
+ <node id="568596633" visible="true" version="4" changeset="45349936" timestamp="2017-01-21T13:41:30Z" user="Austin Zhu" uid="4816761" lat="39.1301760" lon="117.3513242"/>
+ <node id="568596633" visible="true" version="5" changeset="46536353" timestamp="2017-03-03T00:50:10Z" user="Kate Diaz" uid="4803527" lat="39.1301802" lon="117.3514476"/>
+ <node id="568596633" visible="true" version="6" changeset="62642993" timestamp="2018-09-16T18:22:14Z" user="TWHB" uid="6556551" lat="39.1302135" lon="117.3515012"/>
+ <node id="568596633" visible="true" version="7" changeset="92142766" timestamp="2020-10-08T04:59:08Z" user="AlQuoz" uid="10652799" lat="39.1301351" lon="117.3515367"/>
+ <node id="568596633" visible="true" version="8" changeset="170041814" timestamp="2025-08-06T07:36:59Z" user="Orlppor" uid="14227751" lat="39.1300976" lon="117.3513060"/>
+</osm>

@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "issue_count": 0,
+  "issues": [],
+  "checks": {
+    "stand_family_matches": 767,
+    "public_service_bounds": 8437,
+    "resource_interval_pairs": 315278,
+    "assignments": 7742,
+    "precedence_edges": 9836,
+    "stand_occupation_pairs": 18389,
+    "stand_occupations": 710,
+    "assigned_departure_gates": 581,
+    "total_resource_intervals": 316122
+  },
+  "intervals_by_kind": {
+    "road": 269028,
+    "stand_access": 15484,
+    "zone": 16126,
+    "gse": 7742,
+    "crew": 7742
+  },
+  "scope": "Independent half-open calendar, stand compatibility, precedence, release and suffix export audit"
+}

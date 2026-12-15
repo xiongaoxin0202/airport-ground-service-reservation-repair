@@ -1,0 +1,113 @@
+{
+  "attempts": [
+    {
+      "block_id": "2025-08-07",
+      "attempts_mean": 7848.33,
+      "accepted_mean": 7334.0,
+      "fallback_mean": 514.33,
+      "accepted_share": 93.45
+    },
+    {
+      "block_id": "2025-10-06",
+      "attempts_mean": 8017.67,
+      "accepted_mean": 7470.33,
+      "fallback_mean": 547.33,
+      "accepted_share": 93.17
+    }
+  ],
+  "reclaimed_vehicle_h_per_run": {
+    "2025-08-07": 467.274,
+    "2025-10-06": 475.922
+  },
+  "reclaimed_vehicle_h_all_six_runs": 2829.59,
+  "task_totals": [
+    {
+      "task_type": "board",
+      "aug_mean_vehicle_h": 100.51,
+      "oct_mean_vehicle_h": 103.6,
+      "total_vehicle_h": 612.34,
+      "mean_reclaimed_s": 536.2,
+      "accepted_records": 4111
+    },
+    {
+      "task_type": "fuel",
+      "aug_mean_vehicle_h": 64.79,
+      "oct_mean_vehicle_h": 65.56,
+      "total_vehicle_h": 391.03,
+      "mean_reclaimed_s": 339.2,
+      "accepted_records": 4150
+    },
+    {
+      "task_type": "deboard",
+      "aug_mean_vehicle_h": 58.16,
+      "oct_mean_vehicle_h": 59.05,
+      "total_vehicle_h": 351.65,
+      "mean_reclaimed_s": 307.1,
+      "accepted_records": 4122
+    },
+    {
+      "task_type": "clean",
+      "aug_mean_vehicle_h": 54.75,
+      "oct_mean_vehicle_h": 54.65,
+      "total_vehicle_h": 328.21,
+      "mean_reclaimed_s": 283.6,
+      "accepted_records": 4166
+    },
+    {
+      "task_type": "load",
+      "aug_mean_vehicle_h": 46.54,
+      "oct_mean_vehicle_h": 47.44,
+      "total_vehicle_h": 281.97,
+      "mean_reclaimed_s": 244.8,
+      "accepted_records": 4146
+    },
+    {
+      "task_type": "cater",
+      "aug_mean_vehicle_h": 37.78,
+      "oct_mean_vehicle_h": 38.54,
+      "total_vehicle_h": 228.97,
+      "mean_reclaimed_s": 198.9,
+      "accepted_records": 4145
+    },
+    {
+      "task_type": "unload",
+      "aug_mean_vehicle_h": 37.2,
+      "oct_mean_vehicle_h": 37.57,
+      "total_vehicle_h": 224.33,
+      "mean_reclaimed_s": 201.1,
+      "accepted_records": 4016
+    },
+    {
+      "task_type": "push",
+      "aug_mean_vehicle_h": 21.46,
+      "oct_mean_vehicle_h": 22.19,
+      "total_vehicle_h": 130.93,
+      "mean_reclaimed_s": 120.6,
+      "accepted_records": 3909
+    },
+    {
+      "task_type": "water",
+      "aug_mean_vehicle_h": 21.55,
+      "oct_mean_vehicle_h": 21.93,
+      "total_vehicle_h": 130.43,
+      "mean_reclaimed_s": 118.5,
+      "accepted_records": 3962
+    },
+    {
+      "task_type": "inspect",
+      "aug_mean_vehicle_h": 13.99,
+      "oct_mean_vehicle_h": 14.6,
+      "total_vehicle_h": 85.76,
+      "mean_reclaimed_s": 80.4,
+      "accepted_records": 3841
+    },
+    {
+      "task_type": "secure",
+      "aug_mean_vehicle_h": 10.53,
+      "oct_mean_vehicle_h": 10.8,
+      "total_vehicle_h": 63.98,
+      "mean_reclaimed_s": 59.9,
+      "accepted_records": 3845
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1786803 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <way id="953711615" visible="true" version="1" changeset="106249809" timestamp="2021-06-12T11:24:04Z" user="Aaron ZBYZ" uid="10754183">
+  <nd ref="568596649"/>
+  <nd ref="4621969704"/>
+  <nd ref="568596650"/>
+  <nd ref="8145167901"/>
+  <nd ref="4620576477"/>
+  <nd ref="568596645"/>
+  <nd ref="568596651"/>
+  <nd ref="568596653"/>
+  <nd ref="568596657"/>
+  <nd ref="7983085300"/>
+  <nd ref="4620576478"/>
+  <nd ref="568596658"/>
+  <nd ref="568596634"/>
+  <nd ref="4621969702"/>
+  <nd ref="4621969703"/>
+  <nd ref="568596636"/>
+  <nd ref="568596631"/>
+  <nd ref="7983085298"/>
+  <nd ref="568596633"/>
+  <nd ref="568596625"/>
+  <nd ref="568596626"/>
+  <nd ref="568596627"/>
+  <nd ref="568596628"/>
+  <nd ref="568596630"/>
+  <nd ref="4620576034"/>
+  <nd ref="4620576033"/>
+  <nd ref="4620576032"/>
+  <nd ref="4620576479"/>
+  <nd ref="568596618"/>
+  <nd ref="568596619"/>
+  <nd ref="7986665071"/>
+  <nd ref="7986665070"/>
+  <nd ref="7986665069"/>
+  <nd ref="568596620"/>
+  <nd ref="568596621"/>
+  <nd ref="5480488418"/>
+  <nd ref="7986665072"/>
+  <nd ref="568596578"/>
+  <nd ref="4620576027"/>
+  <nd ref="5480488419"/>
+  <nd ref="4620576026"/>
+  <nd ref="4620576025"/>
+  <nd ref="4620576024"/>
+  <nd ref="4620576023"/>
+  <nd ref="7986665073"/>
+  <nd ref="568596637"/>
+  <nd ref="568596638"/>
+  <nd ref="568596639"/>
+  <nd ref="7986665074"/>
+  <nd ref="568596646"/>
+  <nd ref="8827263703"/>
+  <nd ref="8827263704"/>
+  <nd ref="568596649"/>
+  <tag k="aeroway" v="terminal"/>
+  <tag k="building" v="yes"/>
+  <tag k="name" v="Terminal 1"/>
+ </way>
+ <way id="953711615" visible="true" version="2" changeset="113923746" timestamp="2021-11-18T02:30:57Z" user="user_11435438" uid="11435438">
+  <nd ref="568596649"/>
+  <nd ref="4621969704"/>
+  <nd ref="568596650"/>
+  <nd ref="8145167901"/>
+  <nd ref="4620576477"/>
+  <nd ref="568596645"/>
+  <nd ref="568596651"/>
+  <nd ref="568596653"/>
+  <nd ref="568596657"/>
+  <nd ref="7983085300"/>
+  <nd ref="4620576478"/>
+  <nd ref="568596658"/>
+  <nd ref="568596634"/>
+  <nd ref="4621969702"/>
+  <nd ref="4621969703"/>
+  <nd ref="568596636"/>
+  <nd ref="568596631"/>
+  <nd ref="7983085298"/>
+  <nd ref="568596633"/>
+  <nd ref="568596625"/>
+  <nd ref="568596626"/>
+  <nd ref="568596627"/>
+  <nd ref="568596628"/>
+  <nd ref="568596630"/>
+  <nd ref="4620576034"/>
+  <nd ref="4620576033"/>
+  <nd ref="4620576032"/>
+  <nd ref="4620576479"/>
+  <nd ref="568596618"/>
+  <nd ref="568596619"/>
+  <nd ref="7986665071"/>
+  <nd ref="7986665070"/>
+  <nd ref="7986665069"/>
+  <nd ref="568596620"/>
+  <nd ref="568596621"/>
+  <nd ref="5480488418"/>
+  <nd ref="7986665072"/>
+  <nd ref="568596578"/>
+  <nd ref="4620576027"/>
+  <nd ref="5480488419"/>
+  <nd ref="4620576026"/>
+  <nd ref="4620576025"/>
+  <nd ref="4620576024"/>
+  <nd ref="4620576023"/>
+  <nd ref="7986665073"/>
+  <nd ref="568596637"/>
+  <nd ref="568596638"/>
+  <nd ref="568596639"/>
+  <nd ref="7986665074"/>
+  <nd ref="568596646"/>
+  <nd ref="8827263703"/>
+  <nd ref="8827263704"/>
+  <nd ref="568596649"/>
+  <tag k="aeroway" v="terminal"/>
+  <tag k="building" v="yes"/>
+  <tag k="name" v="T1航站楼"/>
+  <tag k="name:en" v="Terminal 1"/>
+  <tag k="name:zh" v="T1航站楼"/>
+ </way>
+ <way id="953711615" visible="true" version="3" changeset="170041814" timestamp="2025-08-06T07:36:59Z" user="Orlppor" uid="14227751">
+  <nd ref="568596649"/>
+  <nd ref="4621969704"/>
+  <nd ref="568596650"/>
+  <nd ref="8145167901"/>
+  <nd ref="4620576477"/>
+  <nd ref="568596645"/>
+  <nd ref="568596651"/>
+  <nd ref="568596653"/>
+  <nd ref="568596657"/>
+  <nd ref="4620576478"/>
+  <nd ref="568596658"/>
+  <nd ref="568596634"/>
+  <nd ref="4621969702"/>
+  <nd ref="4621969703"/>
+  <nd ref="568596636"/>
+  <nd ref="568596631"/>
+  <nd ref="7983085298"/>
+  <nd ref="568596633"/>
+  <nd ref="568596625"/>
+  <nd ref="568596626"/>
+  <nd ref="568596627"/>
+  <nd ref="568596628"/>
+  <nd ref="568596630"/>
+  <nd ref="4620576034"/>
+  <nd ref="4620576033"/>
+  <nd ref="4620576032"/>
+  <nd ref="4620576479"/>
+  <nd ref="568596618"/>
+  <nd ref="568596619"/>
+  <nd ref="7986665071"/>
+  <nd ref="7986665070"/>
+  <nd ref="7986665069"/>
+  <nd ref="568596620"/>
+  <nd ref="568596621"/>
+  <nd ref="5480488418"/>
+  <nd ref="7986665072"/>
+  <nd ref="568596578"/>
+  <nd ref="4620576027"/>
+  <nd ref="5480488419"/>
+  <nd ref="4620576026"/>
+  <nd ref="4620576025"/>
+  <nd ref="4620576024"/>
+  <nd ref="4620576023"/>
+  <nd ref="7986665073"/>
+  <nd ref="568596637"/>
+  <nd ref="568596638"/>
+  <nd ref="568596639"/>
+  <nd ref="7986665074"/>
+  <nd ref="568596646"/>
+  <nd ref="8827263703"/>
+  <nd ref="8827263704"/>
+  <nd ref="568596649"/>
+  <tag k="aeroway" v="terminal"/>
+  <tag k="building" v="yes"/>
+  <tag k="layer" v="2"/>
+  <tag k="name" v="T1航站楼"/>
+  <tag k="name:en" v="Terminal 1"/>
+  <tag k="name:zh" v="T1航站楼"/>
+ </way>
+ <way id="953711615" visible="true" version="4" changeset="176302913" timestamp="2025-12-23T11:18:02Z" user="Orlppor" uid="14227751">
+  <nd ref="568596649"/>
+  <nd ref="4621969704"/>
+  <nd ref="568596650"/>
+  <nd ref="8145167901"/>
+  <nd ref="4620576477"/>
+  <nd ref="568596645"/>
+  <nd ref="568596651"/>
+  <nd ref="568596653"/>
+  <nd ref="568596657"/>
+  <nd ref="4620576478"/>
+  <nd ref="568596658"/>
+  <nd ref="568596634"/>
+  <nd ref="4621969702"/>
+  <nd ref="4621969703"/>
+  <nd ref="568596636"/>
+  <nd ref="568596631"/>
+  <nd ref="568596633"/>
+  <nd ref="568596625"/>
+  <nd ref="568596626"/>
+  <nd ref="568596627"/>
+  <nd ref="568596628"/>
+  <nd ref="568596630"/>
+  <nd ref="4620576034"/>
+  <nd ref="4620576033"/>
+  <nd ref="4620576032"/>
+  <nd ref="4620576479"/>
+  <nd ref="568596618"/>
+  <nd ref="568596619"/>
+  <nd ref="7986665071"/>
+  <nd ref="7986665070"/>
+  <nd ref="7986665069"/>
+  <nd ref="568596620"/>
+  <nd ref="568596621"/>
+  <nd ref="5480488418"/>
+  <nd ref="7986665072"/>
+  <nd ref="568596578"/>
+  <nd ref="4620576027"/>
+  <nd ref="5480488419"/>
+  <nd ref="4620576026"/>
+  <nd ref="4620576025"/>
+  <nd ref="4620576024"/>
+  <nd ref="4620576023"/>
+  <nd ref="7986665073"/>
+  <nd ref="568596637"/>
+  <nd ref="568596638"/>
+  <nd ref="568596639"/>
+  <nd ref="7986665074"/>
+  <nd ref="568596646"/>
+  <nd ref="8827263703"/>
+  <nd ref="8827263704"/>
+  <nd ref="568596649"/>
+  <tag k="aeroway" v="terminal"/>
+  <tag k="building" v="yes"/>
+  <tag k="layer" v="2"/>
+  <tag k="name" v="T1航站楼"/>
+  <tag k="name:en" v="Terminal 1"/>
+  <tag k="name:zh" v="T1航站楼"/>
+ </way>
+</osm>

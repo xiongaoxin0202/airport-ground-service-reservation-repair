@@ -1,0 +1,226 @@
+{
+  "task_specs": [
+    [
+      "secure",
+      "safety",
+      90,
+      [],
+      [
+        "passenger",
+        "cargo",
+        "rear",
+        "fuel"
+      ]
+    ],
+    [
+      "deboard",
+      "bus",
+      450,
+      [
+        "secure"
+      ],
+      [
+        "passenger",
+        "fuel_passenger"
+      ]
+    ],
+    [
+      "unload",
+      "belt",
+      300,
+      [
+        "secure"
+      ],
+      [
+        "cargo"
+      ]
+    ],
+    [
+      "fuel",
+      "fuel",
+      480,
+      [
+        "deboard"
+      ],
+      [
+        "fuel",
+        "fuel_passenger"
+      ]
+    ],
+    [
+      "cater",
+      "catering",
+      300,
+      [
+        "deboard"
+      ],
+      [
+        "rear"
+      ]
+    ],
+    [
+      "clean",
+      "cleaning",
+      420,
+      [
+        "deboard"
+      ],
+      [
+        "passenger"
+      ]
+    ],
+    [
+      "water",
+      "water",
+      180,
+      [
+        "secure"
+      ],
+      [
+        "rear"
+      ]
+    ],
+    [
+      "load",
+      "belt",
+      360,
+      [
+        "unload"
+      ],
+      [
+        "cargo"
+      ]
+    ],
+    [
+      "board",
+      "bus",
+      750,
+      [
+        "fuel",
+        "cater",
+        "clean",
+        "load",
+        "water"
+      ],
+      [
+        "passenger",
+        "fuel_passenger"
+      ]
+    ],
+    [
+      "inspect",
+      "safety",
+      120,
+      [
+        "board"
+      ],
+      [
+        "passenger",
+        "cargo",
+        "rear",
+        "fuel"
+      ]
+    ],
+    [
+      "push",
+      "tug",
+      180,
+      [
+        "inspect"
+      ],
+      [
+        "passenger",
+        "cargo",
+        "rear",
+        "fuel"
+      ]
+    ]
+  ],
+  "speeds_mps": {
+    "safety": 6.0,
+    "bus": 5.0,
+    "belt": 4.0,
+    "fuel": 4.0,
+    "catering": 4.0,
+    "cleaning": 5.0,
+    "water": 4.0,
+    "tug": 3.5
+  },
+  "families": {
+    "E195": {
+      "length_m": 39.0,
+      "wingspan_m": 29.0,
+      "height_m": 11.0,
+      "codes": [
+        "C909",
+        "CRJ9",
+        "E190",
+        "E195"
+      ],
+      "workload_passengers": 116
+    },
+    "A320": {
+      "length_m": 38.0,
+      "wingspan_m": 36.0,
+      "height_m": 13.0,
+      "codes": [
+        "A319",
+        "A19N",
+        "A320",
+        "A20N"
+      ],
+      "workload_passengers": 150
+    },
+    "A321": {
+      "length_m": 45.0,
+      "wingspan_m": 36.0,
+      "height_m": 13.0,
+      "codes": [
+        "A321",
+        "A21N"
+      ],
+      "workload_passengers": 185
+    },
+    "B738": {
+      "length_m": 43.0,
+      "wingspan_m": 36.0,
+      "height_m": 13.0,
+      "codes": [
+        "B734",
+        "B737",
+        "B738",
+        "B739",
+        "B38M"
+      ],
+      "workload_passengers": 180
+    },
+    "A333": {
+      "length_m": 65.0,
+      "wingspan_m": 61.0,
+      "height_m": 18.0,
+      "codes": [
+        "A332",
+        "A333",
+        "B763",
+        "B788",
+        "B789"
+      ],
+      "workload_passengers": 300
+    },
+    "B773": {
+      "length_m": 75.0,
+      "wingspan_m": 65.0,
+      "height_m": 20.0,
+      "codes": [
+        "A359",
+        "B77L",
+        "B77W"
+      ],
+      "workload_passengers": 368
+    }
+  },
+  "frozen_layout_sha256": {
+    "stands_v2.json": "edcfc7150f1ca793413d5c4389ac537d27672ffc0a3152173430936d08a215de",
+    "tsn_metric.geojson": "0bb9c8aa9c0965f4e17bf96786524b860d1520c3631e117639a710dfe89b6e99"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "retrieved_utc": "2026-12-07T14:14:03.645015+00:00",
+  "references": {
+    "airport_profile": {
+      "url": "https://www.tbia.cn/mub?m1=307&m2=308",
+      "resolved": "https://www.tbia.cn/mub?m1=307&m2=308",
+      "mime": "text/html",
+      "file": "airport_profile.txt",
+      "sha256_source": "41c41664d5f0d9379afa96531a82a38a939c1bfe51c62405a6c1a361744ee238",
+      "sha256_text": "8651d23a64f30f64e62af0cc0ba298de10882d937e199cce9de6287e635b7be2"
+    },
+    "airport_home": {
+      "url": "https://www.tbia.cn/",
+      "resolved": "https://www.tbia.cn/",
+      "mime": "text/html",
+      "file": "airport_home.txt",
+      "sha256_source": "67c6fdb02337d56b0045250aaf0e2ce0cfcd2e3c22dc15a612ca79c675243446",
+      "sha256_text": "c16c83850df1e68fccac627c494c2b27c92c3498bc2146d4ee804e41f600f2b8"
+    },
+    "caac_terminal_2": {
+      "url": "https://www.caac.gov.cn/PHONE/XWZX/DFDT/201407/t20140728_19646.html",
+      "resolved": "https://www.caac.gov.cn/PHONE/XWZX/DFDT/201407/t20140728_19646.html",
+      "mime": "text/html",
+      "file": "caac_terminal_2.txt",
+      "sha256_source": "64b644bbfd33e037e7ea56472e55052ff733394f661f0845d8409b880734c0ad",
+      "sha256_text": "0e0acd1156107fbd9a15162ba523aa406c81c9c162b14da6d454314c5ea6462b"
+    },
+    "caac_terminal_1": {
+      "url": "https://www.caac.gov.cn/XWZX/HYDT/200804/t20080428_18694.html",
+      "resolved": "https://www.caac.gov.cn/XWZX/HYDT/200804/t20080428_18694.html",
+      "mime": "text/html",
+      "file": "caac_terminal_1.txt",
+      "sha256_source": "70f0493911019f46ead86c7d27054e0c4f1d20a80f782b9d516bf02e906b677d",
+      "sha256_text": "3699cfd94d05654840acb5a07ae0c102effcfadf94954b7e57e46c52ea44b0f0"
+    },
+    "caac_stand_safety_standard": {
+      "url": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202411/P020241111523302486219.pdf",
+      "resolved": "https://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202411/P020241111523302486219.pdf",
+      "mime": "application/pdf",
+      "sha256": "79a6e29a4505c78e567bad3d004928beb13fb4ee024c36c857d532be42ff6077"
+    },
+    "aip_reference_mirror": {
+      "url": "https://yinlei.org/x-plane10/doc/ZBTJ.pdf",
+      "resolved": "https://yinlei.org/eaip-download-service/public/airports/ZBTJ?lang=zh",
+      "mime": "text/html",
+      "file": "aip_reference_mirror.txt",
+      "sha256_source": "494d9dfd8e8fae6a83363e0665792ebaf2f4ee57f932945637a6b700829b022f",
+      "sha256_text": "4619cd3be286d83b0ac80bef053121764a8313737417921a5abdf8918e82bced"
+    },
+    "airport_checkin": {
+      "url": "https://www.tbia.cn/mub?m1=444&m2=445",
+      "resolved": "https://www.tbia.cn/mub?m1=444&m2=445",
+      "mime": "text/html",
+      "file": "airport_checkin.txt",
+      "sha256_source": "1700019f1f9d94efcbebefa712586801ac80abef2193d54484a97cc38a7cda0b",
+      "sha256_text": "d0e11b8b5df6771791181bb54e564e905b26ff9ee85252c92338ad4ba88f84bf"
+    },
+    "airport_airlines": {
+      "url": "https://www.tbia.cn/mub?m1=307&m2=312",
+      "resolved": "https://www.tbia.cn/mub?m1=307&m2=312",
+      "mime": "text/html",
+      "file": "airport_airlines.txt",
+      "sha256_source": "49ea47548bac9bb6bbda0f2b9d6f984db8fbcfbe892ce25a81c908bd98b82259",
+      "sha256_text": "efe7ec0d6c79344e07027f0c3b2d06697d84255c6fc89747a0b9d1686c52967d"
+    },
+    "airport_departures": {
+      "url": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=433",
+      "resolved": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=433",
+      "mime": "text/html",
+      "file": "airport_departures.txt",
+      "sha256_source": "e461400928876b71f48a7c6a1c86d9dbe7c138fc25f34a46a65c99a1e7e62c57",
+      "sha256_text": "b2d132c28da587b28fff804fa20ea20c8e0bbe231a298aa8e48b5d2a5976d6f2"
+    },
+    "airport_arrivals": {
+      "url": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=434",
+      "resolved": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=434",
+      "mime": "text/html",
+      "file": "airport_arrivals.txt",
+      "sha256_source": "e7ef11c2b9f7f97446eb4052aafad7b2671573df0b5c0d7728ea232f7f03c158",
+      "sha256_text": "9a63eaf588d55ed99b0a1f0466469b213a8f737a89b3c8e8fae0da1f34ca4f72"
+    },
+    "airport_terminal_map": {
+      "url": "https://www.tbia.cn/mub?m1=444&m2=456",
+      "resolved": "https://www.tbia.cn/mub?m1=444&m2=456",
+      "mime": "text/html",
+      "file": "airport_terminal_map.txt",
+      "sha256_source": "21af587a4998ac3879957623026231daa383270d217f20687199196b7d764d41",
+      "sha256_text": "41b3d849cc41168d326082c179c34ca8f2cb63e3cdacdf42f12e760ec921dae6"
+    },
+    "airport_international_departures": {
+      "url": "https://www.tbia.cn/mub?m1=273&m2=275&m3=435",
+      "resolved": "https://www.tbia.cn/mub?m1=273&m2=275&m3=435",
+      "mime": "text/html",
+      "file": "airport_international_departures.txt",
+      "sha256_source": "1cc4f4d92361b1d236db1166937e5c539e541add6af80020cbf99fde529422dd",
+      "sha256_text": "35c56ede8a0280368bdb61a6d4126a7217013c088786d9b5d288d22a455eb2ce"
+    }
+  },
+  "weather": {
+    "2025-08-07": {
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ZBTJ&data=metar&year1=2025&month1=8&day1=6&year2=2025&month2=8&day2=10&tz=Etc%2FUTC&format=onlycomma&report_type=3",
+      "resolved": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ZBTJ&data=metar&year1=2025&month1=8&day1=6&year2=2025&month2=8&day2=10&tz=Etc%2FUTC&format=onlycomma&report_type=3",
+      "file": "ZBTJ_METAR_2025-08-07_UTC.csv",
+      "mime": "text/plain",
+      "sha256": "511751c1eacc0ab5dc1e53c1dcb0f3a0a8fb1a247b9defaa73bf7470685091f1",
+      "samples": 74,
+      "min_visibility_m": 1500,
+      "sub_1000_m": 0
+    },
+    "2025-10-06": {
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ZBTJ&data=metar&year1=2025&month1=10&day1=5&year2=2025&month2=10&day2=9&tz=Etc%2FUTC&format=onlycomma&report_type=3",
+      "resolved": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=ZBTJ&data=metar&year1=2025&month1=10&day1=5&year2=2025&month2=10&day2=9&tz=Etc%2FUTC&format=onlycomma&report_type=3",
+      "file": "ZBTJ_METAR_2025-10-06_UTC.csv",
+      "mime": "text/plain",
+      "sha256": "f492f24b9deecaf8ce9469b5a9eef7245d256db4adefbc1e59b54e77ba98a60e",
+      "samples": 74,
+      "min_visibility_m": 3500,
+      "sub_1000_m": 0
+    }
+  }
+}

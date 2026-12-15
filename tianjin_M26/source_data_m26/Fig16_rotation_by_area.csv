@@ -1,0 +1,13 @@
+﻿terminal_area,rotation_status,turns
+T2,paired_same_source_stand,814
+T2,paired_aircraft_time_only,13
+T2,arrival_only,186
+T2,departure_carry_in,191
+T1,paired_same_source_stand,128
+T1,paired_aircraft_time_only,3
+T1,arrival_only,64
+T1,departure_carry_in,64
+remote_south,paired_same_source_stand,27
+remote_south,paired_aircraft_time_only,3
+remote_south,arrival_only,26
+remote_south,departure_carry_in,32

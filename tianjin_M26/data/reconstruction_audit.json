@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "scope": "Reconstructed historical operations using observed flight-movement demand and mapped public Tianjin stand infrastructure. Each individual stand assignment and rotation is modeled.",
+  "sources": {
+    "后续工作_20261207_M24_天津六日大容量仿真\\data\\demand_audit.json": "ff6be5f0094e2d02c175ae8344b61dc67befd3c86022988d5a9e72e01a90cc41",
+    "后续工作_20261207_M24_天津六日大容量仿真\\data\\movements.csv": "5ea71567aa35fbd1646eb39753b7e8b5b478c207db6df9dc354c42e463e6531f",
+    "后续工作_20261207_M24_天津六日大容量仿真\\data\\turns.csv": "91728e8cc3a2597434ba73fed583d60b58e6f546293e69200559d0273dcdd599",
+    "A 天津机场靠机仿真 - 论文2\\天津机场动态运行与多机型仿真_20261110\\simulation\\web\\assets\\airport\\stands_v2.json": "edcfc7150f1ca793413d5c4389ac537d27672ffc0a3152173430936d08a215de",
+    "A 天津机场靠机仿真 - 论文2\\天津机场动态运行与多机型仿真_20261110\\airport_sources\\tsn_osm_nodes.json": "f910bc0214a43510075f8ba804ee1602de8f53751d358caa61174b73142b86da",
+    "A 天津机场靠机仿真 - 论文2\\天津机场动态运行与多机型仿真_20261110\\airport_sources\\tsn_osm.json": "86082a64b40abd60db532c56f1a2dd5ea91556b570d8452744298d896e6f4986",
+    "A 天津机场靠机仿真 - 论文2\\天津机场网络.svg": "0ebddb2339347146d4c4a6998cf06c26bbfcd680d732ec20488ad5339e012717",
+    "后续工作_20261207_M25_天津六日重建\\terminal_rules.json": "deac20e09a60b8a94fd74971e26c611c780b565c1edf93a1ae94205370755969",
+    "后续工作_20261207_M25_天津六日重建\\public_sources\\airport_airlines.txt": "efe7ec0d6c79344e07027f0c3b2d06697d84255c6fc89747a0b9d1686c52967d"
+  },
+  "source_frozen_osm_snapshot": "2026-11-10",
+  "historical_map_evidence": {
+    "stand_label_nodes": {
+      "count": 57,
+      "edits_by_year": {
+        "2021": 57
+      },
+      "latest_recorded_edit": "2021-06-12T11:24:04Z"
+    },
+    "stand_guidance_ways": {
+      "count": 79,
+      "edits_by_year": {
+        "2021": 78,
+        "2023": 1
+      },
+      "latest_recorded_edit": "2023-01-30T21:50:40Z"
+    },
+    "other_key_layout_ways": {
+      "way/44851172": "2025-08-06T07:36:59Z",
+      "way/953711615": "2025-12-23T11:18:02Z",
+      "way/35894292": "2024-12-18T09:24:40Z",
+      "way/93614003": "2024-12-18T09:24:40Z",
+      "way/1343416822": "2024-12-18T09:24:40Z"
+    },
+    "scope": "Last edits of frozen public map objects are historical evidence for the referenced stand labels and guidance. Individual member nodes, broader features, traffic permissions and stand availability are not comprehensively dated.",
+    "T1_boundary_version_check": {
+      "historical_way_version": "3",
+      "historical_way_timestamp": "2025-08-06T07:36:59Z",
+      "latest_way_version": "4",
+      "latest_way_timestamp": "2025-12-23T11:18:02Z",
+      "historical_way_member_count": 52,
+      "latest_way_member_count": 51,
+      "removed_member_id": "7983085298",
+      "nodes": [
+        {
+          "node_id": "568596631",
+          "historical": {
+            "version": "7",
+            "timestamp": "2020-10-08T04:59:08Z",
+            "lat": "39.1302371",
+            "lon": "117.3517352"
+          },
+          "later": {
+            "version": "8",
+            "timestamp": "2025-12-23T11:18:02Z",
+            "lat": "39.1302048",
+            "lon": "117.3515195"
+          }
+        },
+        {
+          "node_id": "7983085298",
+          "historical": {
+            "version": "2",
+            "timestamp": "2020-10-08T11:30:49Z",
+            "lat": "39.1301829",
+            "lon": "117.3516296"
+          },
+          "later": {
+            "version": "3",
+            "timestamp": "2025-12-23T11:18:02Z",
+            "lat": "39.1301850",
+            "lon": "117.3515907"
+          }
+        },
+        {
+          "node_id": "568596633",
+          "historical": {
+            "version": "8",
+            "timestamp": "2025-08-06T07:36:59Z",
+            "lat": "39.1300976",
+            "lon": "117.3513060"
+          },
+          "later": {
+            "version": "8",
+            "timestamp": "2025-08-06T07:36:59Z",
+            "lat": "39.1300976",
+            "lon": "117.3513060"
+          }
+        }
+      ],
+      "removed_vertex_distance_to_earlier_chord_m": 2.039,
+      "sources": [
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/way/953711615/history",
+          "archived_file": "osm_t1_way_history.xml",
+          "sha256": "b8ddf37779b428d706c806944e584c956d3a0715ef51863d4f885b7f159404e3"
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/node/568596631/history",
+          "archived_file": "osm_t1_node_568596631_history.xml",
+          "sha256": "a2e6f00f040ef8ab59e7b7848279e08729efcfbd89c2faa0bb4980ff3e57aa72"
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/node/7983085298/history",
+          "archived_file": "osm_t1_node_7983085298_history.xml",
+          "sha256": "d39efa5b890bd0caf65aa9275eaf037c543c9c92f6359a1b598e58b8af945dea"
+        },
+        {
+          "url": "https://api.openstreetmap.org/api/0.6/node/568596633/history",
+          "archived_file": "osm_t1_node_568596633_history.xml",
+          "sha256": "986917faf41c6956edf31973c5e8e3a93c493e1abe7b6614d47345d2b09d033f"
+        }
+      ],
+      "scope": "Both operational windows use version 3. The frozen map used version 4 with one omitted way member and a revised adjacent member coordinate. This local history check does not alter stand poses or reconstruct all historical building boundaries."
+    }
+  },
+  "layout_pose_status": {
+    "historically_surveyed": false,
+    "capacity_certified": false
+  },
+  "operational_permissions_observed": false,
+  "movements": 2539,
+  "modeled_turns": 1551,
+  "retained_source_direction_endpoint_mismatches": 2,
+  "same_day_duplicate_source_ids": {
+    "2025-08-07": 0,
+    "2025-08-08": 0,
+    "2025-08-09": 38,
+    "2025-10-06": 0,
+    "2025-10-07": 0,
+    "2025-10-08": 0
+  },
+  "enabled_stands": 57,
+  "mapped_inventory_by_kind": {
+    "contact": 47,
+    "remote": 10
+  },
+  "modeled_widebody_compatible_stands": [
+    "104",
+    "220",
+    "230",
+    "601",
+    "605",
+    "610"
+  ],
+  "excluded_source_stands": {
+    "114": [
+      "guidance endpoint already assigned to another closer gate",
+      "mapped lead-in has no unambiguous stand endpoint"
+    ],
+    "501": [
+      "gate/stand/bridge service semantics not resolved for 501-504"
+    ],
+    "502": [
+      "gate/stand/bridge service semantics not resolved for 501-504"
+    ],
+    "503": [
+      "gate/stand/bridge service semantics not resolved for 501-504"
+    ],
+    "504": [
+      "gate/stand/bridge service semantics not resolved for 501-504"
+    ]
+  },
+  "carrier_marketing_designator_rows": 856,
+  "carrier_unknown_rows": 1683,
+  "carrier_rule": "Demand Fxxx labels are internal identifiers. Retain a marketing designator from source flight numbers when present. A marketing designator does not establish the physical operator or rotation. Conflicting designators on both sides of an inherited proxy turn are left unresolved at turn level.",
+  "turn_carrier_source_counts": {
+    "unknown_in_source": 1027,
+    "one_source_marketing_designator": 192,
+    "ambiguous_distinct_source_marketing_designators": 10,
+    "two_matching_source_marketing_designators": 322
+  },
+  "terminal_rules": {
+    "source": "Tianjin Binhai International Airport's published domestic and international departure guides and public airline directory",
+    "references": {
+      "domestic": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=433",
+      "international_regional": "https://www.tbia.cn/mub?m1=273&m2=275&m3=435",
+      "carrier_directory": "https://www.tbia.cn/mub?m1=307&m2=312",
+      "checkin_agents": "https://www.tbia.cn/mub?m1=444&m2=445"
+    },
+    "scope": "The airport lists domestic departures in T2 and international or Hong Kong, Macau and Taiwan departures in T1, subject to airline exceptions. Named domestic check-in carriers receive a soft T2 preference where a single marketing carrier is known. Listed foreign carriers in this reconstruction receive a soft T1 preference. The workbook does not identify a route or operational terminal. Preferences never override compatibility or stand conflicts. An unknown or mixed-carrier turn has no terminal preference. An aerodrome terminal guide does not establish a parking entitlement or the historical allocation.",
+    "carrier_preferences": {
+      "CA": "T2",
+      "SC": "T2",
+      "ZH": "T2",
+      "HU": "T2",
+      "GS": "T2",
+      "FU": "T2",
+      "8L": "T2",
+      "PN": "T2",
+      "UQ": "T2",
+      "JD": "T2",
+      "GX": "T2",
+      "9H": "T2",
+      "Y8": "T2",
+      "JL": "T1",
+      "KE": "T1",
+      "OZ": "T1",
+      "IJ": "T1",
+      "VN": "T1"
+    }
+  },
+  "turns_with_terminal_preference": 295,
+  "terminal_preference_satisfied_turns": 254,
+  "terminal_preference_overridden_by_svg": 41,
+  "rotations": {
+    "min_elapsed_s": 2700,
+    "max_elapsed_s": 21600,
+    "matching": "Two passes per block, chronological by departure. First match same original aircraft code and S node, then remaining same-code rows. Each pass takes the oldest unused eligible arrival.",
+    "stand_semantics": "Use the sole S-labeled source endpoint. Paired and inbound-only turns carry the arrival source stand label, and departure carry-ins carry their departure source stand label. Executable stand assignment is modeled separately.",
+    "anomaly_semantics": "The original direction field controls the model. Start and end nodes are preserved on direction/endpoint mismatches.",
+    "interpretation": "Pairing is a modeled inference; the data do not identify aircraft rotations.",
+    "per_day_turn_accounting": "Paired and arrival-only turns count on their arrival date. Carry-ins count on their departure date.",
+    "carry_in_semantics": "Unmatched departures start modeled work at max(block start, demand release minus proxy lead). Carry-ins represent modeling state, with no claimed observed inbound.",
+    "arrival_only_semantics": "Unmatched arrivals release work at their demand release. No departure movement is generated."
+  },
+  "nominal_stand_assignment": {
+    "compatibility": "Match the source aircraft code to a research envelope and compare length and wingspan to the stand inventory limits.",
+    "fixed_exclusions": "Honor the stand inventory mutual exclusions including 115/116. Honor directed large-aircraft blocking whenever its stand receives a wide-body proxy.",
+    "priority": [
+      "earliest nominal occupancy after compatibility and exclusions",
+      "documented soft carrier terminal preference",
+      "preserve E-size slots for wider aircraft when tied",
+      "usable source SVG proximity",
+      "fewest assignments in the block",
+      "numeric stand label"
+    ],
+    "occupancy_duration_s": "Modeled target minus work release plus modeled_clearance_s, shifted if a stand is not nominally free.",
+    "modeled_clearance_s": 120.0,
+    "terminal_override": {
+      "eligible_hint_distance_m": 25.0,
+      "minimum_advantage_m": 35.0,
+      "scope": "An available nonpreferred stand at most 25 m from the approximate source point can tie the terminal preference when it beats every equally available preferred-terminal stand by at least 35 m."
+    },
+    "scope": "Nominal allocation chooses a fixed stand. Runtime may wait for actual simulated availability and enforces physical exclusion independently. No source timestamp was moved."
+  },
+  "svg_hint": {
+    "method": "Invert frozen Matplotlib coordinate ticks provisionally as EPSG:3857 and measure to frozen public labelled points. Text placement and missing CRS limit accuracy. The S suffix is never interpreted as an official stand label.",
+    "acceptance_distance_m": 55.0,
+    "source_stand_labels": 73,
+    "labels_with_hint": 54
+  },
+  "by_day_observed": {
+    "2025-08-07": {
+      "movements": 404,
+      "arrivals": 194,
+      "departures": 210,
+      "modeled_turns": 246,
+      "rotation_status_counts": {
+        "arrival_only": 33,
+        "departure_carry_in": 52,
+        "paired_aircraft_time_only": 1,
+        "paired_same_source_stand": 160
+      },
+      "paired_turns": 161,
+      "cross_midnight_paired_turns": 3,
+      "direction_endpoint_mismatch_movements": 0,
+      "aircraft_code_counts": {
+        "A20N": 27,
+        "A21N": 9,
+        "A319": 5,
+        "A320": 84,
+        "A321": 18,
+        "A332": 3,
+        "B38M": 11,
+        "B737": 14,
+        "B738": 178,
+        "B739": 9,
+        "B788": 2,
+        "C909": 10,
+        "CRJ9": 7,
+        "E190": 16,
+        "E195": 11
+      },
+      "same_day_reused_source_flight_ids": 0,
+      "movements_in_turns_accounted_on_other_date": 0
+    },
+    "2025-08-08": {
+      "movements": 428,
+      "arrivals": 218,
+      "departures": 210,
+      "modeled_turns": 261,
+      "rotation_status_counts": {
+        "arrival_only": 54,
+        "departure_carry_in": 43,
+        "paired_aircraft_time_only": 5,
+        "paired_same_source_stand": 159
+      },
+      "paired_turns": 164,
+      "cross_midnight_paired_turns": 0,
+      "direction_endpoint_mismatch_movements": 0,
+      "aircraft_code_counts": {
+        "A20N": 34,
+        "A21N": 13,
+        "A319": 8,
+        "A320": 75,
+        "A321": 17,
+        "A332": 2,
+        "A333": 2,
+        "B38M": 13,
+        "B737": 14,
+        "B738": 176,
+        "B739": 13,
+        "B788": 2,
+        "C909": 12,
+        "CRJ9": 12,
+        "E190": 24,
+        "E195": 11
+      },
+      "same_day_reused_source_flight_ids": 0,
+      "movements_in_turns_accounted_on_other_date": 3
+    },
+    "2025-08-09": {
+      "movements": 428,
+      "arrivals": 211,
+      "departures": 217,
+      "modeled_turns": 260,
+      "rotation_status_counts": {
+        "arrival_only": 43,
+        "departure_carry_in": 49,
+        "paired_aircraft_time_only": 5,
+        "paired_same_source_stand": 163
+      },
+      "paired_turns": 168,
+      "cross_midnight_paired_turns": 0,
+      "direction_endpoint_mismatch_movements": 0,
+      "aircraft_code_counts": {
+        "A19N": 2,
+        "A20N": 39,
+        "A21N": 14,
+        "A319": 4,
+        "A320": 79,
+        "A321": 14,
+        "A332": 2,
+        "A333": 2,
+        "B38M": 9,
+        "B737": 13,
+        "B738": 189,
+        "B739": 13,
+        "B789": 2,
+        "C909": 10,
+        "CRJ9": 3,
+        "E190": 20,
+        "E195": 13
+      },
+      "same_day_reused_source_flight_ids": 38,
+      "movements_in_turns_accounted_on_other_date": 0
+    },
+    "2025-10-06": {
+      "movements": 428,
+      "arrivals": 214,
+      "departures": 214,
+      "modeled_turns": 262,
+      "rotation_status_counts": {
+        "arrival_only": 48,
+        "departure_carry_in": 48,
+        "paired_aircraft_time_only": 4,
+        "paired_same_source_stand": 162
+      },
+      "paired_turns": 166,
+      "cross_midnight_paired_turns": 0,
+      "direction_endpoint_mismatch_movements": 2,
+      "aircraft_code_counts": {
+        "A20N": 39,
+        "A21N": 12,
+        "A319": 3,
+        "A320": 66,
+        "A321": 18,
+        "A332": 6,
+        "B38M": 6,
+        "B734": 2,
+        "B737": 14,
+        "B738": 186,
+        "B739": 9,
+        "B763": 2,
+        "B77L": 2,
+        "B788": 2,
+        "B789": 2,
+        "C909": 10,
+        "CRJ9": 12,
+        "E190": 18,
+        "E195": 19
+      },
+      "same_day_reused_source_flight_ids": 0,
+      "movements_in_turns_accounted_on_other_date": 0
+    },
+    "2025-10-07": {
+      "movements": 423,
+      "arrivals": 214,
+      "departures": 209,
+      "modeled_turns": 262,
+      "rotation_status_counts": {
+        "arrival_only": 53,
+        "departure_carry_in": 48,
+        "paired_same_source_stand": 161
+      },
+      "paired_turns": 161,
+      "cross_midnight_paired_turns": 0,
+      "direction_endpoint_mismatch_movements": 0,
+      "aircraft_code_counts": {
+        "A20N": 31,
+        "A21N": 13,
+        "A319": 6,
+        "A320": 79,
+        "A321": 15,
+        "A332": 6,
+        "B38M": 4,
+        "B737": 16,
+        "B738": 185,
+        "B739": 13,
+        "B77W": 2,
+        "B788": 2,
+        "C909": 10,
+        "CRJ9": 8,
+        "E190": 15,
+        "E195": 18
+      },
+      "same_day_reused_source_flight_ids": 0,
+      "movements_in_turns_accounted_on_other_date": 0
+    },
+    "2025-10-08": {
+      "movements": 428,
+      "arrivals": 213,
+      "departures": 215,
+      "modeled_turns": 260,
+      "rotation_status_counts": {
+        "arrival_only": 45,
+        "departure_carry_in": 47,
+        "paired_aircraft_time_only": 4,
+        "paired_same_source_stand": 164
+      },
+      "paired_turns": 168,
+      "cross_midnight_paired_turns": 0,
+      "direction_endpoint_mismatch_movements": 0,
+      "aircraft_code_counts": {
+        "A20N": 22,
+        "A21N": 12,
+        "A319": 6,
+        "A320": 87,
+        "A321": 16,
+        "A333": 2,
+        "A359": 2,
+        "B38M": 3,
+        "B737": 14,
+        "B738": 199,
+        "B739": 9,
+        "B788": 2,
+        "C909": 12,
+        "CRJ9": 12,
+        "E190": 14,
+        "E195": 16
+      },
+      "same_day_reused_source_flight_ids": 0,
+      "movements_in_turns_accounted_on_other_date": 0
+    }
+  },
+  "by_block": {
+    "2025-08-07": {
+      "modeled_turns": 767,
+      "assigned_public_stands": 55,
+      "modeled_turns_with_nominal_wait": 0,
+      "max_modeled_nominal_wait_s": 0.0,
+      "assignments_by_stand": {
+        "101": 6,
+        "102": 6,
+        "103": 10,
+        "104": 3,
+        "105": 8,
+        "106": 5,
+        "107": 5,
+        "108": 5,
+        "109": 5,
+        "110": 5,
+        "111": 5,
+        "112": 5,
+        "113": 5,
+        "115": 7,
+        "116": 5,
+        "117": 18,
+        "118": 19,
+        "201": 23,
+        "202": 22,
+        "203": 22,
+        "204": 23,
+        "205": 18,
+        "206": 25,
+        "207": 21,
+        "208": 22,
+        "209": 22,
+        "210": 22,
+        "211": 19,
+        "212": 14,
+        "213": 18,
+        "214": 20,
+        "215": 26,
+        "216": 23,
+        "217": 23,
+        "218": 20,
+        "219": 18,
+        "220": 5,
+        "221": 22,
+        "222": 19,
+        "223": 23,
+        "224": 21,
+        "225": 22,
+        "226": 21,
+        "227": 24,
+        "228": 23,
+        "229": 23,
+        "230": 2,
+        "601": 1,
+        "602": 6,
+        "603": 5,
+        "604": 5,
+        "606": 5,
+        "607": 5,
+        "608": 5,
+        "609": 7
+      },
+      "assignments_by_terminal_area": {
+        "T2": 606,
+        "T1": 122,
+        "remote_south": 39
+      },
+      "assignments_by_evidence": {
+        "compatible_nominal_occupancy_with_svg_hint": 717,
+        "compatible_nominal_occupancy_and_balance": 50
+      }
+    },
+    "2025-10-06": {
+      "modeled_turns": 784,
+      "assigned_public_stands": 56,
+      "modeled_turns_with_nominal_wait": 0,
+      "max_modeled_nominal_wait_s": 0.0,
+      "assignments_by_stand": {
+        "101": 6,
+        "102": 6,
+        "103": 10,
+        "104": 5,
+        "105": 6,
+        "106": 12,
+        "107": 8,
+        "108": 6,
+        "109": 5,
+        "110": 6,
+        "111": 5,
+        "112": 5,
+        "113": 6,
+        "115": 8,
+        "116": 7,
+        "117": 20,
+        "118": 16,
+        "201": 22,
+        "202": 25,
+        "203": 23,
+        "204": 22,
+        "205": 22,
+        "206": 22,
+        "207": 22,
+        "208": 17,
+        "209": 21,
+        "210": 17,
+        "211": 18,
+        "212": 6,
+        "213": 19,
+        "214": 19,
+        "215": 22,
+        "216": 20,
+        "217": 20,
+        "218": 21,
+        "219": 20,
+        "220": 9,
+        "221": 23,
+        "222": 22,
+        "223": 20,
+        "224": 23,
+        "225": 24,
+        "226": 26,
+        "227": 24,
+        "228": 23,
+        "229": 25,
+        "230": 1,
+        "602": 5,
+        "603": 6,
+        "604": 7,
+        "605": 1,
+        "606": 7,
+        "607": 8,
+        "608": 6,
+        "609": 7,
+        "610": 2
+      },
+      "assignments_by_terminal_area": {
+        "T2": 598,
+        "remote_south": 49,
+        "T1": 137
+      },
+      "assignments_by_evidence": {
+        "compatible_nominal_occupancy_with_svg_hint": 739,
+        "compatible_nominal_occupancy_and_balance": 45
+      }
+    }
+  },
+  "verified": [
+    "every source movement linked once",
+    "each proxy turn has a compatible stand",
+    "no overlapping nominal stand intervals or screened-neighbor conflicts",
+    "all source time and movement keys retained"
+  ],
+  "outputs": {
+    "movements.csv": "ca952d6564385961ba2fc8fea92be7ada37022da4c3f49eeb07a3a66a4641982",
+    "turns.csv": "21b79e6b902c3c14f19881df43940d4736ae6328199ecf486f4ae737eff3c9a4",
+    "historical_stands.csv": "2dd41e0843906bc03a63d6558cfc78fd9eaf1540449c3f217f93f87d445ee7d1",
+    "stand_svg_hints.csv": "b93f0f9082725550b32a970109e989d3290c5bac449e8df8ba6fe559a1c1d7ea",
+    "航司机位分配规则.csv": "4dff7c76d532fe1c61cbad5431b1ed4132df7e6216e944c41d677e051e8bb1d4"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source": "Tianjin Binhai International Airport's published domestic and international departure guides and public airline directory",
+  "references": {
+    "domestic": "https://www.tbia.cn/mub?m1=273&m2=275&m3=432&m4=433",
+    "international_regional": "https://www.tbia.cn/mub?m1=273&m2=275&m3=435",
+    "carrier_directory": "https://www.tbia.cn/mub?m1=307&m2=312",
+    "checkin_agents": "https://www.tbia.cn/mub?m1=444&m2=445"
+  },
+  "scope": "The airport lists domestic departures in T2 and international or Hong Kong, Macau and Taiwan departures in T1, subject to airline exceptions. Named domestic check-in carriers receive a soft T2 preference where a single marketing carrier is known. Listed foreign carriers in this reconstruction receive a soft T1 preference. The workbook does not identify a route or operational terminal. Preferences never override compatibility or stand conflicts. An unknown or mixed-carrier turn has no terminal preference. An aerodrome terminal guide does not establish a parking entitlement or the historical allocation.",
+  "carrier_preferences": {
+    "CA": "T2", "SC": "T2", "ZH": "T2", "HU": "T2", "GS": "T2", "FU": "T2", "8L": "T2",
+    "PN": "T2", "UQ": "T2", "JD": "T2", "GX": "T2", "9H": "T2", "Y8": "T2",
+    "JL": "T1", "KE": "T1", "OZ": "T1", "IJ": "T1", "VN": "T1"
+  }
+}

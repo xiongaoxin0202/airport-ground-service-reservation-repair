@@ -1,0 +1,894 @@
+{
+  "2025-08-07": [
+    {
+      "time_s": -7200.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-08-06T14:00:00+00:00",
+      "metar": "ZBTJ 061400Z 16004MPS 6000 NSC 30/27 Q1003 BECMG AT1500 33007G12MPS -TSRA"
+    },
+    {
+      "time_s": -3600.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-08-06T15:00:00+00:00",
+      "metar": "ZBTJ 061500Z 12003MPS 090V170 6000 TS FEW050CB 30/27 Q1003 BECMG TL1540 32010G16MPS TSRA"
+    },
+    {
+      "time_s": 0.0,
+      "visibility_m": 1500,
+      "valid_utc": "2025-08-06T16:00:00+00:00",
+      "metar": "ZBTJ 061600Z 34009MPS 1500 R34R/P2000N R16R/1300U +TSRA BR BKN013 BKN033 FEW033CB 25/24 Q1005 BECMG TL1630 24005MPS 3000 -TSRA"
+    },
+    {
+      "time_s": 3600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-06T17:00:00+00:00",
+      "metar": "ZBTJ 061700Z 12003MPS 080V150 CAVOK 25/24 Q1004 RETS NOSIG"
+    },
+    {
+      "time_s": 7200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-06T18:00:00+00:00",
+      "metar": "ZBTJ 061800Z 15002MPS 070V200 CAVOK 26/25 Q1005 NOSIG"
+    },
+    {
+      "time_s": 10800.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-08-06T19:00:00+00:00",
+      "metar": "ZBTJ 061900Z 19003MPS 6000 NSC 26/25 Q1004 NOSIG"
+    },
+    {
+      "time_s": 14400.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-08-06T20:00:00+00:00",
+      "metar": "ZBTJ 062000Z VRB01MPS 4500 BR NSC 26/25 Q1004 NOSIG"
+    },
+    {
+      "time_s": 18000.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-08-06T21:00:00+00:00",
+      "metar": "ZBTJ 062100Z 36002MPS 5000 BR NSC 26/25 Q1004 NOSIG"
+    },
+    {
+      "time_s": 21600.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-08-06T22:00:00+00:00",
+      "metar": "ZBTJ 062200Z 02003MPS 4500 BR NSC 26/25 Q1005 NOSIG"
+    },
+    {
+      "time_s": 25200.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-06T23:00:00+00:00",
+      "metar": "ZBTJ 062300Z 03004MPS 360V060 8000 FEW016 27/24 Q1006 NOSIG"
+    },
+    {
+      "time_s": 28800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T00:00:00+00:00",
+      "metar": "ZBTJ 070000Z 04002MPS 350V080 CAVOK 28/24 Q1006 NOSIG"
+    },
+    {
+      "time_s": 32400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T01:00:00+00:00",
+      "metar": "ZBTJ 070100Z 05002MPS 010V080 CAVOK 29/24 Q1006 NOSIG"
+    },
+    {
+      "time_s": 36000.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-07T02:00:00+00:00",
+      "metar": "ZBTJ 070200Z VRB01MPS 8000 SCT020 30/25 Q1006 NOSIG"
+    },
+    {
+      "time_s": 39600.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-07T03:00:00+00:00",
+      "metar": "ZBTJ 070300Z VRB01MPS 8000 BKN023 31/25 Q1007 NOSIG"
+    },
+    {
+      "time_s": 43200.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-07T04:00:00+00:00",
+      "metar": "ZBTJ 070400Z VRB02MPS 8000 BKN023 32/25 Q1006 NOSIG"
+    },
+    {
+      "time_s": 46800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T05:00:00+00:00",
+      "metar": "ZBTJ 070500Z 10004MPS 040V140 9999 SCT026 33/24 Q1006 NOSIG"
+    },
+    {
+      "time_s": 50400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T06:00:00+00:00",
+      "metar": "ZBTJ 070600Z 08003MPS 050V110 9999 SCT026 34/22 Q1005 NOSIG"
+    },
+    {
+      "time_s": 54000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T07:00:00+00:00",
+      "metar": "ZBTJ 070700Z 07002MPS 020V100 9999 SCT026 34/22 Q1005 NOSIG"
+    },
+    {
+      "time_s": 57600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T08:00:00+00:00",
+      "metar": "ZBTJ 070800Z 09003MPS 050V120 9999 SCT026 34/22 Q1005 NOSIG"
+    },
+    {
+      "time_s": 61200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T09:00:00+00:00",
+      "metar": "ZBTJ 070900Z 15004MPS CAVOK 32/24 Q1005 NOSIG"
+    },
+    {
+      "time_s": 64800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T10:00:00+00:00",
+      "metar": "ZBTJ 071000Z 16004MPS CAVOK 32/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 68400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T11:00:00+00:00",
+      "metar": "ZBTJ 071100Z 16004MPS CAVOK 30/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 72000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T12:00:00+00:00",
+      "metar": "ZBTJ 071200Z 16002MPS CAVOK 29/23 Q1006 NOSIG"
+    },
+    {
+      "time_s": 75600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T13:00:00+00:00",
+      "metar": "ZBTJ 071300Z 15003MPS CAVOK 28/24 Q1006 NOSIG"
+    },
+    {
+      "time_s": 79200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T14:00:00+00:00",
+      "metar": "ZBTJ 071400Z 15001MPS CAVOK 28/23 Q1006 NOSIG"
+    },
+    {
+      "time_s": 82800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T15:00:00+00:00",
+      "metar": "ZBTJ 071500Z 16002MPS CAVOK 27/23 Q1006 NOSIG"
+    },
+    {
+      "time_s": 86400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T16:00:00+00:00",
+      "metar": "ZBTJ 071600Z 14001MPS CAVOK 27/23 Q1006 NOSIG"
+    },
+    {
+      "time_s": 90000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T17:00:00+00:00",
+      "metar": "ZBTJ 071700Z 18001MPS CAVOK 27/22 Q1006 NOSIG"
+    },
+    {
+      "time_s": 93600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T18:00:00+00:00",
+      "metar": "ZBTJ 071800Z 13001MPS CAVOK 26/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 97200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T19:00:00+00:00",
+      "metar": "ZBTJ 071900Z 15001MPS CAVOK 26/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 100800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T20:00:00+00:00",
+      "metar": "ZBTJ 072000Z VRB01MPS CAVOK 27/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 104400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T21:00:00+00:00",
+      "metar": "ZBTJ 072100Z VRB01MPS CAVOK 26/24 Q1004 NOSIG"
+    },
+    {
+      "time_s": 108000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T22:00:00+00:00",
+      "metar": "ZBTJ 072200Z VRB01MPS CAVOK 26/24 Q1004 NOSIG"
+    },
+    {
+      "time_s": 111600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-07T23:00:00+00:00",
+      "metar": "ZBTJ 072300Z 11002MPS 070V140 CAVOK 27/24 Q1005 NOSIG"
+    },
+    {
+      "time_s": 115200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T00:00:00+00:00",
+      "metar": "ZBTJ 080000Z 13002MPS CAVOK 28/24 Q1005 NOSIG"
+    },
+    {
+      "time_s": 118800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T01:00:00+00:00",
+      "metar": "ZBTJ 080100Z 13002MPS 110V180 9999 -RA SCT020 29/24 Q1005 NOSIG"
+    },
+    {
+      "time_s": 122400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T02:00:00+00:00",
+      "metar": "ZBTJ 080200Z 14003MPS CAVOK 29/24 Q1005 NOSIG"
+    },
+    {
+      "time_s": 126000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T03:00:00+00:00",
+      "metar": "ZBTJ 080300Z 13003MPS 9999 -RA NSC 29/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 129600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T04:00:00+00:00",
+      "metar": "ZBTJ 080400Z 13003MPS CAVOK 29/23 Q1004 NOSIG"
+    },
+    {
+      "time_s": 133200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T05:00:00+00:00",
+      "metar": "ZBTJ 080500Z 13004MPS CAVOK 29/22 Q1003 NOSIG"
+    },
+    {
+      "time_s": 136800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T06:00:00+00:00",
+      "metar": "ZBTJ 080600Z 09002MPS 9999 -RA NSC 29/22 Q1003 NOSIG"
+    },
+    {
+      "time_s": 140400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T07:00:00+00:00",
+      "metar": "ZBTJ 080700Z 06003MPS 9999 -RA NSC 28/24 Q1004 NOSIG"
+    },
+    {
+      "time_s": 144000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T08:00:00+00:00",
+      "metar": "ZBTJ 080800Z 08004MPS 9999 -RA NSC 27/24 Q1003 NOSIG"
+    },
+    {
+      "time_s": 147600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T09:00:00+00:00",
+      "metar": "ZBTJ 080900Z 10005MPS 9999 -RA NSC 26/24 Q1002 NOSIG"
+    },
+    {
+      "time_s": 151200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T10:00:00+00:00",
+      "metar": "ZBTJ 081000Z 09003MPS 9999 -RA NSC 26/24 Q1003 NOSIG"
+    },
+    {
+      "time_s": 154800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T11:00:00+00:00",
+      "metar": "ZBTJ 081100Z 11002MPS 080V140 9999 -RA FEW026 25/23 Q1002 NOSIG"
+    },
+    {
+      "time_s": 158400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T12:00:00+00:00",
+      "metar": "ZBTJ 081200Z 12002MPS 090V200 9999 -RA FEW026 OVC040 25/23 Q1003 NOSIG"
+    },
+    {
+      "time_s": 162000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-08T13:00:00+00:00",
+      "metar": "ZBTJ 081300Z VRB01MPS 9999 -RA OVC040 25/23 Q1003 BECMG TL1430 05005MPS 2800 RA BKN010"
+    },
+    {
+      "time_s": 165600.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-08T14:00:00+00:00",
+      "metar": "ZBTJ 081400Z 05003MPS 8000 -RA SCT010 OVC026 24/22 Q1003 BECMG TL1430 2800 RA BKN010"
+    },
+    {
+      "time_s": 169200.0,
+      "visibility_m": 3000,
+      "valid_utc": "2025-08-08T15:00:00+00:00",
+      "metar": "ZBTJ 081500Z 01006MPS 3000 -SHRA BR BKN006 OVC026 22/21 Q1003 RESHRA BECMG TL1630 08003MPS 2800 SHRA BKN010"
+    },
+    {
+      "time_s": 172800.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-08-08T16:00:00+00:00",
+      "metar": "ZBTJ 081600Z 05005MPS 5000 -SHRA BR SCT006 OVC026 22/22 Q1003 BECMG TL1700 SHRA BKN006"
+    },
+    {
+      "time_s": 176400.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-08T17:00:00+00:00",
+      "metar": "ZBTJ 081700Z 05004MPS 8000 -SHRA BKN006 OVC026 22/22 Q1003 BECMG TL1830 BKN010"
+    },
+    {
+      "time_s": 180000.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-08-08T18:00:00+00:00",
+      "metar": "ZBTJ 081800Z 03005MPS 6000 -SHRA BKN006 OVC026 22/21 Q1003 BECMG TL1930 BKN010"
+    },
+    {
+      "time_s": 183600.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-08-08T19:00:00+00:00",
+      "metar": "ZBTJ 081900Z 03004MPS 5000 -RA BR BKN006 OVC026 22/22 Q1002 NOSIG"
+    },
+    {
+      "time_s": 187200.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-08-08T20:00:00+00:00",
+      "metar": "ZBTJ 082000Z 04004MPS 4500 BR BKN005 OVC040 22/22 Q1002 BECMG TL2130 BKN010"
+    },
+    {
+      "time_s": 190800.0,
+      "visibility_m": 4000,
+      "valid_utc": "2025-08-08T21:00:00+00:00",
+      "metar": "ZBTJ 082100Z 02004MPS 4000 BR BKN006 22/22 Q1002 BECMG TL2230 BKN010"
+    },
+    {
+      "time_s": 194400.0,
+      "visibility_m": 4000,
+      "valid_utc": "2025-08-08T22:00:00+00:00",
+      "metar": "ZBTJ 082200Z 04003MPS 4000 BR BKN006 23/21 Q1003 NOSIG"
+    },
+    {
+      "time_s": 198000.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-08-08T23:00:00+00:00",
+      "metar": "ZBTJ 082300Z 04004MPS 4500 BR BKN008 23/21 Q1003 BECMG TL0030 BKN010"
+    },
+    {
+      "time_s": 201600.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-08-09T00:00:00+00:00",
+      "metar": "ZBTJ 090000Z 06003MPS 020V080 5000 BR BKN010 24/22 Q1004 BECMG TL0130 BKN016"
+    },
+    {
+      "time_s": 205200.0,
+      "visibility_m": 7000,
+      "valid_utc": "2025-08-09T01:00:00+00:00",
+      "metar": "ZBTJ 090100Z 06003MPS 360V100 7000 BKN010 25/22 Q1004 BECMG TL0200 SCT016"
+    },
+    {
+      "time_s": 208800.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-09T02:00:00+00:00",
+      "metar": "ZBTJ 090200Z 05003MPS 8000 BKN020 26/21 Q1004 NOSIG"
+    },
+    {
+      "time_s": 212400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T03:00:00+00:00",
+      "metar": "ZBTJ 090300Z 03003MPS 9999 BKN020 27/22 Q1004 NOSIG"
+    },
+    {
+      "time_s": 216000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T04:00:00+00:00",
+      "metar": "ZBTJ 090400Z 05004MPS 360V080 9999 BKN020 28/22 Q1004 NOSIG"
+    },
+    {
+      "time_s": 219600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T05:00:00+00:00",
+      "metar": "ZBTJ 090500Z 05004MPS 010V080 9999 BKN026 29/21 Q1004 NOSIG"
+    },
+    {
+      "time_s": 223200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T06:00:00+00:00",
+      "metar": "ZBTJ 090600Z 09002MPS 340V140 9999 BKN030 29/22 Q1003 NOSIG"
+    },
+    {
+      "time_s": 226800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T07:00:00+00:00",
+      "metar": "ZBTJ 090700Z VRB02MPS 9999 BKN030 30/21 Q1003 NOSIG"
+    },
+    {
+      "time_s": 230400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T08:00:00+00:00",
+      "metar": "ZBTJ 090800Z 07003MPS 030V110 9999 FEW030 30/21 Q1003 NOSIG"
+    },
+    {
+      "time_s": 234000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T09:00:00+00:00",
+      "metar": "ZBTJ 090900Z 05002MPS 330V140 CAVOK 30/21 Q1003 NOSIG"
+    },
+    {
+      "time_s": 237600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T10:00:00+00:00",
+      "metar": "ZBTJ 091000Z 35002MPS 320V040 CAVOK 30/22 Q1003 NOSIG"
+    },
+    {
+      "time_s": 241200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T11:00:00+00:00",
+      "metar": "ZBTJ 091100Z 01003MPS CAVOK 29/21 Q1004 NOSIG"
+    },
+    {
+      "time_s": 244800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T12:00:00+00:00",
+      "metar": "ZBTJ 091200Z 12002MPS 070V150 CAVOK 28/22 Q1004 NOSIG"
+    },
+    {
+      "time_s": 248400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-08-09T13:00:00+00:00",
+      "metar": "ZBTJ 091300Z 15002MPS CAVOK 26/23 Q1005 NOSIG"
+    },
+    {
+      "time_s": 252000.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-08-09T14:00:00+00:00",
+      "metar": "ZBTJ 091400Z 17001MPS 8000 NSC 26/22 Q1005 NOSIG"
+    },
+    {
+      "time_s": 255600.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-08-09T15:00:00+00:00",
+      "metar": "ZBTJ 091500Z 16002MPS 6000 NSC 25/23 Q1005 NOSIG"
+    }
+  ],
+  "2025-10-06": [
+    {
+      "time_s": -7200.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-10-05T14:00:00+00:00",
+      "metar": "ZBTJ 051400Z 05004MPS 8000 -RA OVC033 14/13 Q1018 NOSIG"
+    },
+    {
+      "time_s": -3600.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-05T15:00:00+00:00",
+      "metar": "ZBTJ 051500Z 02005MPS 5000 -RA BR SCT010 OVC033 14/13 Q1019 BECMG TL1630 BKN010"
+    },
+    {
+      "time_s": 0.0,
+      "visibility_m": 7000,
+      "valid_utc": "2025-10-05T16:00:00+00:00",
+      "metar": "ZBTJ 051600Z 03004MPS 7000 -RA OVC040 13/12 Q1019 NOSIG"
+    },
+    {
+      "time_s": 3600.0,
+      "visibility_m": 9000,
+      "valid_utc": "2025-10-05T17:00:00+00:00",
+      "metar": "ZBTJ 051700Z 04004MPS 9000 -RA OVC040 13/11 Q1019 NOSIG"
+    },
+    {
+      "time_s": 7200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T18:00:00+00:00",
+      "metar": "ZBTJ 051800Z 03005MPS 9999 -RA OVC033 13/10 Q1018 NOSIG"
+    },
+    {
+      "time_s": 10800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T19:00:00+00:00",
+      "metar": "ZBTJ 051900Z 05005MPS 9999 -RA OVC033 12/10 Q1019 NOSIG"
+    },
+    {
+      "time_s": 14400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T20:00:00+00:00",
+      "metar": "ZBTJ 052000Z 03004MPS 9999 -RA OVC040 12/11 Q1019 NOSIG"
+    },
+    {
+      "time_s": 18000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T21:00:00+00:00",
+      "metar": "ZBTJ 052100Z 03004MPS 9999 -RA NSC 12/09 Q1019 NOSIG"
+    },
+    {
+      "time_s": 21600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T22:00:00+00:00",
+      "metar": "ZBTJ 052200Z 05005MPS CAVOK 12/09 Q1018 NOSIG"
+    },
+    {
+      "time_s": 25200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-05T23:00:00+00:00",
+      "metar": "ZBTJ 052300Z 04003MPS 010V070 CAVOK 13/08 Q1019 NOSIG"
+    },
+    {
+      "time_s": 28800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T00:00:00+00:00",
+      "metar": "ZBTJ 060000Z 36003MPS CAVOK 13/09 Q1020 NOSIG"
+    },
+    {
+      "time_s": 32400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T01:00:00+00:00",
+      "metar": "ZBTJ 060100Z 01004MPS CAVOK 14/09 Q1020 NOSIG"
+    },
+    {
+      "time_s": 36000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T02:00:00+00:00",
+      "metar": "ZBTJ 060200Z 01005MPS CAVOK 14/07 Q1020 NOSIG"
+    },
+    {
+      "time_s": 39600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T03:00:00+00:00",
+      "metar": "ZBTJ 060300Z 02004MPS CAVOK 15/07 Q1020 NOSIG"
+    },
+    {
+      "time_s": 43200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T04:00:00+00:00",
+      "metar": "ZBTJ 060400Z 01004MPS 9999 OVC046 16/07 Q1020 NOSIG"
+    },
+    {
+      "time_s": 46800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T05:00:00+00:00",
+      "metar": "ZBTJ 060500Z 36003MPS 320V030 CAVOK 17/06 Q1019 NOSIG"
+    },
+    {
+      "time_s": 50400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T06:00:00+00:00",
+      "metar": "ZBTJ 060600Z 35002MPS CAVOK 17/06 Q1019 NOSIG"
+    },
+    {
+      "time_s": 54000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T07:00:00+00:00",
+      "metar": "ZBTJ 060700Z 33002MPS 310V030 CAVOK 18/05 Q1019 NOSIG"
+    },
+    {
+      "time_s": 57600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T08:00:00+00:00",
+      "metar": "ZBTJ 060800Z 35002MPS 320V020 CAVOK 19/06 Q1019 NOSIG"
+    },
+    {
+      "time_s": 61200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T09:00:00+00:00",
+      "metar": "ZBTJ 060900Z 30002MPS 270V360 CAVOK 18/07 Q1019 NOSIG"
+    },
+    {
+      "time_s": 64800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T10:00:00+00:00",
+      "metar": "ZBTJ 061000Z VRB01MPS CAVOK 17/07 Q1019 NOSIG"
+    },
+    {
+      "time_s": 68400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T11:00:00+00:00",
+      "metar": "ZBTJ 061100Z VRB01MPS CAVOK 16/08 Q1019 NOSIG"
+    },
+    {
+      "time_s": 72000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T12:00:00+00:00",
+      "metar": "ZBTJ 061200Z 23001MPS CAVOK 16/08 Q1020 NOSIG"
+    },
+    {
+      "time_s": 75600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T13:00:00+00:00",
+      "metar": "ZBTJ 061300Z 00000MPS CAVOK 15/09 Q1020 NOSIG"
+    },
+    {
+      "time_s": 79200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T14:00:00+00:00",
+      "metar": "ZBTJ 061400Z 00000MPS CAVOK 15/10 Q1020 NOSIG"
+    },
+    {
+      "time_s": 82800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T15:00:00+00:00",
+      "metar": "ZBTJ 061500Z 20001MPS CAVOK 14/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 86400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T16:00:00+00:00",
+      "metar": "ZBTJ 061600Z 00000MPS CAVOK 14/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 90000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T17:00:00+00:00",
+      "metar": "ZBTJ 061700Z 15002MPS 100V210 CAVOK 14/11 Q1019 NOSIG"
+    },
+    {
+      "time_s": 93600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T18:00:00+00:00",
+      "metar": "ZBTJ 061800Z 26002MPS 210V290 CAVOK 15/10 Q1020 NOSIG"
+    },
+    {
+      "time_s": 97200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T19:00:00+00:00",
+      "metar": "ZBTJ 061900Z VRB01MPS CAVOK 15/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 100800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T20:00:00+00:00",
+      "metar": "ZBTJ 062000Z VRB01MPS CAVOK 15/12 Q1020 NOSIG"
+    },
+    {
+      "time_s": 104400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T21:00:00+00:00",
+      "metar": "ZBTJ 062100Z VRB01MPS CAVOK 15/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 108000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T22:00:00+00:00",
+      "metar": "ZBTJ 062200Z VRB01MPS CAVOK 15/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 111600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-06T23:00:00+00:00",
+      "metar": "ZBTJ 062300Z VRB01MPS CAVOK 15/11 Q1020 NOSIG"
+    },
+    {
+      "time_s": 115200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T00:00:00+00:00",
+      "metar": "ZBTJ 070000Z 00000MPS CAVOK 18/12 Q1020 NOSIG"
+    },
+    {
+      "time_s": 118800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T01:00:00+00:00",
+      "metar": "ZBTJ 070100Z VRB01MPS CAVOK 18/11 Q1021 NOSIG"
+    },
+    {
+      "time_s": 122400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T02:00:00+00:00",
+      "metar": "ZBTJ 070200Z VRB01MPS CAVOK 20/09 Q1020 NOSIG"
+    },
+    {
+      "time_s": 126000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T03:00:00+00:00",
+      "metar": "ZBTJ 070300Z 23002MPS 180V270 CAVOK 21/10 Q1020 NOSIG"
+    },
+    {
+      "time_s": 129600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T04:00:00+00:00",
+      "metar": "ZBTJ 070400Z 28002MPS 230V350 CAVOK 22/10 Q1019 NOSIG"
+    },
+    {
+      "time_s": 133200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T05:00:00+00:00",
+      "metar": "ZBTJ 070500Z 24002MPS 200V290 CAVOK 22/11 Q1019 NOSIG"
+    },
+    {
+      "time_s": 136800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T06:00:00+00:00",
+      "metar": "ZBTJ 070600Z VRB01MPS CAVOK 23/11 Q1018 NOSIG"
+    },
+    {
+      "time_s": 140400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T07:00:00+00:00",
+      "metar": "ZBTJ 070700Z 23002MPS 190V270 CAVOK 23/11 Q1018 NOSIG"
+    },
+    {
+      "time_s": 144000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T08:00:00+00:00",
+      "metar": "ZBTJ 070800Z 28002MPS 220V330 CAVOK 22/12 Q1018 NOSIG"
+    },
+    {
+      "time_s": 147600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T09:00:00+00:00",
+      "metar": "ZBTJ 070900Z 23002MPS CAVOK 22/12 Q1018 NOSIG"
+    },
+    {
+      "time_s": 151200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T10:00:00+00:00",
+      "metar": "ZBTJ 071000Z 23001MPS CAVOK 21/13 Q1018 NOSIG"
+    },
+    {
+      "time_s": 154800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T11:00:00+00:00",
+      "metar": "ZBTJ 071100Z 00000MPS CAVOK 20/13 Q1019 NOSIG"
+    },
+    {
+      "time_s": 158400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T12:00:00+00:00",
+      "metar": "ZBTJ 071200Z 00000MPS CAVOK 19/13 Q1019 NOSIG"
+    },
+    {
+      "time_s": 162000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T13:00:00+00:00",
+      "metar": "ZBTJ 071300Z VRB01MPS CAVOK 18/14 Q1020 NOSIG"
+    },
+    {
+      "time_s": 165600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-07T14:00:00+00:00",
+      "metar": "ZBTJ 071400Z 29001MPS CAVOK 18/14 Q1020 NOSIG"
+    },
+    {
+      "time_s": 169200.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-10-07T15:00:00+00:00",
+      "metar": "ZBTJ 071500Z 24002MPS 8000 NSC 19/14 Q1020 NOSIG"
+    },
+    {
+      "time_s": 172800.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-10-07T16:00:00+00:00",
+      "metar": "ZBTJ 071600Z 00000MPS 6000 NSC 18/15 Q1020 NOSIG"
+    },
+    {
+      "time_s": 176400.0,
+      "visibility_m": 6000,
+      "valid_utc": "2025-10-07T17:00:00+00:00",
+      "metar": "ZBTJ 071700Z 00000MPS 6000 NSC 18/15 Q1020 NOSIG"
+    },
+    {
+      "time_s": 180000.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-07T18:00:00+00:00",
+      "metar": "ZBTJ 071800Z 00000MPS 5000 BR NSC 18/16 Q1019 BECMG TL1950 06006MPS"
+    },
+    {
+      "time_s": 183600.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-07T19:00:00+00:00",
+      "metar": "ZBTJ 071900Z VRB01MPS 5000 BR NSC 18/16 Q1020 BECMG TL2030 06006MPS"
+    },
+    {
+      "time_s": 187200.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-07T20:00:00+00:00",
+      "metar": "COR ZBTJ 072000Z VRB01MPS 5000 -RA BR NSC 18/16 Q1022 BECMG TL2130 06008MPS"
+    },
+    {
+      "time_s": 190800.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-07T21:00:00+00:00",
+      "metar": "ZBTJ 072100Z 07004MPS 5000 -RA BR NSC 18/15 Q1022 BECMG TL2230 06009MPS"
+    },
+    {
+      "time_s": 194400.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-10-07T22:00:00+00:00",
+      "metar": "ZBTJ 072200Z 09005MPS 8000 -RA NSC 16/11 Q1023 NOSIG"
+    },
+    {
+      "time_s": 198000.0,
+      "visibility_m": 8000,
+      "valid_utc": "2025-10-07T23:00:00+00:00",
+      "metar": "ZBTJ 072300Z 10005MPS 8000 -RA NSC 15/09 Q1023 NOSIG"
+    },
+    {
+      "time_s": 201600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T00:00:00+00:00",
+      "metar": "ZBTJ 080000Z 09006MPS 9999 -RA NSC 15/07 Q1024 NOSIG"
+    },
+    {
+      "time_s": 205200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T01:00:00+00:00",
+      "metar": "ZBTJ 080100Z 09009MPS CAVOK 15/05 Q1024 NOSIG"
+    },
+    {
+      "time_s": 208800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T02:00:00+00:00",
+      "metar": "ZBTJ 080200Z 09010MPS 9999 -RA NSC 15/03 Q1024 NOSIG"
+    },
+    {
+      "time_s": 212400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T03:00:00+00:00",
+      "metar": "ZBTJ 080300Z 09009MPS 9999 -RA OVC040 15/04 Q1024 NOSIG"
+    },
+    {
+      "time_s": 216000.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T04:00:00+00:00",
+      "metar": "ZBTJ 080400Z 08007MPS 9999 OVC040 15/02 Q1024 NOSIG"
+    },
+    {
+      "time_s": 219600.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T05:00:00+00:00",
+      "metar": "ZBTJ 080500Z 07007G12MPS 9999 -RA OVC040 13/03 Q1023 NOSIG"
+    },
+    {
+      "time_s": 223200.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T06:00:00+00:00",
+      "metar": "ZBTJ 080600Z 07006MPS 9999 -RA OVC040 13/04 Q1023 NOSIG"
+    },
+    {
+      "time_s": 226800.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T07:00:00+00:00",
+      "metar": "ZBTJ 080700Z 04006MPS 9999 -RA OVC040 11/08 Q1023 NOSIG"
+    },
+    {
+      "time_s": 230400.0,
+      "visibility_m": 10000,
+      "valid_utc": "2025-10-08T08:00:00+00:00",
+      "metar": "ZBTJ 080800Z 04006MPS 9999 -RA OVC040 10/08 Q1023 NOSIG"
+    },
+    {
+      "time_s": 234000.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-08T09:00:00+00:00",
+      "metar": "ZBTJ 080900Z 04007MPS 5000 -RA BR BKN006 OVC040 10/09 Q1023 BECMG TL1030 RA BKN010"
+    },
+    {
+      "time_s": 237600.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-08T10:00:00+00:00",
+      "metar": "ZBTJ 081000Z 04006MPS 5000 -RA BR BKN010 OVC040 09/08 Q1023 BECMG TL1040 RA BKN008"
+    },
+    {
+      "time_s": 241200.0,
+      "visibility_m": 3500,
+      "valid_utc": "2025-10-08T11:00:00+00:00",
+      "metar": "ZBTJ 081100Z 04007MPS 3500 -RA BR BKN008 OVC040 09/08 Q1023 BECMG TL1200 2800 RA"
+    },
+    {
+      "time_s": 244800.0,
+      "visibility_m": 3500,
+      "valid_utc": "2025-10-08T12:00:00+00:00",
+      "metar": "ZBTJ 081200Z 03006MPS 3500 -RA BR BKN008 OVC040 09/08 Q1024 NOSIG"
+    },
+    {
+      "time_s": 248400.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-10-08T13:00:00+00:00",
+      "metar": "ZBTJ 081300Z 05007MPS 4500 -RA BR BKN008 OVC040 09/08 Q1024 BECMG TL1430 BKN010 OVC040"
+    },
+    {
+      "time_s": 252000.0,
+      "visibility_m": 5000,
+      "valid_utc": "2025-10-08T14:00:00+00:00",
+      "metar": "ZBTJ 081400Z 05007MPS 5000 -RA BR BKN010 OVC040 09/08 Q1025 BECMG TL1530 BKN008 OVC030"
+    },
+    {
+      "time_s": 255600.0,
+      "visibility_m": 4500,
+      "valid_utc": "2025-10-08T15:00:00+00:00",
+      "metar": "ZBTJ 081500Z 05007MPS 4500 -RA BR BKN010 OVC040 08/07 Q1024 BECMG TL1600 RA BKN008 OVC030"
+    }
+  ]
+}
